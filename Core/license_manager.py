@@ -351,3 +351,165 @@ def reset_trial():
             pass
 
 
+# ══════════════════════════════════════════════════════════════════
+# POINT D'ENTRÉE — Vérification au démarrage
+# ══════════════════════════════════════════════════════════════════
+def check_license_and_trial() -> tuple[bool, int, str]:
+    """
+    Vérifie la licence + l'essai au démarrage.
+
+    Retourne (ok, days_left, msg) :
+        ok        : bool  — l'application peut démarrer
+        days_left : int   — jours restants ou code d'erreur :
+                            > 0  → essai en cours (N jours restants)
+                            0    → essai expiré
+                            -1   → licence valide (pas d'essai à décompter)
+                            -2   → horloge système reculée
+                            -3   → clé publique Ed25519 absente
+        msg       : str   — message descriptif (pour logs / affichage)
+
+    ⚠️  Cette fonction ne montre AUCUN dialogue.
+        Main.py gère l'affichage selon (ok, days_left, msg).
+    """
+    try:
+        # ─── 1. Licence valide ? ───
+        stored = _get_stored_license()
+        if stored:
+            try:
+                ok, payload, vmsg = _verify_license(stored)
+                if ok:
+                    label = ("À VIE" if payload["lifetime"]
+                             else f"expire le {payload['exp8']}")
+                    logger.info("Licence valide (%s)", label)
+                    return True, -1, f"Licence valide ({label})"
+                logger.warning("Licence stockée invalide : %s", vmsg)
+                # On continue vers l'essai (au cas où il serait encore actif)
+            except RuntimeError as e:
+                logger.error("Clé publique absente : %s", e)
+                return False, -3, f"Clé publique absente : {e}"
+            except Exception as e:
+                logger.exception("Erreur vérification licence stockée")
+                return False, -1, f"Erreur vérification licence : {e}"
+
+        # ─── 2. Essai en cours ? ───
+        try:
+            days = get_trial_days_left()
+        except RuntimeError as e:
+            logger.error("Clé publique absente : %s", e)
+            return False, -3, f"Clé publique absente : {e}"
+        except Exception as e:
+            logger.exception("Erreur get_trial_days_left")
+            return False, -1, f"Erreur essai : {e}"
+
+        if days > 0:
+            logger.info("Essai en cours — %d jour(s) restant(s)", days)
+            return True, days, f"Essai : {days} jour(s) restant(s)"
+
+        if days == -2:
+            logger.error("Recul d'horloge détecté")
+            return False, -2, "Date système reculée — corrigez l'horloge"
+
+        if days == 0:
+            logger.warning("Essai expiré — licence requise")
+            return False, 0, "Essai expiré — activez une licence"
+
+        # Cas inattendu (ne devrait pas arriver)
+        logger.warning(
+            "get_trial_days_left() a retourné %d — cas inattendu", days)
+        return False, days, f"État licence inattendu (days={days})"
+
+    except Exception as e:
+        logger.exception("Erreur critique check_license_and_trial")
+        # Sécurité : en cas d'erreur non gérée, on autorise le démarrage
+        # pour ne pas bloquer la pharmacie. Les logs gardent la trace.
+        return True, -1, f"Erreur non gérée (démarrage autorisé) : {e}"
+
+
+# ══════════════════════════════════════════════════════════════════
+# Dialogues de blocage
+# ══════════════════════════════════════════════════════════════════
+def _show_license_required_dialog() -> bool:
+    """
+    Affiche le dialogue d'activation (essai expiré).
+    Retourne True si l'utilisateur a activé une licence, False sinon.
+    """
+    try:
+        from PySide6 import QtWidgets
+
+        # Essaie le dialog dédié s'il existe
+        try:
+            from Core.license_dialog import LicenseDialog
+            dlg = LicenseDialog()
+            if dlg.exec() == QtWidgets.QDialog.Accepted:
+                return is_license_valid()
+            return False
+        except ImportError:
+            pass  # Pas de dialog dédié → fallback
+
+        # Fallback : dialog minimal
+        msg = QtWidgets.QMessageBox()
+        msg.setIcon(QtWidgets.QMessageBox.Warning)
+        msg.setWindowTitle("Licence requise — Nova Pharma")
+        msg.setTextFormat(0)  # Qt.RichText
+        msg.setText(
+            "<h3>Votre période d'essai est terminée</h3>"
+            "<p>Pour continuer à utiliser Nova Pharma, vous devez "
+            "activer une licence.</p>"
+            "<p><b>Comment activer :</b></p>"
+            "<ol>"
+            "<li>Notez votre <b>Machine ID</b> :</li>"
+            f"<pre style='background:#f1f5f9;padding:8px;'>{_get_mid()}</pre>"
+            "<li>Contactez TEAM NOVA :</li>"
+            "<ul>"
+            "<li>WhatsApp : <b>+243 808 775 085</b></li>"
+            "<li>Email : teamnovaoff@gmail.com</li>"
+            "</ul>"
+            "<li>Collez la clé reçue dans "
+            "<b>Paramètres → Licence</b> au prochain lancement.</li>"
+            "</ol>")
+        msg.setStandardButtons(QtWidgets.QMessageBox.Ok)
+        msg.exec()
+        return False
+
+    except Exception:
+        logger.exception("Erreur _show_license_required_dialog")
+        return False
+
+
+def _show_clock_error_dialog() -> None:
+    """Affiche le dialogue d'erreur de recul d'horloge."""
+    try:
+        from PySide6 import QtWidgets
+        QtWidgets.QMessageBox.critical(
+            None, "Erreur de date système",
+            "<h3>⚠️ Date système invalide</h3>"
+            "<p>Nova Pharma a détecté que la date de votre ordinateur "
+            "a été reculée.</p>"
+            "<p>Corrigez la date et l'heure de votre système, puis "
+            "relancez l'application.</p>"
+            "<p>Si le problème persiste, contactez TEAM NOVA :<br>"
+            "WhatsApp : +243 808 775 085</p>")
+    except Exception:
+        logger.exception("Erreur _show_clock_error_dialog")
+
+
+def _show_public_key_error_dialog(error_message: str) -> None:
+    """Affiche un message d'erreur si la clé publique Ed25519 est absente."""
+    try:
+        from PySide6 import QtWidgets
+        QtWidgets.QMessageBox.critical(
+            None, "Installation incomplète",
+            "<h3>❌ Clé publique manquante</h3>"
+            "<p>Le fichier <code>Core/public.pem</code> est absent ou "
+            "illisible.</p>"
+            "<p><b>Solution :</b></p>"
+            "<ol>"
+            "<li>Sur le PC de développement, lancez :<br>"
+            "<code>python tools/generate_ed25519_keys.py</code></li>"
+            "<li>Copiez <code>Core/public.pem</code> dans "
+            "l'installation client.</li>"
+            "<li>Relancez Nova Pharma.</li>"
+            "</ol>"
+            f"<p><i>Détail technique : {error_message}</p></i>")
+    except Exception:
+        logger.exception("Erreur _show_public_key_error_dialog")
