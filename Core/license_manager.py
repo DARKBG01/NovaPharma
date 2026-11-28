@@ -27,12 +27,16 @@ from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 
+from Database.paths import get_public_key_path, get_data_dir
+
 from Database import db
 
 logger = logging.getLogger(__name__)
 
-APP_DIR = Path(__file__).resolve().parent.parent
-PUBLIC_KEY_PATH = APP_DIR / "Core" / "public.pem"
+APP_DIR = get_data_dir()
+
+
+PUBLIC_KEY_PATH = get_public_key_path()
 
 # Configuration essai
 TRIAL_DAYS = 30
@@ -103,16 +107,26 @@ def _get_mid8() -> str:
 # Parsing / vérification licence v2
 # ══════════════════════════════════════════════════════════════════
 def _parse_license(key: str) -> Optional[dict]:
-    """Parse NOVA2-{mid8}-{type}-{exp8}-{nonce6}-{issued6}-{sig_b64}."""
-    key = key.strip()
-    if not key.startswith("NOVA2-"):
+    """Parse NOVA2-{mid8}-{type}-{exp8}-{nonce6}-{issued6}-{sig_b64}.
+
+    ⚠️  La signature base64url peut contenir des '-' → split limité à 6.
+    ⚠️  Ne PAS upper la clé : la signature est case-sensitive.
+    """
+    key = (key or "").strip()
+    if not key[:6].upper() == "NOVA2-":
         return None
 
-    parts = key.split("-")
+    parts = key.split("-", 6)
     if len(parts) != 7:
         return None
 
     _, mid8, typ, exp8, nonce6, issued6, sig_b64 = parts
+
+    mid8 = mid8.upper()
+    typ = typ.upper()
+    nonce6 = nonce6.upper()
+    # exp8, issued6 : chiffres. sig_b64 : NE PAS TOUCHER.
+
     if len(mid8) != 8 or typ not in ("L", "T"):
         return None
     if typ == "L" and exp8 != "00000000":
@@ -123,6 +137,8 @@ def _parse_license(key: str) -> Optional[dict]:
         except ValueError:
             return None
     if len(nonce6) != 6 or len(issued6) != 6:
+        return None
+    if not sig_b64:
         return None
 
     return {
@@ -186,6 +202,7 @@ def _verify_license(key: str) -> tuple[bool, dict, str]:
         "lifetime": lifetime,
         "exp8": parsed["exp8"],
         "exp_ts": exp_ts,
+        "exp": exp_ts,  # ← AJOUT : alias pour compatibilité UI
         "nonce": parsed["nonce"],
         "issued": parsed["issued"],
     }, "Licence valide"
@@ -218,7 +235,7 @@ def save_license(key: str) -> bool:
         logger.warning("save_license refusé : %s", msg)
         return False
     try:
-        db.set_config("license_key", key.strip().upper(), type_="str")
+        db.set_config("license_key", key.strip(), type_="str")
         db.set_config("license_type",
                       payload["type"], type_="str")
         db.set_config("license_exp_ts",
@@ -513,3 +530,12 @@ def _show_public_key_error_dialog(error_message: str) -> None:
             f"<p><i>Détail technique : {error_message}</p></i>")
     except Exception:
         logger.exception("Erreur _show_public_key_error_dialog")
+
+def _get_trial_file_path() -> Path:
+    """Wrapper : retourne le chemin du fichier trial principal."""
+    return TRIAL_FILE_MAIN
+
+
+def _get_trial_backup_path() -> Path:
+    """Wrapper : retourne le chemin du backup trial."""
+    return TRIAL_FILE_BAK

@@ -2980,7 +2980,7 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
     def _on_activate_license(self) -> None:
         """Active la licence saisie dans le champ."""
         try:
-            key = self._license_input_key.text().strip().upper()
+            key = self._license_input_key.text().strip()
 
             if not key:
                 QtWidgets.QMessageBox.warning(

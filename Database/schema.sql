@@ -1,9 +1,9 @@
 -- ============================================================
--- NovaPharma — Schéma unifié COMPLET v5.0
+-- NovaPharma — Schéma unifié COMPLET v2.0.0
 -- Base unique : Database/NovaPharma.db
 -- Toutes les migrations intégrées — aucune migration requise
 --
--- Nettoyage v5.0 :
+-- Nettoyage v2.0. :
 --   • Supprimé : Compteur, Produit (v2), Vente (v2), LigneVente (v2),
 --     Historique_commande, DeveloperKey, RapportSauvegarde
 --   • Corrigé : FK Encaissement/RetourVente vers Historique (bug)

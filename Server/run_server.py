@@ -42,6 +42,7 @@ def main():
         port=port,
         log_level="info",
         reload=False,
+        access_log=True
     )
 
 

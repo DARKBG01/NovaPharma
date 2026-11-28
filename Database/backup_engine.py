@@ -116,6 +116,27 @@ def _fmt_ts(dt=None) -> str:
     dt = dt or _now()
     return dt.strftime("%Y-%m-%d_%H%M%S")
 
+def _get_last_backup_any() -> str:
+    """
+    Retourne la date ISO du backup le plus récent, toutes clés confondues.
+    Utilisé comme fallback quand une clé spécifique (_daily, _weekly, etc.)
+    n'a jamais été alimentée.
+    """
+    keys = (
+        "backup_last_daily", "backup_last_auto", "backup_last_manual",
+        "backup_last_weekly", "backup_last_monthly", "backup_last_yearly",
+        "sauvegarde_last_auto",
+    )
+    latest = ""
+    for k in keys:
+        try:
+            v = db.get_config(k, "") or ""
+            if v and v > latest:
+                latest = v
+        except Exception:
+            continue
+    return latest
+
 
 # ══════════════════════════════════════════════════════════════════
 # Création d'une copie filtrée de la base

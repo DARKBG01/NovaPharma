@@ -455,34 +455,79 @@ class Setting_main_window(QtWidgets.QMainWindow, Ui_MainWindow):
             logger.exception("Erreur check stock startup")
 
         # ═══════════════════════════════════════════════════════════
-        # 3. Sauvegarde ancienne
+        # 3. Sauvegarde ancienne (multi-clés robuste)
         # ═══════════════════════════════════════════════════════════
         try:
-            if is_client_mode():
-                # En client, la config publique contient le last_daily
-                from Client.api_singleton import get_config
-                last = get_config("backup_last_daily", "")
-            else:
-                last = db.get_config("backup_last_daily", "")
+            # ─── Lecture multi-clés : la 1ʳᵉ non-vide gagne ───
+            def _read_last_backup() -> str:
+                keys = (
+                    "backup_last_daily",
+                    "backup_last_auto",
+                    "backup_last_manual",
+                    "backup_last_weekly",
+                    "backup_last_monthly",
+                    "backup_last_yearly",
+                    "sauvegarde_last_auto",
+                )
+                latest = ""
+                for k in keys:
+                    try:
+                        v = (db.get_config(k, "") or "") \
+                            if not is_client_mode() \
+                            else (get_config(k, "") or "")
+                        if v and v > latest:
+                            latest = v
+                    except Exception:
+                        continue
+                return latest
+
+            last = _read_last_backup()
 
             if not last:
+                # Fallback fichiers : un ZIP récent sur disque ?
+                recent_hours = None
+                try:
+                    from Database import backup_engine
+                    from pathlib import Path
+                    from datetime import datetime as _dt2
+                    bdir = Path(db.get_config(
+                        "backup_dir", "")
+                                or backup_engine.DEFAULT_BACKUP_DIR)
+                    if bdir.exists():
+                        zips = sorted(
+                            bdir.glob("*.zip"),
+                            key=lambda p: p.stat().st_mtime,
+                            reverse=True)
+                        if zips:
+                            age = (_dt2.now().timestamp()
+                                   - zips[0].stat().st_mtime) / 3600
+                            recent_hours = age
+                            if age < 48:
+                                logger.info(
+                                    "Backup récent détecté : %s (%.1f h)",
+                                    zips[0].name, age)
+                                return  # pas d'alerte
+                except Exception:
+                    logger.debug("Fallback fichier backup KO")
+
                 notify.warning(
                     "Aucune sauvegarde de sécurité n'a été effectuée. "
                     "Pensez à configurer les sauvegardes automatiques.",
-                    duration=6000
-                )
+                    duration=6000)
             else:
                 from datetime import datetime as _dt
-                last_dt = _dt.fromisoformat(last)
-                jours = (_dt.now() - last_dt).days
-                if jours > 7:
-                    notify.warning(
-                        f"La dernière sauvegarde date de {jours} jours. "
-                        "Il est recommandé de sauvegarder la base.",
-                        duration=6000
-                    )
+                try:
+                    last_dt = _dt.fromisoformat(last.replace("Z", ""))
+                    jours = (_dt.now() - last_dt).days
+                    if jours > 7:
+                        notify.warning(
+                            f"La dernière sauvegarde date de {jours} jours. "
+                            "Il est recommandé de sauvegarder la base.",
+                            duration=6000)
+                except (ValueError, TypeError):
+                    logger.debug("Format date backup invalide : %r", last)
         except Exception:
-            pass  # Silencieux si erreur de date
+            logger.exception("Erreur check backup startup")
 
         # ═══════════════════════════════════════════════════════════
         # 4. Mot de passe temporaire
@@ -4201,23 +4246,6 @@ class Setting_main_window(QtWidgets.QMainWindow, Ui_MainWindow):
             return format_dual(montant_fc)
         except Exception:
             return f"{float(montant_fc):,.0f} FC".replace(",", " ")
-
-    def _menu_developer(self):
-        if not self._is_developer:
-            QtWidgets.QMessageBox.warning(
-                self, "Accès refusé",
-                "Le mode développeur est réservé au compte DEVELOPER.")
-            return
-
-        try:
-            from Setting_developer import Setting_developer
-            dlg = Setting_developer(
-                parent=self,
-                user_id=self.user_id,
-                user_name=self.identifiant)
-            dlg.exec()
-        except Exception:
-            logger.exception("Erreur ouverture mode développeur")
 
     # ══════════════════════════════════════════════════════════════
     # Déconnexion

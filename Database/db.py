@@ -11,15 +11,16 @@ import uuid
 import hashlib
 import threading
 from contextlib import contextmanager
-from pathlib import Path
 from datetime import datetime
+from Database.paths import get_db_path, get_schema_path
+# ------------------------------------------------------------------
+# Chemins (compatibles dev + Nuitka standalone + onefile)
+# ------------------------------------------------------------------
 
-# ------------------------------------------------------------------
-# Chemins
-# ------------------------------------------------------------------
-DB_DIR  = Path(__file__).parent
-DB_PATH = DB_DIR / "NovaPharma.db"
-SCHEMA  = DB_DIR / "schema.sql"
+
+DB_PATH = get_db_path()
+SCHEMA  = get_schema_path()
+DB_DIR  = DB_PATH.parent
 
 # ------------------------------------------------------------------
 # Connexion globale

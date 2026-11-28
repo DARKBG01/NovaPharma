@@ -18,8 +18,6 @@ class LicenseDialog(QtWidgets.QDialog):
         super().__init__(parent)
         self.setWindowTitle("Nova Pharma — Activation")
         self.setModal(True)
-        from Ui_helpers import make_dialog_responsive
-        make_dialog_responsive(self, 560, 520)
         self._build_ui(message)
 
     def _build_ui(self, message: str):
@@ -314,7 +312,7 @@ class LicenseDialog(QtWidgets.QDialog):
         QtGui.QDesktopServices.openUrl(url)
 
     def _on_activate(self):
-        key = self.inp_key.text().strip().upper()
+        key = self.inp_key.text().strip()
 
         if not key:
             QtWidgets.QMessageBox.warning(
