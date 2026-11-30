@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_page_parametressIYJDy.ui'
+## Form generated from reading UI file 'Interface_page_parametresKIahZz.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -631,13 +631,6 @@ class Ui_PageParametres(object):
         self.header_layout.setSpacing(18)
         self.header_layout.setObjectName(u"header_layout")
         self.header_layout.setContentsMargins(28, 22, 28, 22)
-        self.header_icon = QLabel(self.header_frame)
-        self.header_icon.setObjectName(u"header_icon")
-        self.header_icon.setMinimumSize(QSize(48, 48))
-        self.header_icon.setMaximumSize(QSize(48, 48))
-
-        self.header_layout.addWidget(self.header_icon)
-
         self.headerTitles = QVBoxLayout()
         self.headerTitles.setSpacing(4)
         self.headerTitles.setObjectName(u"headerTitles")
@@ -683,7 +676,7 @@ class Ui_PageParametres(object):
         self.scrollEntreprise.setWidgetResizable(True)
         self.scrollEntrepriseContent = QWidget()
         self.scrollEntrepriseContent.setObjectName(u"scrollEntrepriseContent")
-        self.scrollEntrepriseContent.setGeometry(QRect(0, 0, 1000, 758))
+        self.scrollEntrepriseContent.setGeometry(QRect(0, -167, 1000, 758))
         self.scrollEntrepriseLayout = QVBoxLayout(self.scrollEntrepriseContent)
         self.scrollEntrepriseLayout.setSpacing(16)
         self.scrollEntrepriseLayout.setObjectName(u"scrollEntrepriseLayout")
@@ -987,7 +980,7 @@ class Ui_PageParametres(object):
         self.scrollVente.setWidgetResizable(True)
         self.scrollVenteContent = QWidget()
         self.scrollVenteContent.setObjectName(u"scrollVenteContent")
-        self.scrollVenteContent.setGeometry(QRect(0, 0, 458, 634))
+        self.scrollVenteContent.setGeometry(QRect(0, -1, 1000, 592))
         self.scrollVenteLayout = QVBoxLayout(self.scrollVenteContent)
         self.scrollVenteLayout.setSpacing(16)
         self.scrollVenteLayout.setObjectName(u"scrollVenteLayout")
@@ -1060,7 +1053,7 @@ class Ui_PageParametres(object):
 
         self.spin_max_postes = QSpinBox(self.section_card3)
         self.spin_max_postes.setObjectName(u"spin_max_postes")
-        self.spin_max_postes.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.UpDownArrows)
+        self.spin_max_postes.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_max_postes.setMinimum(1)
         self.spin_max_postes.setMaximum(500)
         self.spin_max_postes.setValue(100)
@@ -1075,7 +1068,7 @@ class Ui_PageParametres(object):
 
         self.spin_taux_change = QDoubleSpinBox(self.section_card3)
         self.spin_taux_change.setObjectName(u"spin_taux_change")
-        self.spin_taux_change.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.UpDownArrows)
+        self.spin_taux_change.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_taux_change.setDecimals(2)
         self.spin_taux_change.setMinimum(1.000000000000000)
         self.spin_taux_change.setMaximum(999999.989999999990687)
@@ -1124,7 +1117,7 @@ class Ui_PageParametres(object):
         self.spin_seuil_stock.setObjectName(u"spin_seuil_stock")
         self.spin_seuil_stock.setMinimumSize(QSize(120, 46))
         self.spin_seuil_stock.setStyleSheet(u"")
-        self.spin_seuil_stock.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.UpDownArrows)
+        self.spin_seuil_stock.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_seuil_stock.setMinimum(0)
         self.spin_seuil_stock.setMaximum(1000)
         self.spin_seuil_stock.setValue(20)
@@ -1133,7 +1126,7 @@ class Ui_PageParametres(object):
 
         self.spin_marge = QDoubleSpinBox(self.section_card3)
         self.spin_marge.setObjectName(u"spin_marge")
-        self.spin_marge.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.UpDownArrows)
+        self.spin_marge.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_marge.setDecimals(1)
         self.spin_marge.setMaximum(200.000000000000000)
         self.spin_marge.setValue(30.000000000000000)
@@ -1187,7 +1180,7 @@ class Ui_PageParametres(object):
         self.scrollFacturation.setWidgetResizable(True)
         self.scrollFacturationContent = QWidget()
         self.scrollFacturationContent.setObjectName(u"scrollFacturationContent")
-        self.scrollFacturationContent.setGeometry(QRect(0, 0, 433, 388))
+        self.scrollFacturationContent.setGeometry(QRect(0, 0, 1010, 591))
         self.scrollFacturationLayout = QVBoxLayout(self.scrollFacturationContent)
         self.scrollFacturationLayout.setSpacing(16)
         self.scrollFacturationLayout.setObjectName(u"scrollFacturationLayout")
@@ -1323,7 +1316,7 @@ class Ui_PageParametres(object):
         self.scrollSauvegarde.setWidgetResizable(True)
         self.scrollSauvegardeContent = QWidget()
         self.scrollSauvegardeContent.setObjectName(u"scrollSauvegardeContent")
-        self.scrollSauvegardeContent.setGeometry(QRect(0, 0, 455, 784))
+        self.scrollSauvegardeContent.setGeometry(QRect(0, 0, 1000, 742))
         self.scrollSauvegardeLayout = QVBoxLayout(self.scrollSauvegardeContent)
         self.scrollSauvegardeLayout.setSpacing(16)
         self.scrollSauvegardeLayout.setObjectName(u"scrollSauvegardeLayout")
@@ -1385,6 +1378,7 @@ class Ui_PageParametres(object):
 
         self.spin_freq_save = QSpinBox(self.section_card6)
         self.spin_freq_save.setObjectName(u"spin_freq_save")
+        self.spin_freq_save.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_freq_save.setMinimum(1)
         self.spin_freq_save.setMaximum(90)
         self.spin_freq_save.setValue(7)
@@ -1399,6 +1393,7 @@ class Ui_PageParametres(object):
 
         self.spin_max_save = QSpinBox(self.section_card6)
         self.spin_max_save.setObjectName(u"spin_max_save")
+        self.spin_max_save.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_max_save.setMinimum(1)
         self.spin_max_save.setMaximum(100)
         self.spin_max_save.setValue(10)
@@ -1549,7 +1544,7 @@ class Ui_PageParametres(object):
         self.scrollSecurite.setWidgetResizable(True)
         self.scrollSecuriteContent = QWidget()
         self.scrollSecuriteContent.setObjectName(u"scrollSecuriteContent")
-        self.scrollSecuriteContent.setGeometry(QRect(0, 0, 700, 963))
+        self.scrollSecuriteContent.setGeometry(QRect(0, 0, 1000, 963))
         self.scrollSecuriteLayout = QVBoxLayout(self.scrollSecuriteContent)
         self.scrollSecuriteLayout.setSpacing(16)
         self.scrollSecuriteLayout.setObjectName(u"scrollSecuriteLayout")
@@ -1606,6 +1601,7 @@ class Ui_PageParametres(object):
 
         self.spin_pwd_min = QSpinBox(self.section_card8)
         self.spin_pwd_min.setObjectName(u"spin_pwd_min")
+        self.spin_pwd_min.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_pwd_min.setMinimum(4)
         self.spin_pwd_min.setMaximum(32)
         self.spin_pwd_min.setValue(8)
@@ -1620,6 +1616,7 @@ class Ui_PageParametres(object):
 
         self.spin_pwd_exp = QSpinBox(self.section_card8)
         self.spin_pwd_exp.setObjectName(u"spin_pwd_exp")
+        self.spin_pwd_exp.setButtonSymbols(QAbstractSpinBox.ButtonSymbols.NoButtons)
         self.spin_pwd_exp.setMaximum(3650)
         self.spin_pwd_exp.setValue(0)
 
@@ -1859,7 +1856,7 @@ class Ui_PageParametres(object):
         self.scrollImprimantes.setWidgetResizable(True)
         self.scrollImprimantesContent = QWidget()
         self.scrollImprimantesContent.setObjectName(u"scrollImprimantesContent")
-        self.scrollImprimantesContent.setGeometry(QRect(0, 0, 497, 668))
+        self.scrollImprimantesContent.setGeometry(QRect(0, 0, 1000, 640))
         self.scrollImprimantesLayout = QVBoxLayout(self.scrollImprimantesContent)
         self.scrollImprimantesLayout.setSpacing(16)
         self.scrollImprimantesLayout.setObjectName(u"scrollImprimantesLayout")
@@ -2064,7 +2061,7 @@ class Ui_PageParametres(object):
         self.scrollDanger.setWidgetResizable(True)
         self.scrollDangerContent = QWidget()
         self.scrollDangerContent.setObjectName(u"scrollDangerContent")
-        self.scrollDangerContent.setGeometry(QRect(0, 0, 409, 495))
+        self.scrollDangerContent.setGeometry(QRect(0, 0, 1010, 591))
         self.scrollDangerLayout = QVBoxLayout(self.scrollDangerContent)
         self.scrollDangerLayout.setSpacing(14)
         self.scrollDangerLayout.setObjectName(u"scrollDangerLayout")
@@ -2294,7 +2291,6 @@ class Ui_PageParametres(object):
     # setupUi
 
     def retranslateUi(self, PageParametres):
-        self.header_icon.setText("")
         self.page_title.setText(QCoreApplication.translate("PageParametres", u"Param\u00e8tres", None))
         self.page_subtitle.setText(QCoreApplication.translate("PageParametres", u"Configurez le comportement de l'application, la facturation et la s\u00e9curit\u00e9.", None))
         self.version_badge.setText(QCoreApplication.translate("PageParametres", u"NOVA PHARMA v2.0.0", None))

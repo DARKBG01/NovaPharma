@@ -46,7 +46,7 @@ class Add_produit(QtWidgets.QDialog, Ui_Dialog):
     def __init__(self, parent=None, user_id: str = None):
         super().__init__(parent)
         self.setupUi(self)
-        fix_all_spinboxes(self)
+        #fix_all_spinboxes(self)
 
         # Session
         self.user_id = user_id
@@ -56,7 +56,7 @@ class Add_produit(QtWidgets.QDialog, Ui_Dialog):
 
         # État
         self._auto_suggested_ref = True
-        self._marge = 30.0
+        self.marge = db.get_config("marge_benefice", 15)
 
         # Init
         self._load_config_defaults()
@@ -79,7 +79,7 @@ class Add_produit(QtWidgets.QDialog, Ui_Dialog):
     # ------------------------------------------------------------------
     def _load_config_defaults(self):
         try:
-            indice = db.get_config("indice_vente", 0.30)
+            indice = db.get_config("marge_benefice", 0.15)
             marge = float(indice) * 100 if float(indice) <= 1 else float(indice)
         except Exception:
             marge = 30.0

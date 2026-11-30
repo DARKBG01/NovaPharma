@@ -67,7 +67,6 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
         self._loading = False
 
         # ─── Init ───
-        self._setup_header()
         self._connect_signals()
         self._apply_permissions()
         self._install_server_config_button()
@@ -75,22 +74,11 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
         self._install_license_tab()  # ← AJOUT
         self._connect_monitoring_widgets()
         self._load_all()
-        self._fix_spinbox_alignment()
         self._mark_clean()
 
     # ══════════════════════════════════════════════════════════════
     # Setup
     # ══════════════════════════════════════════════════════════════
-    def _setup_header(self):
-        """Charge l'icône du header."""
-        try:
-            pix = QtGui.QPixmap(":/Icon/Icons/settings_white.svg")
-            if not pix.isNull():
-                self.header_icon.setPixmap(pix.scaled(
-                    24, 24, Qt.KeepAspectRatio, Qt.SmoothTransformation))
-                self.header_icon.setAlignment(Qt.AlignCenter)
-        except Exception:
-            logger.exception("Erreur chargement icône header")
 
     def _connect_signals(self):
         """Connecte tous les signaux des widgets."""
@@ -3103,29 +3091,6 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
             self.edit_backup_secondary.setEnabled(checked)
         if hasattr(self, "btn_browse_backup_secondary"):
             self.btn_browse_backup_secondary.setEnabled(checked)
-
-    # ══════════════════════════════════════════════════════════════
-    # Spinbox alignment — contourne bug Qt6 sur QSpinBox
-    # ══════════════════════════════════════════════════════════════
-    def _fix_spinbox_alignment(self) -> None:
-        """
-        Force l'alignement centré sur tous les QSpinBox/QDoubleSpinBox.
-        Le CSS qproperty-alignment ne marche pas sur QSpinBox (bug Qt6)
-        → setAlignment() en Python contourne.
-        """
-        names = (
-            "spin_marge", "spin_freq_save", "spin_max_save",
-            "spin_pwd_min", "spin_pwd_exp", "spin_seuil_stock",
-            "spin_max_postes", "spin_taux_change",
-        )
-        for name in names:
-            w = getattr(self, name, None)
-            if w is not None:
-                try:
-                    w.setAlignment(Qt.AlignCenter)
-                except Exception:
-                    logger.exception(
-                        "Erreur alignment spinbox %s", name)
 
 
 # ══════════════════════════════════════════════════════════════════
