@@ -51,7 +51,6 @@ class ConsentementDialog(QtWidgets.QDialog):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setWindowTitle("Consentements — Nova Pharma")
-        self.setMinimumSize(720, 640)
         self.setModal(True)
         self._build_ui()
 
@@ -1015,7 +1014,6 @@ class ConsentementDialog(QtWidgets.QDialog):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setWindowTitle("Consentements — Nova Pharma v2.0")
-        self.setMinimumSize(800, 720)
         self.setModal(True)
         self._build_ui()
 

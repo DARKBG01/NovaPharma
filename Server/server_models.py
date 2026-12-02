@@ -335,6 +335,7 @@ class UserCreate(BaseModel):
     password: Optional[str] = None
     must_change_password: bool = False
     permissions: list[str] = []
+    numero_caisse: Optional[str] = None      # ← AJOUT
 
 
 class UserUpdate(BaseModel):
@@ -372,7 +373,7 @@ class UserResponse(BaseModel):
     derniere_connexion: Optional[str] = None
     created_at: Optional[str] = None
     path_image: Optional[str] = None
-
+    numero_caisse: Optional[str] = None  # ← AJOUT
 
 class UserListResponse(BaseModel):
     total: int

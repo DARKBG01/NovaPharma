@@ -60,7 +60,6 @@ class HelpShortcutsDialog(QtWidgets.QDialog):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setWindowTitle("Raccourcis clavier — Nova Pharma")
-        self.setMinimumSize(720, 640)
         self.setModal(True)
         self._build_ui()
 

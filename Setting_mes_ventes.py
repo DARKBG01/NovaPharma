@@ -37,7 +37,6 @@ class Setting_mes_ventes(QtWidgets.QDialog):
         self._ventes = []
 
         self.setWindowTitle("Mes ventes du jour")
-        self.setMinimumSize(800, 600)
         self.setModal(True)
 
         self._build_ui()

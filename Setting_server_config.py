@@ -26,7 +26,6 @@ class ServerConfigDialog(QtWidgets.QDialog):
         super().__init__(parent)
         self.setObjectName("ServerConfigDialog")
         self.setWindowTitle("Configuration réseau — Nova Pharma")
-        self.setMinimumSize(760, 720)
         self.setModal(True)
 
         self._build_ui()

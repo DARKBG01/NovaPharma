@@ -270,6 +270,31 @@ def create_user(payload: UserCreate, request: Request):
     else:
         selected = _preset_for_role(payload.role)
 
+    # ─── Attribution automatique du code caisse ───
+    if not payload.numero_caisse and payload.role in (
+            "CAISSIER", "ADMIN", "UTILISATEUR"):
+        rows = db.query("SELECT code FROM Caisse ORDER BY code")
+        existing = {r["code"] for r in rows}
+        code_caisse = "01"
+        for n in range(1, 100):
+            c = f"{n:02d}"
+            if c not in existing:
+                code_caisse = c
+                break
+
+        # Crée la caisse si absente
+        if not db.query_one(
+                "SELECT 1 FROM Caisse WHERE code = ? LIMIT 1", (code_caisse,)):
+            db.execute(
+                "INSERT INTO Caisse (id, code, libelle, active) "
+                "VALUES (?, ?, ?, 1)",
+                (db.new_id(), code_caisse, f"Caisse {code_caisse}"))
+
+        payload.numero_caisse = code_caisse
+        logger.info(
+            "Nouveau user '%s' → code caisse %s",
+            payload.email, code_caisse)
+
     try:
         with db.transaction():
             db.execute(

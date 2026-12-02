@@ -385,6 +385,37 @@ class Setting_user_dialog(QtWidgets.QDialog, Ui_Dialog):
             return False, "Email ou téléphone déjà utilisé."
         return True, ""
 
+    def _get_next_caisse_code(self) -> str:
+        """
+        Retourne le prochain code caisse disponible (02, 03, ...).
+        Suppose que '01' existe déjà (caisse principale du serveur).
+        """
+        try:
+            rows = db.query("SELECT code FROM Caisse ORDER BY code")
+            existing = {r["code"] for r in rows}
+            for n in range(1, 100):
+                code = f"{n:02d}"
+                if code not in existing:
+                    return code
+            return "99"  # tout occupé
+        except Exception:
+            logger.exception("Erreur _get_next_caisse_code")
+            return "01"
+
+    def _ensure_caisse_exists(self, code: str) -> None:
+        """Crée l'entrée dans Caisse si absente."""
+        try:
+            if db.query_one(
+                    "SELECT 1 FROM Caisse WHERE code = ? LIMIT 1", (code,)):
+                return
+            db.execute(
+                "INSERT INTO Caisse (id, code, libelle, active) "
+                "VALUES (?, ?, ?, 1)",
+                (db.new_id(), code, f"Caisse {code}"))
+            logger.info("Caisse %s créée automatiquement", code)
+        except Exception:
+            logger.exception("Erreur création Caisse %s", code)
+
     # ══════════════════════════════════════════════════════════════
     def _on_save(self):
         self._hide_error()
@@ -406,6 +437,26 @@ class Setting_user_dialog(QtWidgets.QDialog, Ui_Dialog):
         must_change = 1 if self.chk_must_change.isChecked() else 0
 
         pwd_plain = self.inp_pwd.text()
+
+        # ═══════════════════════════════════════════════════════════════
+        # Code caisse — UNIQUEMENT à la création (update = conserve)
+        # ═══════════════════════════════════════════════════════════════
+        numero_caisse = None
+
+        if not self.user_id:
+            # ─── Création d'un nouvel utilisateur ───
+            if role in ("CAISSIER", "ADMIN", "UTILISATEUR"):
+                if is_client_mode():
+                    # Mode client : laisser le SERVEUR attribuer (pas de DB locale)
+                    numero_caisse = None
+                    logger.info("Création user (client) → code caisse par serveur")
+                else:
+                    # Mode local/serveur : calcul + création caisse
+                    numero_caisse = self._get_next_caisse_code()
+                    self._ensure_caisse_exists(numero_caisse)
+                    logger.info(
+                        "Création user (local) → code caisse attribué : %s",
+                        numero_caisse)
 
         selected = [k for k, c in self._perm_checkboxes.items()
                     if c.isChecked() and c.isEnabled()]
@@ -434,6 +485,7 @@ class Setting_user_dialog(QtWidgets.QDialog, Ui_Dialog):
                         "actif": actif,
                         "must_change_password": must_change,
                         "permissions": selected,
+                        "numero_caisse": numero_caisse,
                     }
                     if pwd_plain:
                         data["password"] = pwd_plain
@@ -537,10 +589,10 @@ class Setting_user_dialog(QtWidgets.QDialog, Ui_Dialog):
                         """INSERT INTO Utilisateur
                            (id, identifiant, prenom, nom, post_nom, sexe,
                             date_naissance, nationalite, email, numero,
-                            role, pswd_hash, actif, must_change_password)
-                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                            numero_caisse, role, pswd_hash, actif, must_change_password)
+                           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                         (new_id, identifiant, prenom, nom, post, sexe,
-                         ddn, natio, email, numero, role, pwd_hash,
+                         ddn, natio, email, numero, numero_caisse, role, pwd_hash,
                          actif, must_change))
 
                     self._set_user_permissions(new_id, selected_set)

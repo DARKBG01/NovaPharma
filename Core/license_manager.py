@@ -293,20 +293,21 @@ def _init_trial() -> dict:
     """Initialise ou recharge le stamp d'essai."""
     stamp = _read_trial()
     if stamp:
-        # Anti-recul d'horloge
-        last = stamp.get("last_seen", 0)
-        now = time.time()
+        # Anti-recul d'horloge (compare en INT, pas float)
+        last = int(stamp.get("last_seen", 0))
+        now = int(time.time())
         if now < last - CLOCK_TOLERANCE_SECONDS:
             logger.error("Recul d'horloge détecté")
             stamp["clock_tampered"] = True
-        stamp["last_seen"] = now
+        stamp["last_seen"] = now        # ← INT au lieu de float
         _write_trial(stamp)
         return stamp
 
-    # Première initialisation
+    # Première initialisation — TOUT en INT
+    now = int(time.time())
     stamp = {
-        "start": time.time(),
-        "last_seen": time.time(),
+        "start": now,
+        "last_seen": now,
         "install_id": hashlib.sha256(
             os.urandom(32)).hexdigest()[:16],
     }
@@ -338,11 +339,11 @@ def get_trial_days_left() -> int:
     if stamp.get("clock_tampered"):
         return -2
 
-    start = stamp.get("start", 0)
+    start = int(stamp.get("start", 0))
     if not start:
         return 0
 
-    elapsed = time.time() - start
+    elapsed = int(time.time() - start)
     remaining = TRIAL_DAYS * 86400 - elapsed
     if remaining <= 0:
         return 0
