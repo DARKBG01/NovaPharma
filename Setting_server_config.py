@@ -313,7 +313,6 @@ class ServerConfigDialog(QtWidgets.QDialog):
         # ═══════════════════════════════════════════════════════════
         header = QtWidgets.QFrame()
         header.setObjectName("header")
-        header.setMinimumHeight(110)
         header.setMaximumHeight(110)
 
         h = QtWidgets.QHBoxLayout(header)

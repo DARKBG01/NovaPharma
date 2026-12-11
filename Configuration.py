@@ -21,8 +21,6 @@ from PySide6 import QtWidgets, QtGui, QtCore
 
 from Database import db, seed, NATIONALITY_LIST
 from Interface_configuration import Ui_Wizard
-from Ui_helpers import fix_all_spinboxes
-
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -39,311 +37,6 @@ PHARMACY_TYPE_MAP = {
     "Moyenne": "MOYENNE",
     "Grande":  "GRANDE",
 }
-
-
-
-# ══════════════════════════════════════════════════════════════════
-# Dialogue consentements
-# ══════════════════════════════════════════════════════════════════
-class ConsentementDialog(QtWidgets.QDialog):
-    """Dialogue de consentements avec textes complets."""
-
-    def __init__(self, parent=None):
-        super().__init__(parent)
-        self.setWindowTitle("Consentements — Nova Pharma")
-        self.setModal(True)
-        self._build_ui()
-
-
-    def _build_ui(self):
-        self.setStyleSheet("""
-            QDialog { background: #f0f4f8; }
-            QLabel { color: #334155; background: transparent; }
-            QLabel#title {
-                color: #023E8A; font-size: 18px; font-weight: 800;
-            }
-            QLabel#sub {
-                color: #64748b; font-size: 12px;
-            }
-            QFrame#card {
-                background: #ffffff;
-                border: 1px solid #e2e8f0;
-                border-radius: 12px;
-            }
-            QFrame#card QLabel { background: transparent; }
-            QTextEdit {
-                background: #f8fafc;
-                border: 1px solid #e2e8f0;
-                border-radius: 8px;
-                padding: 12px;
-                color: #1e293b;
-                font-size: 12px;
-            }
-            QCheckBox {
-                font-size: 13px; font-weight: 600;
-                color: #0f172a; spacing: 10px;
-            }
-            QPushButton {
-                background: #0077B6; color: white;
-                border: none; border-radius: 10px;
-                padding: 10px 24px; font-weight: 700;
-                font-size: 12px; min-width: 140px;
-            }
-            QPushButton:hover { background: #023E8A; }
-            QPushButton#btn_cancel {
-                background: transparent; color: #64748b;
-                border: 1.5px solid #e2e8f0;
-            }
-        """)
-
-        v = QtWidgets.QVBoxLayout(self)
-        v.setContentsMargins(24, 20, 24, 20)
-        v.setSpacing(14)
-
-        # Header
-        t = QtWidgets.QLabel("Consentements & Conditions")
-        t.setObjectName("title")
-        v.addWidget(t)
-
-        s = QtWidgets.QLabel(
-            "Lisez attentivement chaque section ci-dessous. "
-            "Les deux premiers consentements sont indépendants "
-            "et facultatifs. Les CGU sont obligatoires.")
-        s.setObjectName("sub")
-        s.setWordWrap(True)
-        v.addWidget(s)
-
-        # Scroll
-        scroll = QtWidgets.QScrollArea()
-        scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QtWidgets.QFrame.NoFrame)
-        scroll.setStyleSheet("background: transparent;")
-
-        content = QtWidgets.QWidget()
-        content.setStyleSheet("background: transparent;")
-        cv = QtWidgets.QVBoxLayout(content)
-        cv.setContentsMargins(0, 0, 0, 0)
-        cv.setSpacing(14)
-
-        # ─── 1. CGU (obligatoire) ───
-        self.check_cgu = self._make_section(
-            cv, "1. Conditions Générales d'Utilisation (obligatoire)",
-            CGU_TEXT, "J'ai lu et j'accepte les CGU de Nova Pharma.",
-            checked=True)
-
-        # ─── 2. Sauvegarde (indépendant) ───
-        self.check_sauvegarde = self._make_section(
-            cv, "2. Sauvegarde automatique des données",
-            SAUVEGARDE_TEXT,
-            "J'accepte la sauvegarde automatique de mes données.",
-            checked=True)
-
-        # ─── 3. IA anonymisée (facultatif) ───
-        self.check_ia = self._make_section(
-            cv, "3. Utilisation anonymisée pour amélioration (facultatif)",
-            IA_TEXT,
-            "J'accepte l'utilisation anonymisée de mes données de vente "
-            "pour améliorer Nova Pharma.",
-            checked=False)
-
-        cv.addStretch()
-        scroll.setWidget(content)
-        v.addWidget(scroll, 1)
-
-        # Footer
-        hf = QtWidgets.QHBoxLayout()
-        hf.addStretch()
-        btn_cancel = QtWidgets.QPushButton("Annuler")
-        btn_cancel.setObjectName("btn_cancel")
-        btn_cancel.clicked.connect(self.reject)
-        hf.addWidget(btn_cancel)
-
-        btn_ok = QtWidgets.QPushButton("J'accepte et je continue")
-        btn_ok.clicked.connect(self._on_accept)
-        hf.addWidget(btn_ok)
-        v.addLayout(hf)
-
-    def _make_section(self, layout, titre, texte, checkbox_text,
-                      checked=False):
-        """Crée une section avec texte détaillé + checkbox."""
-        card = QtWidgets.QFrame()
-        card.setObjectName("card")
-        cv = QtWidgets.QVBoxLayout(card)
-        cv.setContentsMargins(20, 16, 20, 16)
-        cv.setSpacing(10)
-
-        tl = QtWidgets.QLabel(titre)
-        tl.setStyleSheet(
-            "color: #023E8A; font-size: 13px; font-weight: 800;")
-        cv.addWidget(tl)
-
-        txt = QtWidgets.QTextEdit()
-        txt.setPlainText(texte)
-        txt.setReadOnly(True)
-        txt.setMinimumHeight(130)
-        txt.setMaximumHeight(180)
-        cv.addWidget(txt)
-
-        chk = QtWidgets.QCheckBox(checkbox_text)
-        chk.setChecked(checked)
-        cv.addWidget(chk)
-
-        layout.addWidget(card)
-        return chk
-
-    def _on_accept(self):
-        if not self.check_cgu.isChecked():
-            QtWidgets.QMessageBox.warning(
-                self, "CGU obligatoires",
-                "Vous devez accepter les Conditions Générales "
-                "d'Utilisation pour continuer.")
-            return
-        self.accept()
-
-    def resultats(self):
-        return (
-            self.check_sauvegarde.isChecked(),
-            self.check_ia.isChecked(),
-            self.check_cgu.isChecked(),
-        )
-
-
-# ══════════════════════════════════════════════════════════════════
-# Textes détaillés v2.0
-# ══════════════════════════════════════════════════════════════════
-CGU_TEXT = """CONDITIONS GÉNÉRALES D'UTILISATION — NOVA PHARMA v2.0
-
-1. OBJET
-Nova Pharma est un logiciel de gestion pharmaceutique destiné aux
-officines. Il permet la gestion des ventes, du stock, des clients,
-des fournisseurs, des rapports et de la traçabilité des actions.
-
-2. LICENCE D'UTILISATION
-L'utilisation de Nova Pharma est accordée sous licence propriétaire
-non transférable. Vous ne pouvez pas copier, distribuer, revendre,
-modifier, décompiler ou contourner les mécanismes de sécurité.
-
-3. RESPONSABILITÉ DE L'UTILISATEUR
-L'utilisateur est seul responsable :
-  • De la véracité des données saisies
-  • Du respect des réglementations pharmaceutiques locales
-  • De la sauvegarde régulière de ses données
-  • De la confidentialité de ses identifiants
-  • De la protection physique de son matériel
-
-4. EXONÉRATION DE RESPONSABILITÉ
-TEAM NOVA fournit Nova Pharma "en l'état". TEAM NOVA ne saurait
-être tenu responsable :
-  • Des pertes de données (panne, vol, virus, ransomware)
-  • Des erreurs de saisie ou de manipulation
-  • Des conséquences commerciales ou financières
-  • Des dommages indirects, matériels ou immatériels
-  • D'une interruption d'activité, quelle qu'en soit la cause
-  • D'une mauvaise utilisation du logiciel
-  • D'un défaut de sauvegarde par l'utilisateur
-
-L'utilisateur utilise Nova Pharma sous sa seule responsabilité.
-
-5. MAINTENANCE & SUPPORT
-Les conditions de maintenance et de support sont définies par un
-contrat séparé entre l'utilisateur et TEAM NOVA. Les interventions
-de maintenance gratuite peuvent être limitées dans le temps (ex:
-3 mois après l'installation). Au-delà, toute intervention est
-facturée selon les tarifs en vigueur de TEAM NOVA.
-
-6. DONNÉES PERSONNELLES
-Les données des clients (nom, téléphone, adresse, etc.) sont stockées
-localement sur votre serveur. Vous vous engagez à respecter la
-confidentialité de ces informations conformément aux lois en vigueur.
-
-7. SUPPORT & MISES À JOUR
-Le support technique est disponible via teamnovaoff@gmail.com.
-Les mises à jour sont fournies à la discrétion de TEAM NOVA.
-
-8. RÉSILIATION
-La licence peut être révoquée en cas de non-respect de ces conditions.
-
-9. DROIT APPLICABLE
-Ces conditions sont régies par les lois de la République
-Démocratique du Congo.
-
-En acceptant, vous reconnaissez avoir lu et compris l'intégralité
-de ces conditions."""
-
-
-SAUVEGARDE_TEXT = """SAUVEGARDE AUTOMATIQUE DES DONNÉES
-
-Nova Pharma peut sauvegarder automatiquement vos données selon
-une politique de rétention configurable :
-  • Quotidienne : 7 dernières archives
-  • Hebdomadaire : 4 dernières archives
-  • Mensuelle : 12 dernières archives
-  • Annuelle : 5 dernières archives
-
-CE QUE ÇA FAIT :
-  • Création d'archives ZIP chiffrées (AES-256)
-  • Stockage local ou sur USB/NAS/réseau
-  • Détection automatique des besoins de sauvegarde
-  • Mot de passe dérivé de l'empreinte machine
-
-CE QUE ÇA NE FAIT PAS :
-  • Aucune donnée n'est transmise sur Internet
-  • Aucune donnée n'est lue par un tiers
-
-RISQUES SANS SAUVEGARDE :
-  • Perte totale en cas de panne disque
-  • Aucun recours en cas de ransomware
-  • Perte de l'historique comptable
-
-Cette option est INDÉPENDANTE et FACULTATIVE. Vous pouvez
-activer/désactiver la sauvegarde à tout moment dans les Paramètres."""
-
-
-IA_TEXT = """UTILISATION ANONYMISÉE POUR ÉTUDE DE MARCHÉ (FACULTATIF)
-
-En acceptant cette option, vous autorisez TEAM NOVA à extraire
-périodiquement de votre base des données ANONYMISÉES pour :
-
-  1. ÉTUDIER LE MARCHÉ PHARMACEUTIQUE
-     Comprendre les tendances de consommation, les produits les
-     plus vendus par région, les variations saisonnières.
-
-  2. AMÉLIORER NOS MODÈLES D'INTELLIGENCE ARTIFICIELLE
-     Développer des outils d'aide à la décision pour les pharmacies
-     (prévision de stock, suggestions de réapprovisionnement).
-
-DONNÉES EXTRAITES (ANONYMISÉES) :
-  ✓ Noms de produits vendus
-  ✓ Catégories de produits
-  ✓ Quantités vendues
-  ✓ Prix de vente (agrégés, sans lien avec des clients)
-  ✓ Statistiques journalières et horaires
-  ✓ Nombre de ventes par jour
-
-DONNÉES JAMAIS EXTRAITES :
-  ✗ Noms des clients
-  ✗ Téléphones, emails, adresses des clients
-  ✗ Noms des utilisateurs (caissiers, admins)
-  ✗ Nom de votre pharmacie
-  ✗ Adresse IP, identifiants machine
-  ✗ Toute information permettant de vous identifier
-
-CONFIDENTIALITÉ :
-  • Un identifiant unique et irréversible (hash) remplace
-    le nom de votre pharmacie
-  • Impossible de relier les données à votre établissement
-  • Aucune transmission automatique : les extractions sont
-    faites manuellement par le développeur avec votre accord
-
-DROIT DE RETRAIT :
-Vous pouvez retirer votre consentement à tout moment en modifiant
-cette option dans les Paramètres. Les extractions futures seront
-alors refusées.
-
-Cette option est TOTALEMENT FACULTATIVE. Refuser n'a AUCUNE
-conséquence sur l'utilisation de Nova Pharma. Conformément aux
-lois sur la protection des données, votre refus est libre et
-sans justification."""
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -377,7 +70,6 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
 
         # Installe l'UI de base
         self.setupUi(self)
-        fix_all_spinboxes(self)
 
         # Corrections valeurs par défaut
         self.input_profit_margin.setMinimum(0.0)
@@ -385,7 +77,7 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
         self.input_profit_margin.setValue(30.0)
         self.input_profit_margin.setSuffix(" %")
 
-        # Initialisation DB
+        # Initialisation DB (AVANT toute interaction utilisateur)
         self._init_database()
 
         # Connexions
@@ -395,8 +87,13 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
         # État initial
         self._update_password_hint()
         self._update_age_from_dob()
+        self._update_finish_state()
 
         self.input_nationality.addItems(NATIONALITY_LIST)
+
+        # ✅ Affichage APRÈS init complète : si la DB crash, aucune
+        # fenêtre fantôme n'est visible.
+        self.showMaximized()
 
     # ------------------------------------------------------------------
     # DB
@@ -481,17 +178,32 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
 
         # Page client config
         self.btn_client_test.clicked.connect(self._on_client_test)
-        self.input_client_host.textChanged.connect(self._on_client_input_changed)
+        self.input_client_host.textChanged.connect(
+            self._on_client_input_changed)
+        # ✅ Correction : le port invalide aussi le test
+        self.input_client_port.valueChanged.connect(
+            self._on_client_input_changed)
 
-        # Finish
-        self.button(self.WizardButton.FinishButton).clicked.connect(
-            self._on_finish)
+        # ✅ Correction : 'accepted' (après validation OK) au lieu de
+        # 'FinishButton.clicked' (avant validation).
+        self.accepted.connect(self._on_finish)
+        self.currentIdChanged.connect(self._update_finish_state)
 
     def _on_client_input_changed(self):
         self._client_test_ok = False
         self._set_client_test_result(
             "Saisissez l'adresse IP puis cliquez sur "
             "« Tester la connexion ».", "info")
+
+    def _update_finish_state(self):
+        """Active/désactive Terminer selon le contexte."""
+        btn = self.button(self.WizardButton.FinishButton)
+        if btn is None:
+            return
+        if self.currentId() == self.PAGE_CLIENT_SUMMARY:
+            btn.setEnabled(self._client_test_ok)
+        else:
+            btn.setEnabled(True)
 
     # ------------------------------------------------------------------
     # Navigation dynamique
@@ -693,14 +405,26 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
         return True
 
     def _validate_summary_page(self):
-        checkbox = getattr(self, "checkbox_cgu", None)
-        if checkbox is None:
-            return True
-        if not checkbox.isChecked():
-            QtWidgets.QMessageBox.warning(
-                self, "Conditions requises",
-                "Acceptez les conditions d'utilisation.")
+        """Affiche les consentements ET persiste côté serveur.
+
+        Si la persistance échoue, on reste sur la page pour que
+        l'utilisateur puisse réessayer sans tout retaper.
+        """
+        dialog = ConsentementDialog(self)
+        if dialog.exec() != QtWidgets.QDialog.Accepted:
             return False
+
+        accepte_sauvegarde, accepte_ia, accepte_cgu = dialog.resultats()
+
+        try:
+            self._persist_serveur(accepte_sauvegarde, accepte_ia)
+        except Exception as e:
+            logging.exception("Échec enregistrement config serveur")
+            QtWidgets.QMessageBox.critical(
+                self, "Erreur",
+                f"Impossible d'enregistrer :\n{e}")
+            return False  # ← wizard reste ouvert, réessai possible
+
         return True
 
     def _validate_client_config_page(self):
@@ -863,6 +587,8 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
         lbl.setProperty("status", status)
         lbl.style().unpolish(lbl)
         lbl.style().polish(lbl)
+        # ✅ Reflète l'état sur le bouton Terminer
+        self._update_finish_state()
 
     # ------------------------------------------------------------------
     # Initialisation de la page client summary
@@ -877,7 +603,7 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
             pass
 
     # ------------------------------------------------------------------
-    # FINISH
+    # FINISH — déclenché via le signal 'accepted' APRÈS validation OK
     # ------------------------------------------------------------------
     def _on_finish(self):
         if self._type_choice == "client":
@@ -888,21 +614,8 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
                 "Connectez-vous avec vos identifiants.")
             return
 
-        # Serveur : consentements + persistance
-        dialog = ConsentementDialog(self)
-        if dialog.exec() != QtWidgets.QDialog.Accepted:
-            return
-        accepte_sauvegarde, accepte_ia, accepte_cgu = dialog.resultats()
-
-        try:
-            self._persist_serveur(accepte_sauvegarde, accepte_ia)
-        except Exception as e:
-            logging.exception("Échec enregistrement config serveur")
-            QtWidgets.QMessageBox.critical(
-                self, "Erreur",
-                f"Impossible d'enregistrer :\n{e}")
-            return
-
+        # Serveur : la persistance a déjà eu lieu dans
+        # _validate_summary_page(). Ici on confirme juste à l'utilisateur.
         QtWidgets.QMessageBox.information(
             self, "Configuration terminée",
             "NovaPharma est prêt (mode Serveur).")
@@ -1008,228 +721,587 @@ class Configuration(QtWidgets.QWizard, Ui_Wizard):
             super().closeEvent(event)
 
 
+# ══════════════════════════════════════════════════════════════════
+# Dialogue de consentements
+# ══════════════════════════════════════════════════════════════════
 class ConsentementDialog(QtWidgets.QDialog):
-    """Dialogue de consentements v2.0 avec 3 sections séparées."""
+    """Dialogue de consentements Nova Pharma — design premium v2.1.
+
+    Trois sections indépendantes :
+        1. CGU (obligatoire)      → bloque le bouton Continuer tant
+                                     que non cochée
+        2. Sauvegarde (facultatif) → coché par défaut (recommandé)
+        3. IA anonymisée (facultatif) → décoché par défaut
+
+    API compatible v2.0 :
+        • .check_cgu, .check_sauvegarde, .check_ia : QCheckBox
+        • .resultats() -> (sauvegarde, ia, cgu) : tuple[bool, bool, bool]
+    """
+
+    MIN_WIDTH   = 820
+    MIN_HEIGHT  = 680
+    DEFAULT_W   = 940
+    DEFAULT_H   = 800
 
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Consentements — Nova Pharma v2.0")
+        self.setWindowTitle("Consentements — Nova Pharma")
         self.setModal(True)
+        self.setMinimumSize(self.MIN_WIDTH, self.MIN_HEIGHT)
+        self.resize(self.DEFAULT_W, self.DEFAULT_H)
+
         self._build_ui()
+        self._connect_shortcuts()
+        self._refresh_state()
 
+    # ─────────────────────────────────────────────────────────────────
+    # Construction
+    # ─────────────────────────────────────────────────────────────────
     def _build_ui(self):
-        self.setStyleSheet("""
-            QDialog { background: #f0f4f8; }
-            QLabel { color: #334155; background: transparent; }
-            QLabel#title {
-                color: #023E8A; font-size: 20px; font-weight: 800;
-            }
-            QLabel#sub {
-                color: #64748b; font-size: 12px;
-            }
-            QFrame#card {
-                background: #ffffff;
-                border: 1px solid #e2e8f0;
-                border-radius: 12px;
-            }
-            QFrame#card_mandatory {
-                background: #ffffff;
-                border: 2px solid #dc2626;
-                border-radius: 12px;
-            }
-            QFrame#card_optional {
-                background: #ffffff;
-                border: 1px solid #e2e8f0;
-                border-radius: 12px;
-            }
-            QFrame#card QLabel { background: transparent; }
-            QTextEdit {
-                background: #f8fafc;
-                border: 1px solid #e2e8f0;
-                border-radius: 8px;
-                padding: 12px;
-                color: #1e293b;
-                font-size: 12px;
-            }
-            QCheckBox {
-                font-size: 13px; font-weight: 600;
-                color: #0f172a; spacing: 10px;
-            }
-            QCheckBox#cb_mandatory {
-                color: #dc2626; font-weight: 700;
-            }
-            QLabel#badge_mandatory {
-                background: #fef2f2; color: #b91c1c;
-                border: 1px solid #fecaca; border-radius: 6px;
-                padding: 3px 10px; font-size: 10px; font-weight: 800;
-            }
-            QLabel#badge_optional {
-                background: #f0fdf4; color: #15803d;
-                border: 1px solid #bbf7d0; border-radius: 6px;
-                padding: 3px 10px; font-size: 10px; font-weight: 800;
-            }
-            QLabel#badge_disabled {
-                background: #f8fafc; color: #64748b;
-                border: 1px solid #e2e8f0; border-radius: 6px;
-                padding: 3px 10px; font-size: 10px; font-weight: 800;
-            }
-            QPushButton {
-                background: #0077B6; color: white;
-                border: none; border-radius: 10px;
-                padding: 10px 24px; font-weight: 700;
-                font-size: 12px; min-width: 140px;
-            }
-            QPushButton:hover { background: #023E8A; }
-            QPushButton#btn_cancel {
-                background: transparent; color: #64748b;
-                border: 1.5px solid #e2e8f0;
-            }
-            QPushButton#btn_cancel:hover {
-                background: #fef2f2; color: #dc2626;
-                border-color: #fecaca;
-            }
-        """)
+        self.setStyleSheet(self._stylesheet())
 
-        v = QtWidgets.QVBoxLayout(self)
-        v.setContentsMargins(24, 20, 24, 20)
-        v.setSpacing(12)
+        root = QtWidgets.QVBoxLayout(self)
+        root.setContentsMargins(0, 0, 0, 0)
+        root.setSpacing(0)
 
-        # Header
-        t = QtWidgets.QLabel("Consentements & Conditions")
-        t.setObjectName("title")
-        v.addWidget(t)
+        root.addWidget(self._build_header())
+        root.addWidget(self._build_body(), 1)
+        root.addWidget(self._build_footer())
 
-        s = QtWidgets.QLabel(
-            "Lisez chaque section. Les CGU sont OBLIGATOIRES. Les 2 autres "
-            "sont FACULTATIVES et indépendantes. Vous pouvez les refuser "
-            "sans aucune conséquence sur l'utilisation de Nova Pharma.")
-        s.setObjectName("sub")
-        s.setWordWrap(True)
-        v.addWidget(s)
+    def _build_header(self) -> QtWidgets.QFrame:
+        header = QtWidgets.QFrame()
+        header.setObjectName("header")
+        header.setFixedHeight(110)
 
-        # Scroll
+        h = QtWidgets.QHBoxLayout(header)
+        h.setContentsMargins(32, 24, 32, 24)
+        h.setSpacing(18)
+
+        icon = QtWidgets.QLabel()
+        icon.setObjectName("header_icon")
+        icon.setFixedSize(56, 56)
+        icon.setAlignment(QtCore.Qt.AlignCenter)
+        icon.setPixmap(
+            self.style()
+            .standardIcon(self._sp("SP_MessageBoxInformation"))
+            .pixmap(34, 34)
+        )
+        h.addWidget(icon)
+
+        tv = QtWidgets.QVBoxLayout()
+        tv.setSpacing(4)
+
+        title = QtWidgets.QLabel("Consentements & Conditions")
+        title.setObjectName("header_title")
+        tv.addWidget(title)
+
+        subtitle = QtWidgets.QLabel(
+            "Lisez chaque section avant de valider. "
+            "Les CGU sont obligatoires ; les autres options "
+            "sont facultatives et indépendantes."
+        )
+        subtitle.setObjectName("header_subtitle")
+        subtitle.setWordWrap(True)
+        tv.addWidget(subtitle)
+
+        h.addLayout(tv, 1)
+        return header
+
+    def _build_body(self) -> QtWidgets.QScrollArea:
         scroll = QtWidgets.QScrollArea()
         scroll.setWidgetResizable(True)
         scroll.setFrameShape(QtWidgets.QFrame.NoFrame)
-        scroll.setStyleSheet("background: transparent;")
+        scroll.setObjectName("body_scroll")
 
         content = QtWidgets.QWidget()
-        content.setStyleSheet("background: transparent;")
-        cv = QtWidgets.QVBoxLayout(content)
-        cv.setContentsMargins(0, 0, 0, 0)
-        cv.setSpacing(14)
+        content.setObjectName("body_content")
 
-        # ─── 1. CGU (OBLIGATOIRE) ───
+        cv = QtWidgets.QVBoxLayout(content)
+        cv.setContentsMargins(32, 24, 32, 24)
+        cv.setSpacing(16)
+
         self.check_cgu = self._make_section(
-            cv, "1. Conditions Générales d'Utilisation",
-            CGU_TEXT,
-            "J'ai lu et j'accepte les CGU de Nova Pharma. "
-            "(OBLIGATOIRE)",
+            cv,
+            number=1,
+            title="Conditions Générales d'Utilisation",
+            text=CGU_TEXT,
+            checkbox_text="J'ai lu et j'accepte les CGU de Nova Pharma.",
             checked=True,
             mandatory=True,
-            badge_text="OBLIGATOIRE")
+            badge="OBLIGATOIRE",
+        )
 
-        # ─── 2. Sauvegarde (FACULTATIF, coché) ───
         self.check_sauvegarde = self._make_section(
-            cv, "2. Sauvegarde automatique des données",
-            SAUVEGARDE_TEXT,
-            "J'accepte la sauvegarde automatique de mes données. "
-            "(FACULTATIF - recommandé)",
+            cv,
+            number=2,
+            title="Sauvegarde automatique des données",
+            text=SAUVEGARDE_TEXT,
+            checkbox_text=(
+                "J'accepte la sauvegarde automatique de mes données. "
+                "(recommandé)"
+            ),
             checked=True,
             mandatory=False,
-            badge_text="FACULTATIF")
+            badge="FACULTATIF",
+        )
 
-        # ─── 3. IA anonymisée (FACULTATIF, DÉCOCHÉ) ───
         self.check_ia = self._make_section(
-            cv, "3. Extraction anonymisée pour étude de marché",
-            IA_TEXT,
-            "J'autorise l'extraction de données ANONYMISÉES pour "
-            "l'étude de marché et l'amélioration des modèles IA. "
-            "(FACULTATIF - décoché par défaut)",
+            cv,
+            number=3,
+            title="Extraction anonymisée pour étude de marché",
+            text=IA_TEXT,
+            checkbox_text=(
+                "J'autorise l'extraction de données ANONYMISÉES "
+                "pour améliorer Nova Pharma."
+            ),
             checked=False,
             mandatory=False,
-            badge_text="FACULTATIF - NON COCHÉ")
+            badge="FACULTATIF",
+        )
 
         cv.addStretch()
         scroll.setWidget(content)
-        v.addWidget(scroll, 1)
+        return scroll
 
-        # Footer
-        hf = QtWidgets.QHBoxLayout()
-        hf.addStretch()
+    def _build_footer(self) -> QtWidgets.QFrame:
+        footer = QtWidgets.QFrame()
+        footer.setObjectName("footer")
+        footer.setFixedHeight(84)
 
-        btn_cancel = QtWidgets.QPushButton("Annuler")
-        btn_cancel.setObjectName("btn_cancel")
-        btn_cancel.clicked.connect(self.reject)
-        hf.addWidget(btn_cancel)
+        h = QtWidgets.QHBoxLayout(footer)
+        h.setContentsMargins(32, 18, 32, 18)
+        h.setSpacing(14)
 
-        btn_ok = QtWidgets.QPushButton("Valider mes choix")
-        btn_ok.clicked.connect(self._on_accept)
-        hf.addWidget(btn_ok)
-        v.addLayout(hf)
+        self.label_counter = QtWidgets.QLabel()
+        self.label_counter.setObjectName("counter")
+        h.addWidget(self.label_counter)
 
-    def _make_section(self, layout, titre, texte, checkbox_text,
-                      checked=False, mandatory=False, badge_text=""):
-        """Crée une section avec texte détaillé + checkbox."""
-        card = QtWidgets.QFrame()
-        card.setObjectName("card_mandatory" if mandatory else "card_optional")
-        cv = QtWidgets.QVBoxLayout(card)
-        cv.setContentsMargins(20, 16, 20, 16)
-        cv.setSpacing(10)
-
-        # Titre + badge
-        h = QtWidgets.QHBoxLayout()
-        h.setSpacing(10)
-
-        tl = QtWidgets.QLabel(titre)
-        tl.setStyleSheet(
-            "color: #023E8A; font-size: 13px; font-weight: 800;")
-        h.addWidget(tl)
         h.addStretch()
 
-        if badge_text:
-            badge = QtWidgets.QLabel(badge_text)
-            if mandatory:
-                badge.setObjectName("badge_mandatory")
-            elif "NON COCHÉ" in badge_text:
-                badge.setObjectName("badge_disabled")
-            else:
-                badge.setObjectName("badge_optional")
-            h.addWidget(badge)
+        self.btn_cancel = QtWidgets.QPushButton("Annuler")
+        self.btn_cancel.setObjectName("btn_cancel")
+        self.btn_cancel.setCursor(QtCore.Qt.PointingHandCursor)
+        self.btn_cancel.clicked.connect(self.reject)
+        h.addWidget(self.btn_cancel)
 
-        cv.addLayout(h)
+        self.btn_continue = QtWidgets.QPushButton(
+            "  J'accepte et je continue")
+        self.btn_continue.setObjectName("btn_continue")
+        self.btn_continue.setCursor(QtCore.Qt.PointingHandCursor)
+        self.btn_continue.setToolTip(
+            "Acceptez les CGU pour activer ce bouton. (Ctrl+Entrée)"
+        )
+        self.btn_continue.clicked.connect(self._on_accept)
+        h.addWidget(self.btn_continue)
 
-        # Texte
+        return footer
+
+    # ─────────────────────────────────────────────────────────────────
+    # Construction d'une section
+    # ─────────────────────────────────────────────────────────────────
+    def _make_section(
+        self, layout, *, number: int, title: str, text: str,
+        checkbox_text: str, checked: bool,
+        mandatory: bool, badge: str,
+    ) -> QtWidgets.QCheckBox:
+        card = QtWidgets.QFrame()
+        card.setObjectName("card_mandatory" if mandatory else "card")
+
+        cv = QtWidgets.QVBoxLayout(card)
+        cv.setContentsMargins(22, 18, 22, 18)
+        cv.setSpacing(12)
+
+        # Ligne du haut : numéro + titre + badge
+        top = QtWidgets.QHBoxLayout()
+        top.setSpacing(12)
+
+        num = QtWidgets.QLabel(str(number))
+        num.setObjectName("num_mandatory" if mandatory else "num")
+        num.setFixedSize(32, 32)
+        num.setAlignment(QtCore.Qt.AlignCenter)
+        top.addWidget(num)
+
+        tl = QtWidgets.QLabel(title)
+        tl.setObjectName("section_title")
+        top.addWidget(tl, 1)
+
+        bdg = QtWidgets.QLabel(badge)
+        bdg.setObjectName(
+            "badge_mandatory" if mandatory else "badge_optional"
+        )
+        top.addWidget(bdg)
+
+        cv.addLayout(top)
+
+        # Texte scrollable de la section
         txt = QtWidgets.QTextEdit()
-        txt.setPlainText(texte)
+        txt.setObjectName("section_text")
+        txt.setPlainText(text)
         txt.setReadOnly(True)
-        txt.setMinimumHeight(140)
-        txt.setMaximumHeight(200)
+        txt.setMinimumHeight(150)
+        txt.setMaximumHeight(230)
         cv.addWidget(txt)
 
-        # Checkbox
+        # Checkbox d'acceptation
         chk = QtWidgets.QCheckBox(checkbox_text)
         chk.setChecked(checked)
         if mandatory:
             chk.setObjectName("cb_mandatory")
+        chk.toggled.connect(self._refresh_state)
         cv.addWidget(chk)
 
         layout.addWidget(card)
         return chk
 
+    # ─────────────────────────────────────────────────────────────────
+    # État dynamique
+    # ─────────────────────────────────────────────────────────────────
+    def _refresh_state(self):
+        """Met à jour le compteur et l'état du bouton Continuer."""
+        checkboxes = (
+            self.check_cgu,
+            self.check_sauvegarde,
+            self.check_ia,
+        )
+        accepted = sum(1 for cb in checkboxes if cb.isChecked())
+
+        if accepted == 3:
+            self.label_counter.setText("✓  3/3 acceptés")
+            self.label_counter.setProperty("state", "full")
+        elif accepted == 0:
+            self.label_counter.setText("0/3 acceptés")
+            self.label_counter.setProperty("state", "empty")
+        else:
+            self.label_counter.setText(f"{accepted}/3 acceptés")
+            self.label_counter.setProperty("state", "partial")
+
+        self.label_counter.style().unpolish(self.label_counter)
+        self.label_counter.style().polish(self.label_counter)
+
+        # Bouton Continuer : exige les CGU
+        self.btn_continue.setEnabled(self.check_cgu.isChecked())
+
+    # ─────────────────────────────────────────────────────────────────
+    # Actions
+    # ─────────────────────────────────────────────────────────────────
     def _on_accept(self):
         if not self.check_cgu.isChecked():
             QtWidgets.QMessageBox.warning(
                 self, "CGU obligatoires",
                 "Vous devez accepter les Conditions Générales "
                 "d'Utilisation pour continuer.\n\n"
-                "Les 2 autres options sont facultatives.")
+                "Les 2 autres options restent facultatives.",
+            )
             return
         self.accept()
 
+    def _connect_shortcuts(self):
+        QtGui.QShortcut(
+            QtGui.QKeySequence("Ctrl+Return"),
+            self, activated=self._on_accept,
+        )
+        QtGui.QShortcut(
+            QtGui.QKeySequence("Escape"),
+            self, activated=self.reject,
+        )
+
     def resultats(self):
+        """API compatible v2.0 : (sauvegarde, ia, cgu)."""
         return (
             self.check_sauvegarde.isChecked(),
             self.check_ia.isChecked(),
             self.check_cgu.isChecked(),
         )
+
+    # ─────────────────────────────────────────────────────────────────
+    # Helpers
+    # ─────────────────────────────────────────────────────────────────
+    def _sp(self, name: str):
+        """Récupère un StandardPixmap compatible PySide2 / PySide6."""
+        try:
+            return getattr(QtWidgets.QStyle.StandardPixmap, name)
+        except AttributeError:
+            return getattr(QtWidgets.QStyle, name)
+
+    # ─────────────────────────────────────────────────────────────────
+    # Style
+    # ─────────────────────────────────────────────────────────────────
+    def _stylesheet(self) -> str:
+        return """
+            QDialog { background: #f0f4f8; }
+            QLabel { color: #334155; background: transparent; }
+
+            /* ─── HEADER GRADIENT (assorti au wizard) ─── */
+            QFrame#header {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                    stop:0 #023E8A, stop:0.4 #0077B6, stop:1 #00B4D8);
+                border-bottom: 2px solid #00B4D8;
+            }
+            QLabel#header_icon {
+                background: rgba(255, 255, 255, 0.18);
+                border-radius: 28px;
+            }
+            QLabel#header_title {
+                color: #ffffff; font-size: 21px; font-weight: 800;
+                background: transparent; letter-spacing: 0.3px;
+            }
+            QLabel#header_subtitle {
+                color: #CAF0F8; font-size: 12px;
+                background: transparent;
+            }
+
+            /* ─── SCROLL / BODY ─── */
+            QScrollArea#body_scroll { background: transparent; border: none; }
+            QWidget#body_content { background: transparent; }
+
+            /* ─── CARDS ─── */
+            QFrame#card {
+                background: #ffffff;
+                border: 1px solid #e2e8f0;
+                border-left: 4px solid #94A3B8;
+                border-radius: 12px;
+            }
+            QFrame#card_mandatory {
+                background: #ffffff;
+                border: 1px solid #fecaca;
+                border-left: 4px solid #DC2626;
+                border-radius: 12px;
+            }
+
+            /* ─── NUMÉROS ─── */
+            QLabel#num {
+                background: #e2e8f0; color: #475569;
+                border-radius: 16px;
+                font-size: 14px; font-weight: 800;
+            }
+            QLabel#num_mandatory {
+                background: #DC2626; color: #ffffff;
+                border-radius: 16px;
+                font-size: 14px; font-weight: 800;
+            }
+
+            /* ─── TITRES SECTION ─── */
+            QLabel#section_title {
+                color: #023E8A; font-size: 14px; font-weight: 800;
+                background: transparent;
+            }
+
+            /* ─── BADGES ─── */
+            QLabel#badge_mandatory {
+                background: #fef2f2; color: #b91c1c;
+                border: 1px solid #fecaca; border-radius: 6px;
+                padding: 4px 12px;
+                font-size: 10px; font-weight: 800;
+                letter-spacing: 0.6px;
+            }
+            QLabel#badge_optional {
+                background: #f0fdf4; color: #15803d;
+                border: 1px solid #bbf7d0; border-radius: 6px;
+                padding: 4px 12px;
+                font-size: 10px; font-weight: 800;
+                letter-spacing: 0.6px;
+            }
+
+            /* ─── TEXTE ─── */
+            QTextEdit#section_text {
+                background: #f8fafc;
+                border: 1px solid #e2e8f0;
+                border-radius: 8px;
+                padding: 12px 14px;
+                color: #1e293b;
+                font-size: 12px;
+            }
+
+            /* ─── CHECKBOX ─── */
+            QCheckBox {
+                font-size: 13px; font-weight: 600;
+                color: #0f172a; spacing: 10px;
+            }
+            QCheckBox#cb_mandatory {
+                color: #b91c1c; font-weight: 700;
+            }
+
+            /* ─── FOOTER ─── */
+            QFrame#footer {
+                background: #ffffff;
+                border-top: 1px solid #e2e8f0;
+            }
+            QLabel#counter {
+                font-size: 12px; font-weight: 700;
+                padding: 8px 16px; border-radius: 10px;
+            }
+            QLabel#counter[state="full"] {
+                background: #dcfce7; color: #15803d;
+            }
+            QLabel#counter[state="partial"] {
+                background: #fef9c3; color: #a16207;
+            }
+            QLabel#counter[state="empty"] {
+                background: #fee2e2; color: #b91c1c;
+            }
+
+            /* ─── BOUTONS ─── */
+            QPushButton {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                    stop:0 #0077B6, stop:1 #00B4D8);
+                color: #ffffff; border: none; border-radius: 10px;
+                padding: 12px 26px; font-weight: 700;
+                font-size: 13px; min-width: 140px;
+                letter-spacing: 0.3px;
+            }
+            QPushButton:hover {
+                background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                    stop:0 #023E8A, stop:1 #0077B6);
+            }
+            QPushButton:pressed { background: #023E8A; }
+            QPushButton:disabled {
+                background: #e2e8f0; color: #94a3b8;
+            }
+            QPushButton#btn_cancel {
+                background: transparent; color: #64748b;
+                border: 1.5px solid #e2e8f0;
+                min-width: 110px;
+            }
+            QPushButton#btn_cancel:hover {
+                background: #fef2f2; color: #dc2626;
+                border-color: #fecaca;
+            }
+        """
+
+
+# ══════════════════════════════════════════════════════════════════
+# Textes détaillés v2.0
+# ══════════════════════════════════════════════════════════════════
+CGU_TEXT = """CONDITIONS GÉNÉRALES D'UTILISATION — NOVA PHARMA v2.0
+
+1. OBJET
+Nova Pharma est un logiciel de gestion pharmaceutique destiné aux
+officines. Il permet la gestion des ventes, du stock, des clients,
+des fournisseurs, des rapports et de la traçabilité des actions.
+
+2. LICENCE D'UTILISATION
+L'utilisation de Nova Pharma est accordée sous licence propriétaire
+non transférable. Vous ne pouvez pas copier, distribuer, revendre,
+modifier, décompiler ou contourner les mécanismes de sécurité.
+
+3. RESPONSABILITÉ DE L'UTILISATEUR
+L'utilisateur est seul responsable :
+  • De la véracité des données saisies
+  • Du respect des réglementations pharmaceutiques locales
+  • De la sauvegarde régulière de ses données
+  • De la confidentialité de ses identifiants
+  • De la protection physique de son matériel
+
+4. EXONÉRATION DE RESPONSABILITÉ
+TEAM NOVA fournit Nova Pharma "en l'état". TEAM NOVA ne saurait
+être tenu responsable :
+  • Des pertes de données (panne, vol, virus, ransomware)
+  • Des erreurs de saisie ou de manipulation
+  • Des conséquences commerciales ou financières
+  • Des dommages indirects, matériels ou immatériels
+  • D'une interruption d'activité, quelle qu'en soit la cause
+  • D'une mauvaise utilisation du logiciel
+  • D'un défaut de sauvegarde par l'utilisateur
+
+L'utilisateur utilise Nova Pharma sous sa seule responsabilité.
+
+5. MAINTENANCE & SUPPORT
+Les conditions de maintenance et de support sont définies par un
+contrat séparé entre l'utilisateur et TEAM NOVA. Les interventions
+de maintenance gratuite peuvent être limitées dans le temps (ex:
+3 mois après l'installation). Au-delà, toute intervention est
+facturée selon les tarifs en vigueur de TEAM NOVA.
+
+6. DONNÉES PERSONNELLES
+Les données des clients (nom, téléphone, adresse, etc.) sont stockées
+localement sur votre serveur. Vous vous engagez à respecter la
+confidentialité de ces informations conformément aux lois en vigueur.
+
+7. SUPPORT & MISES À JOUR
+Le support technique est disponible via teamnovaoff@gmail.com.
+Les mises à jour sont fournies à la discrétion de TEAM NOVA.
+
+8. RÉSILIATION
+La licence peut être révoquée en cas de non-respect de ces conditions.
+
+9. DROIT APPLICABLE
+Ces conditions sont régies par les lois de la République
+Démocratique du Congo.
+
+En acceptant, vous reconnaissez avoir lu et compris l'intégralité
+de ces conditions."""
+
+
+SAUVEGARDE_TEXT = """SAUVEGARDE AUTOMATIQUE DES DONNÉES
+
+Nova Pharma peut sauvegarder automatiquement vos données selon
+une politique de rétention configurable :
+  • Quotidienne : 7 dernières archives
+  • Hebdomadaire : 4 dernières archives
+  • Mensuelle : 12 dernières archives
+  • Annuelle : 5 dernières archives
+
+CE QUE ÇA FAIT :
+  • Création d'archives ZIP chiffrées (AES-256)
+  • Stockage local ou sur USB/NAS/réseau
+  • Détection automatique des besoins de sauvegarde
+  • Mot de passe dérivé de l'empreinte machine
+
+CE QUE ÇA NE FAIT PAS :
+  • Aucune donnée n'est transmise sur Internet
+  • Aucune donnée n'est lue par un tiers
+
+RISQUES SANS SAUVEGARDE :
+  • Perte totale en cas de panne disque
+  • Aucun recours en cas de ransomware
+  • Perte de l'historique comptable
+
+Cette option est INDÉPENDANTE et FACULTATIVE. Vous pouvez
+activer/désactiver la sauvegarde à tout moment dans les Paramètres."""
+
+
+IA_TEXT = """UTILISATION ANONYMISÉE POUR ÉTUDE DE MARCHÉ (FACULTATIF)
+
+En acceptant cette option, vous autorisez TEAM NOVA à extraire
+périodiquement de votre base des données ANONYMISÉES pour :
+
+  1. ÉTUDIER LE MARCHÉ PHARMACEUTIQUE
+     Comprendre les tendances de consommation, les produits les
+     plus vendus par région, les variations saisonnières.
+
+  2. AMÉLIORER NOS MODÈLES D'INTELLIGENCE ARTIFICIELLE
+     Développer des outils d'aide à la décision pour les pharmacies
+     (prévision de stock, suggestions de réapprovisionnement).
+
+DONNÉES EXTRAITES (ANONYMISÉES) :
+  ✓ Noms de produits vendus
+  ✓ Catégories de produits
+  ✓ Quantités vendues
+  ✓ Prix de vente (agrégés, sans lien avec des clients)
+  ✓ Statistiques journalières et horaires
+  ✓ Nombre de ventes par jour
+
+DONNÉES JAMAIS EXTRAITES :
+  ✗ Noms des clients
+  ✗ Téléphones, emails, adresses des clients
+  ✗ Noms des utilisateurs (caissiers, admins)
+  ✗ Nom de votre pharmacie
+  ✗ Adresse IP, identifiants machine
+  ✗ Toute information permettant de vous identifier
+
+CONFIDENTIALITÉ :
+  • Un identifiant unique et irréversible (hash) remplace
+    le nom de votre pharmacie
+  • Impossible de relier les données à votre établissement
+  • Aucune transmission automatique : les extractions sont
+    faites manuellement par le développeur avec votre accord
+
+DROIT DE RETRAIT :
+Vous pouvez retirer votre consentement à tout moment en modifiant
+cette option dans les Paramètres. Les extractions futures seront
+alors refusées.
+
+Cette option est TOTALEMENT FACULTATIVE. Refuser n'a AUCUNE
+conséquence sur l'utilisation de Nova Pharma. Conformément aux
+lois sur la protection des données, votre refus est libre et
+sans justification."""

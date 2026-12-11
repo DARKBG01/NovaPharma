@@ -648,22 +648,52 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
     # Onglet Réseau (dynamique)
     # ══════════════════════════════════════════════════════════════
     def _install_server_config_button(self) -> None:
-        """Crée un onglet 'Réseau' dédié à la configuration serveur."""
+        """Crée un onglet 'Réseau' avec scroll — pleine largeur."""
         try:
             if getattr(self, "_server_tab_installed", False):
                 return
             self._server_tab_installed = True
 
+            # ─── Tab racine ───
             tab = QtWidgets.QWidget()
             tab.setObjectName("tab_reseau")
             tab.setStyleSheet(
                 "QWidget#tab_reseau { background: transparent; }")
 
-            v = QtWidgets.QVBoxLayout(tab)
+            # ─── ScrollArea ───
+            scroll = QtWidgets.QScrollArea(tab)
+            scroll.setWidgetResizable(True)
+            scroll.setFrameShape(QtWidgets.QFrame.NoFrame)
+            scroll.setHorizontalScrollBarPolicy(QtCore.Qt.ScrollBarAlwaysOff)
+            scroll.setStyleSheet("""
+                QScrollArea { background: transparent; border: none; }
+                QScrollBar:vertical {
+                    background: transparent;
+                    width: 10px;
+                    margin: 4px 2px 4px 0;
+                }
+                QScrollBar::handle:vertical {
+                    background: #cbd5e1;
+                    border-radius: 5px;
+                    min-height: 32px;
+                }
+                QScrollBar::handle:vertical:hover { background: #94a3b8; }
+                QScrollBar::add-line:vertical,
+                QScrollBar::sub-line:vertical { height: 0; }
+                QScrollBar::add-page:vertical,
+                QScrollBar::sub-page:vertical { background: transparent; }
+            """)
+
+            # ─── Container interne (pleine largeur, pas de wrapper) ───
+            inner = QtWidgets.QWidget()
+            inner.setStyleSheet("background: transparent;")
+            v = QtWidgets.QVBoxLayout(inner)
             v.setContentsMargins(24, 24, 24, 24)
             v.setSpacing(16)
 
-            # ─── CARTE 1 : Header ───
+            # ═══════════════════════════════════════════════════════════
+            # CARTE 1 : Header
+            # ═══════════════════════════════════════════════════════════
             header_card = QtWidgets.QFrame()
             header_card.setObjectName("header_card")
             header_card.setStyleSheet("""
@@ -680,11 +710,11 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                 }
             """)
             h_header = QtWidgets.QHBoxLayout(header_card)
-            h_header.setContentsMargins(24, 20, 24, 20)
-            h_header.setSpacing(16)
+            h_header.setContentsMargins(28, 24, 28, 24)
+            h_header.setSpacing(18)
 
             ico = QtWidgets.QLabel()
-            ico.setFixedSize(56, 56)
+            ico.setFixedSize(60, 60)
             ico.setAlignment(Qt.AlignCenter)
             ico.setStyleSheet("""
                 QLabel {
@@ -697,35 +727,37 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
             pix = QtGui.QPixmap(":/Icon/Icons/server_white.svg")
             if not pix.isNull():
                 ico.setPixmap(pix.scaled(
-                    28, 28, Qt.KeepAspectRatio, Qt.SmoothTransformation))
+                    30, 30, Qt.KeepAspectRatio, Qt.SmoothTransformation))
             h_header.addWidget(ico)
 
             titles = QtWidgets.QVBoxLayout()
-            titles.setSpacing(2)
+            titles.setSpacing(3)
             t1 = QtWidgets.QLabel("Configuration réseau")
             t1.setStyleSheet(
-                "font-size: 20px; font-weight: 800; color: #ffffff; "
+                "font-size: 21px; font-weight: 800; color: #ffffff; "
                 "background: transparent; border: none;")
             titles.addWidget(t1)
             t2 = QtWidgets.QLabel(
                 "Définissez le rôle de ce poste : serveur principal "
                 "ou client.")
             t2.setStyleSheet(
-                "font-size: 12px; color: rgba(255,255,255,0.85); "
+                "font-size: 12px; color: rgba(255,255,255,0.88); "
                 "background: transparent; border: none;")
             titles.addWidget(t2)
             h_header.addLayout(titles)
             h_header.addStretch()
             v.addWidget(header_card)
 
-            # ─── CARTE 2 : État actuel ───
+            # ═══════════════════════════════════════════════════════════
+            # CARTE 2 : État actuel
+            # ═══════════════════════════════════════════════════════════
             status_card = QtWidgets.QFrame()
             status_card.setObjectName("status_card")
             status_card.setStyleSheet("""
                 QFrame#status_card {
                     background: #ffffff;
                     border: 1px solid #e6ebf2;
-                    border-radius: 16px;
+                    border-radius: 18px;
                 }
                 QFrame#status_card QLabel {
                     background: transparent;
@@ -733,29 +765,29 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                 }
             """)
             v_status = QtWidgets.QVBoxLayout(status_card)
-            v_status.setContentsMargins(24, 20, 24, 20)
-            v_status.setSpacing(10)
+            v_status.setContentsMargins(28, 24, 28, 24)
+            v_status.setSpacing(12)
 
             h_stat = QtWidgets.QHBoxLayout()
-            h_stat.setSpacing(10)
+            h_stat.setSpacing(12)
             ico_stat = QtWidgets.QLabel()
-            ico_stat.setFixedSize(32, 32)
+            ico_stat.setFixedSize(38, 38)
             ico_stat.setAlignment(Qt.AlignCenter)
             ico_stat.setStyleSheet("""
                 QLabel {
                     background: #eff6ff;
                     border: 1px solid #dbeafe;
-                    border-radius: 10px;
+                    border-radius: 11px;
                 }
             """)
             pix_stat = QtGui.QPixmap(":/Icon/Icons/activity.svg")
             if not pix_stat.isNull():
                 ico_stat.setPixmap(pix_stat.scaled(
-                    18, 18, Qt.KeepAspectRatio, Qt.SmoothTransformation))
+                    20, 20, Qt.KeepAspectRatio, Qt.SmoothTransformation))
             h_stat.addWidget(ico_stat)
             lbl_act = QtWidgets.QLabel("Mode actuel")
             lbl_act.setStyleSheet(
-                "font-size: 13px; font-weight: 800; color: #0f172a; "
+                "font-size: 14px; font-weight: 800; color: #0f172a; "
                 "background: transparent; border: none;")
             h_stat.addWidget(lbl_act)
             h_stat.addStretch()
@@ -763,26 +795,28 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
 
             self._lbl_server_mode = QtWidgets.QLabel("—")
             self._lbl_server_mode.setStyleSheet(
-                "font-size: 24px; font-weight: 800; color: #0f172a; "
+                "font-size: 26px; font-weight: 800; color: #0f172a; "
                 "background: transparent; border: none; padding-top: 4px;")
             v_status.addWidget(self._lbl_server_mode)
 
             self._lbl_server_details = QtWidgets.QLabel("—")
             self._lbl_server_details.setStyleSheet(
-                "font-size: 12px; color: #64748b; "
+                "font-size: 13px; color: #64748b; "
                 "background: transparent; border: none;")
             self._lbl_server_details.setWordWrap(True)
             v_status.addWidget(self._lbl_server_details)
             v.addWidget(status_card)
 
-            # ─── CARTE 3 : Bouton configurer ───
+            # ═══════════════════════════════════════════════════════════
+            # CARTE 3 : Bouton configurer
+            # ═══════════════════════════════════════════════════════════
             action_card = QtWidgets.QFrame()
             action_card.setObjectName("action_card")
             action_card.setStyleSheet("""
                 QFrame#action_card {
                     background: #ffffff;
                     border: 1px solid #e6ebf2;
-                    border-radius: 16px;
+                    border-radius: 18px;
                 }
                 QFrame#action_card QLabel {
                     background: transparent;
@@ -790,20 +824,20 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                 }
             """)
             v_action = QtWidgets.QVBoxLayout(action_card)
-            v_action.setContentsMargins(24, 20, 24, 20)
-            v_action.setSpacing(14)
+            v_action.setContentsMargins(28, 24, 28, 24)
+            v_action.setSpacing(16)
 
             sub_act = QtWidgets.QLabel(
                 "Changer le rôle de ce poste ou reconfigurer la "
                 "connexion au serveur distant.")
             sub_act.setStyleSheet(
-                "font-size: 12px; color: #475569; "
+                "font-size: 13px; color: #475569; "
                 "background: transparent; border: none;")
             sub_act.setWordWrap(True)
             v_action.addWidget(sub_act)
 
             btn_config = QtWidgets.QPushButton("  Configurer le réseau")
-            btn_config.setMinimumHeight(48)
+            btn_config.setMinimumHeight(52)
             btn_config.setCursor(QtCore.Qt.PointingHandCursor)
             btn_config.setIcon(
                 QtGui.QIcon(":/Icon/Icons/settings_white.svg"))
@@ -815,9 +849,9 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                     color: #ffffff;
                     border: 1px solid #1d4ed8;
                     border-radius: 12px;
-                    padding: 12px 24px;
+                    padding: 14px 28px;
                     font-weight: 800;
-                    font-size: 13px;
+                    font-size: 14px;
                 }
                 QPushButton:hover { background: #1d4ed8; }
                 QPushButton:pressed { background: #1e40af; }
@@ -826,14 +860,16 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
             v_action.addWidget(btn_config)
             v.addWidget(action_card)
 
-            # ─── CARTE 4 : Aide ───
+            # ═══════════════════════════════════════════════════════════
+            # CARTE 4 : Aide
+            # ═══════════════════════════════════════════════════════════
             help_card = QtWidgets.QFrame()
             help_card.setObjectName("help_card")
             help_card.setStyleSheet("""
                 QFrame#help_card {
                     background: #f8fafc;
                     border: 1px solid #e6ebf2;
-                    border-radius: 16px;
+                    border-radius: 18px;
                 }
                 QFrame#help_card QLabel {
                     background: transparent;
@@ -841,29 +877,29 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                 }
             """)
             v_help = QtWidgets.QVBoxLayout(help_card)
-            v_help.setContentsMargins(24, 20, 24, 20)
-            v_help.setSpacing(12)
+            v_help.setContentsMargins(28, 24, 28, 24)
+            v_help.setSpacing(14)
 
             h_help = QtWidgets.QHBoxLayout()
-            h_help.setSpacing(10)
+            h_help.setSpacing(12)
             ico_help = QtWidgets.QLabel()
-            ico_help.setFixedSize(32, 32)
+            ico_help.setFixedSize(38, 38)
             ico_help.setAlignment(Qt.AlignCenter)
             ico_help.setStyleSheet("""
                 QLabel {
                     background: #fef3c7;
                     border: 1px solid #fde68a;
-                    border-radius: 10px;
+                    border-radius: 11px;
                 }
             """)
             pix_help = QtGui.QPixmap(":/Icon/Icons/info.svg")
             if not pix_help.isNull():
                 ico_help.setPixmap(pix_help.scaled(
-                    18, 18, Qt.KeepAspectRatio, Qt.SmoothTransformation))
+                    20, 20, Qt.KeepAspectRatio, Qt.SmoothTransformation))
             h_help.addWidget(ico_help)
             lbl_help_title = QtWidgets.QLabel("Comment ça marche ?")
             lbl_help_title.setStyleSheet(
-                "font-size: 13px; font-weight: 800; color: #0f172a; "
+                "font-size: 14px; font-weight: 800; color: #0f172a; "
                 "background: transparent; border: none;")
             h_help.addWidget(lbl_help_title)
             h_help.addStretch()
@@ -876,20 +912,30 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                 "<b>Client</b> — ce poste se connecte à un serveur "
                 "distant en réseau. Saisissez l'adresse IP du serveur "
                 "principal.<br><br>"
-                "Après tout changement, <b>redémarrez l'application</b> "
+                "Après tout changement, <b>redémarrer l'application</b> "
                 "pour appliquer la nouvelle configuration.")
             help_text.setWordWrap(True)
             help_text.setStyleSheet(
-                "font-size: 12px; color: #475569; line-height: 1.7; "
+                "font-size: 13px; color: #475569; line-height: 1.7; "
                 "background: transparent; border: none;")
             v_help.addWidget(help_text)
             v.addWidget(help_card)
 
             v.addStretch()
 
+            # ═══════════════════════════════════════════════════════════
+            # Montage — direct, sans wrapper
+            # ═══════════════════════════════════════════════════════════
+            scroll.setWidget(inner)
+
+            v_tab = QtWidgets.QVBoxLayout(tab)
+            v_tab.setContentsMargins(0, 0, 0, 0)
+            v_tab.setSpacing(0)
+            v_tab.addWidget(scroll)
+
             if hasattr(self, "tabs"):
                 self.tabs.addTab(tab, "Réseau")
-                logger.info("Onglet 'Réseau' ajouté aux paramètres")
+                logger.info("Onglet 'Réseau' ajouté (scroll, pleine largeur)")
 
             self._refresh_server_status()
 
@@ -2922,7 +2968,7 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
             from Core.license_manager import (
                 get_trial_days_left, _get_stored_license, _verify_license)
 
-            # Vérifie d'abord s'il y a une licence valide
+            # ─── 1. Licence valide ? ───
             stored = _get_stored_license()
             if stored:
                 ok, payload, _ = _verify_license(stored)
@@ -2930,40 +2976,70 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
                     # Licence à vie ?
                     if payload.get("lifetime"):
                         self._lbl_license_status.setText(
-                            "✓ LICENCE À VIE")
+                            "LICENCE À VIE")
                         self._lbl_license_detail.setText(
                             "Nova Pharma est activé définitivement.")
                         return
 
-                    # Licence temporaire
-                    import datetime as _dt
-                    exp_ts = payload.get("exp", 0)
-                    exp_date = _dt.datetime.fromtimestamp(
-                        exp_ts).strftime("%d/%m/%Y")
-                    self._lbl_license_status.setText(
-                        "✓ LICENCE ACTIVE")
-                    self._lbl_license_detail.setText(
-                        f"Valide jusqu'au {exp_date}")
+                    # Licence temporaire — lecture multi-clés robuste
+                    exp_ts = (
+                            payload.get("exp_ts")
+                            or payload.get("exp")
+                            or 0
+                    )
+
+                    if exp_ts and exp_ts > 0:
+                        import datetime as _dt
+                        try:
+                            exp_date = _dt.datetime.fromtimestamp(
+                                exp_ts).strftime("%d/%m/%Y")
+                            self._lbl_license_status.setText(
+                                "LICENCE ACTIVE")
+                            self._lbl_license_detail.setText(
+                                f"Valide jusqu'au {exp_date}")
+                        except (ValueError, OSError, OverflowError):
+                            logger.warning(
+                                "Timestamp licence invalide : %r", exp_ts)
+                            self._lbl_license_status.setText(
+                                "LICENCE ACTIVE")
+                            self._lbl_license_detail.setText(
+                                f"Valide jusqu'au {payload.get('exp8', '—')}")
+                    else:
+                        # Licence temporaire mais pas de date exploitable
+                        logger.warning(
+                            "Licence temporaire sans exp_ts : payload=%r",
+                            {k: payload.get(k) for k in
+                             ("type", "exp8", "exp_ts", "exp")})
+                        self._lbl_license_status.setText(
+                            "LICENCE ACTIVE")
+                        self._lbl_license_detail.setText(
+                            f"Valide jusqu'au {payload.get('exp8', '—')}")
                     return
 
-            # Sinon : essai en cours
+            # ─── 2. Essai en cours ───
             days = get_trial_days_left()
             if days > 0:
                 self._lbl_license_status.setText(
-                    f"⏱ Essai : {days} jour(s)")
+                    f"Essai : {days} jour(s)")
                 self._lbl_license_detail.setText(
                     f"Activez votre licence avant expiration pour "
                     f"continuer à utiliser Nova Pharma.")
             elif days == 0:
-                self._lbl_license_status.setText("⚠ ESSAI EXPIRÉ")
+                self._lbl_license_status.setText("ESSAI EXPIRÉ")
                 self._lbl_license_detail.setText(
                     "Saisissez votre clé ci-dessous pour continuer.")
+            elif days == -2:
+                self._lbl_license_status.setText("ERREUR D'HORLOGE")
+                self._lbl_license_detail.setText(
+                    "La date de votre ordinateur a été reculée. "
+                    "Corrigez-la puis relancez.")
             else:
                 self._lbl_license_status.setText("—")
                 self._lbl_license_detail.setText("État inconnu.")
         except Exception:
             logger.exception("Erreur refresh statut licence")
-            self._lbl_license_status.setText("—")
+            self._lbl_license_status.setText("ERREUR")
+            self._lbl_license_detail.setText("Impossible de lire la licence.")
 
     def _on_activate_license(self) -> None:
         """Active la licence saisie dans le champ."""

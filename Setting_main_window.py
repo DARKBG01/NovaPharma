@@ -28,7 +28,7 @@ import re
 import pandas as pd
 from PySide6 import QtCore, QtGui, QtWidgets
 
-from Client.api_singleton import get_api, is_client_mode
+from Client.api_singleton import get_api, is_client_mode, get_config
 from Database import db, seed
 from Facture_gen import Generer_ticket_final
 from Interface_main_nova_pharma import Ui_MainWindow
@@ -565,34 +565,26 @@ class Setting_main_window(QtWidgets.QMainWindow, Ui_MainWindow):
         except Exception:
             return
 
-        # Licence valide → pas de notification
-        if days == -1:
-            return
-
-        # Erreur (horloge / fichier)
-        if days == -2:
-            return
-
-        # Essai expiré → on ne devrait pas arriver ici (bloqué avant)
-        if days == 0:
+        # Licence valide / erreur / expiré → pas de notification
+        if days in (-1, -2, 0):
             return
 
         # Essai en cours
         if days > 7:
             notify.info(
-                f"💡 Essai gratuit : {days} jour(s) restant(s). "
+                f"Essai gratuit : {days} jour(s) restant(s). "
                 f"Activez votre licence dans Paramètres → Licence.",
                 duration=10000
             )
         elif days > 1:
             notify.warning(
-                f"⏰ Attention : votre essai expire dans {days} jour(s). "
+                f"Attention : votre essai expire dans {days} jour(s). "
                 f"Pensez à activer votre licence.",
                 duration=10000
             )
         else:
             notify.warning(
-                f"⚠️ DERNIER JOUR D'ESSAI ! "
+                f"Dernier jour d'essai. "
                 f"Activez votre licence pour continuer à utiliser Nova Pharma.",
                 duration=10000
             )

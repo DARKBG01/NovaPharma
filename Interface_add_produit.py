@@ -26,8 +26,6 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(1130, 910)
-        Dialog.setMinimumSize(QSize(980, 720))
         Dialog.setStyleSheet(u"/* ============================================================\n"
 "   NOVA PHARMA \u2014 DIALOG AJOUT PRODUIT\n"
 "   ============================================================ */\n"

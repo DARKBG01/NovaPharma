@@ -22,11 +22,12 @@ httpcore==1.0.9
 httpx==0.28.1
 idna==3.20
 importlib_resources==7.1.0
-Nuitka==4.3.5
+Nuitka==4.4.2
 numpy==2.5.5
 opentelemetry-api==1.45.2
 packaging==26.3
 pandas==3.1.1
+pandas-stubs==3.1.2.261202
 pillow==13.0.0
 psutil==7.2.2
 pycparser==3.12
