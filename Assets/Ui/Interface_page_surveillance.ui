@@ -6,43 +6,43 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1240</width>
-    <height>880</height>
+    <width>903</width>
+    <height>433</height>
    </rect>
   </property>
   <property name="styleSheet">
-   <string notr="true">
-#PageSurveillance { background: transparent; }
+   <string notr="true">#PageSurveillance { background: transparent; }
 QLabel { background: transparent; }
+
 #header_surv {
     background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,
         stop:0 #7c2d12, stop:1 #b91c1c);
-    border-radius: 18px;
+    border-radius: 14px;
     border: 1px solid #7f1d1d;
 }
 #header_surv QLabel { color: #ffffff; }
 #ico_surv {
     background: rgba(255,255,255,0.15);
     border: 1px solid rgba(255,255,255,0.3);
-    border-radius: 14px;
-    padding: 10px;
+    border-radius: 10px;
+    padding: 8px;
 }
-#label_surv_title { font-size: 22px; font-weight: 800; }
+#label_surv_title { font-size: 18px; font-weight: 800; }
 #label_surv_sub { font-size: 11px; color: rgba(255,255,255,0.8); }
 #badge_surv {
     background: rgba(255,255,255,0.2);
     border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 12px;
-    padding: 8px 18px;
+    border-radius: 8px;
+    padding: 5px 12px;
     color: #ffffff;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 1px;
 }
 QFrame#card_surv {
     background: #ffffff;
     border: 1px solid #e6ebf2;
-    border-radius: 16px;
+    border-radius: 12px;
 }
 QLabel#kpi_label_surv {
     color: #64748b;
@@ -50,34 +50,18 @@ QLabel#kpi_label_surv {
     font-weight: 800;
     letter-spacing: 1px;
 }
-QLabel#kpi_total_surv {
-    color: #0f172a;
-    font-size: 24px;
-    font-weight: 800;
-}
-QLabel#kpi_alertes_surv {
-    color: #b45309;
-    font-size: 24px;
-    font-weight: 800;
-}
-QLabel#kpi_critiques_surv {
-    color: #dc2626;
-    font-size: 24px;
-    font-weight: 800;
-}
-QLabel#kpi_chain_surv {
-    color: #16a34a;
-    font-size: 24px;
-    font-weight: 800;
-}
+QLabel#kpi_total_surv { color: #0f172a; font-size: 20px; font-weight: 800; }
+QLabel#kpi_alertes_surv { color: #b45309; font-size: 20px; font-weight: 800; }
+QLabel#kpi_critiques_surv { color: #dc2626; font-size: 20px; font-weight: 800; }
+QLabel#kpi_chain_surv { color: #16a34a; font-size: 20px; font-weight: 800; }
 
 QPushButton#btn_surv_primary {
     background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
         stop:0 #dc2626, stop:1 #991b1b);
     color: #ffffff;
     border: 1px solid #7f1d1d;
-    border-radius: 11px;
-    padding: 10px 20px;
+    border-radius: 8px;
+    padding: 8px 16px;
     font-weight: 800;
 }
 QPushButton#btn_surv_primary:hover { background: #7f1d1d; }
@@ -85,8 +69,8 @@ QPushButton#btn_surv_ghost {
     background: #ffffff;
     color: #475569;
     border: 1.5px solid #dbe3ec;
-    border-radius: 11px;
-    padding: 10px 20px;
+    border-radius: 8px;
+    padding: 8px 16px;
     font-weight: 700;
 }
 QPushButton#btn_surv_ghost:hover { background: #f8fafc; }
@@ -94,29 +78,25 @@ QPushButton#btn_surv_ghost:hover { background: #f8fafc; }
 QComboBox#combo_surv_sev {
     background: #ffffff;
     border: 1px solid #dbe3ec;
-    border-radius: 10px;
-    padding: 8px 14px;
+    border-radius: 8px;
+    padding: 6px 10px;
 }
-
-QComboBox::drop-down ,QDateEdit::drop-down { border: none; width: 26px; }
-QComboBox::drop-down ,QDateEdit::down-arrow {
+QComboBox::drop-down, QDateEdit::drop-down { border: none; width: 22px; }
+QComboBox::down-arrow, QDateEdit::down-arrow {
     image: url(:/Icon/Icons/chevron-down.svg);
-    width: 12px; height: 12px;
+    width: 10px; height: 10px;
 }
-
 QLineEdit#inp_surv_search {
     background: #ffffff;
     border: 1px solid #dbe3ec;
-    border-radius: 10px;
-    padding: 8px 14px;
-    min-height: 22px;
+    border-radius: 8px;
+    padding: 6px 10px;
 }
 QDateEdit#date_surv_debut, QDateEdit#date_surv_fin {
     background: #ffffff;
     border: 1px solid #dbe3ec;
-    border-radius: 10px;
-    padding: 6px 10px;
-    min-height: 22px;
+    border-radius: 8px;
+    padding: 5px 8px;
 }
 
 QTableWidget#table_surv {
@@ -125,7 +105,7 @@ QTableWidget#table_surv {
     gridline-color: #f1f5f9;
 }
 QTableWidget#table_surv::item {
-    padding: 10px;
+    padding: 7px 6px;
     border-bottom: 1px solid #f1f5f9;
 }
 QTableWidget#table_surv::item:selected {
@@ -135,74 +115,55 @@ QTableWidget#table_surv::item:selected {
 QHeaderView::section {
     background: #f8fafc;
     color: #94a3b8;
-    padding: 12px;
+    padding: 8px;
     border: none;
     border-bottom: 1px solid #e6ebf2;
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1px;
-}
-   </string>
+}</string>
   </property>
   <layout class="QVBoxLayout" name="root_surv_layout">
    <property name="spacing">
-    <number>16</number>
+    <number>10</number>
    </property>
    <property name="leftMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="topMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="rightMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="bottomMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <item>
     <widget class="QFrame" name="header_surv">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>90</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>90</height>
-      </size>
-     </property>
      <layout class="QHBoxLayout" name="header_surv_layout">
       <property name="spacing">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
       </property>
       <property name="topMargin">
-       <number>14</number>
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
       </property>
       <property name="bottomMargin">
-       <number>14</number>
+       <number>10</number>
       </property>
       <item>
        <widget class="QLabel" name="ico_surv">
-        <property name="minimumSize">
-         <size>
-          <width>50</width>
-          <height>50</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>50</width>
-          <height>50</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="text">
          <string/>
@@ -240,8 +201,8 @@ QHeaderView::section {
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
@@ -259,28 +220,22 @@ QHeaderView::section {
    <item>
     <layout class="QHBoxLayout" name="kpi_surv_layout">
      <property name="spacing">
-      <number>14</number>
+      <number>10</number>
      </property>
      <item>
       <widget class="QFrame" name="card_surv">
-       <property name="minimumSize">
-        <size>
-         <width>0</width>
-         <height>110</height>
-        </size>
-       </property>
        <layout class="QVBoxLayout">
         <property name="leftMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="topMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <property name="rightMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="bottomMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <item>
          <widget class="QLabel" name="kpi_label_total">
@@ -295,7 +250,7 @@ QHeaderView::section {
         <item>
          <widget class="QLabel" name="kpi_surv_total">
           <property name="styleSheet">
-           <string notr="true">color: #0f172a; font-size: 24px; font-weight: 800;</string>
+           <string notr="true">color: #0f172a; font-size: 20px; font-weight: 800;</string>
           </property>
           <property name="text">
            <string>0</string>
@@ -307,24 +262,18 @@ QHeaderView::section {
      </item>
      <item>
       <widget class="QFrame" name="card_surv">
-       <property name="minimumSize">
-        <size>
-         <width>0</width>
-         <height>110</height>
-        </size>
-       </property>
        <layout class="QVBoxLayout">
         <property name="leftMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="topMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <property name="rightMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="bottomMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <item>
          <widget class="QLabel" name="kpi_label_alertes">
@@ -339,7 +288,7 @@ QHeaderView::section {
         <item>
          <widget class="QLabel" name="kpi_surv_alertes">
           <property name="styleSheet">
-           <string notr="true">color: #b45309; font-size: 24px; font-weight: 800;</string>
+           <string notr="true">color: #b45309; font-size: 20px; font-weight: 800;</string>
           </property>
           <property name="text">
            <string>0</string>
@@ -351,24 +300,18 @@ QHeaderView::section {
      </item>
      <item>
       <widget class="QFrame" name="card_surv">
-       <property name="minimumSize">
-        <size>
-         <width>0</width>
-         <height>110</height>
-        </size>
-       </property>
        <layout class="QVBoxLayout">
         <property name="leftMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="topMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <property name="rightMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="bottomMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <item>
          <widget class="QLabel" name="kpi_label_critiques">
@@ -383,7 +326,7 @@ QHeaderView::section {
         <item>
          <widget class="QLabel" name="kpi_surv_critiques">
           <property name="styleSheet">
-           <string notr="true">color: #dc2626; font-size: 24px; font-weight: 800;</string>
+           <string notr="true">color: #dc2626; font-size: 20px; font-weight: 800;</string>
           </property>
           <property name="text">
            <string>0</string>
@@ -395,24 +338,18 @@ QHeaderView::section {
      </item>
      <item>
       <widget class="QFrame" name="card_surv">
-       <property name="minimumSize">
-        <size>
-         <width>0</width>
-         <height>110</height>
-        </size>
-       </property>
        <layout class="QVBoxLayout">
         <property name="leftMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="topMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <property name="rightMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="bottomMargin">
-         <number>14</number>
+         <number>10</number>
         </property>
         <item>
          <widget class="QLabel" name="kpi_label_chain">
@@ -427,7 +364,7 @@ QHeaderView::section {
         <item>
          <widget class="QLabel" name="kpi_surv_chain">
           <property name="styleSheet">
-           <string notr="true">color: #16a34a; font-size: 24px; font-weight: 800;</string>
+           <string notr="true">color: #16a34a; font-size: 20px; font-weight: 800;</string>
           </property>
           <property name="text">
            <string>—</string>
@@ -441,33 +378,21 @@ QHeaderView::section {
    </item>
    <item>
     <widget class="QFrame" name="card_surv">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>70</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>70</height>
-      </size>
-     </property>
      <layout class="QHBoxLayout">
       <property name="spacing">
-       <number>12</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="topMargin">
-       <number>12</number>
+       <number>8</number>
       </property>
       <property name="rightMargin">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="bottomMargin">
-       <number>12</number>
+       <number>8</number>
       </property>
       <item>
        <widget class="QComboBox" name="combo_surv_sev">
@@ -518,7 +443,7 @@ QHeaderView::section {
        </widget>
       </item>
       <item>
-       <widget class="QLabel" name="label">
+       <widget class="QLabel" name="label_2">
         <property name="text">
          <string>au</string>
         </property>
@@ -538,8 +463,8 @@ QHeaderView::section {
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
@@ -550,7 +475,7 @@ QHeaderView::section {
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #dc2626, stop:1 #991b1b); color: #ffffff; border: 1px solid #7f1d1d; border-radius: 11px; padding: 10px 20px; font-weight: 800;</string>
+         <string notr="true">background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #dc2626, stop:1 #991b1b); color: #ffffff; border: 1px solid #7f1d1d; border-radius: 8px; padding: 8px 16px; font-weight: 800;</string>
         </property>
         <property name="text">
          <string>🔒  Vérifier l'intégrité</string>
@@ -563,7 +488,7 @@ QHeaderView::section {
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">background: #ffffff; color: #475569; border: 1.5px solid #dbe3ec; border-radius: 11px; padding: 10px 20px; font-weight: 700;</string>
+         <string notr="true">background: #ffffff; color: #475569; border: 1.5px solid #dbe3ec; border-radius: 8px; padding: 8px 16px; font-weight: 700;</string>
         </property>
         <property name="text">
          <string>Actualiser</string>
@@ -612,7 +537,7 @@ QHeaderView::section {
          <bool>false</bool>
         </attribute>
         <attribute name="verticalHeaderDefaultSectionSize">
-         <number>52</number>
+         <number>40</number>
         </attribute>
         <column>
          <property name="text">

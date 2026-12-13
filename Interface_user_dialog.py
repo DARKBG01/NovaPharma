@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_user_dialogmuQIOe.ui'
+## Form generated from reading UI file 'Interface_user_dialogbApreq.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -26,8 +26,7 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(1080, 800)
-        Dialog.setMinimumSize(QSize(960, 700))
+        Dialog.resize(845, 730)
         Dialog.setStyleSheet(u"QDialog#Dialog { background: #f0f4f8; }\n"
 "QDialog#Dialog QLabel { background: transparent; }")
         self.mainLayout = QVBoxLayout(Dialog)
@@ -36,23 +35,24 @@ class Ui_Dialog(object):
         self.mainLayout.setContentsMargins(0, 0, 0, 0)
         self.header = QFrame(Dialog)
         self.header.setObjectName(u"header")
-        self.header.setMinimumSize(QSize(0, 88))
-        self.header.setMaximumSize(QSize(16777215, 88))
         self.header.setStyleSheet(u"QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }\n"
 "QFrame#header QLabel { background: transparent; color: #ffffff; }")
         self.headerLayout = QHBoxLayout(self.header)
-        self.headerLayout.setSpacing(16)
+        self.headerLayout.setSpacing(10)
         self.headerLayout.setObjectName(u"headerLayout")
-        self.headerLayout.setContentsMargins(24, -1, 24, -1)
+        self.headerLayout.setContentsMargins(16, 10, 16, 10)
         self.lbl_header_icon = QToolButton(self.header)
         self.lbl_header_icon.setObjectName(u"lbl_header_icon")
-        self.lbl_header_icon.setMinimumSize(QSize(44, 44))
-        self.lbl_header_icon.setMaximumSize(QSize(44, 44))
-        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }")
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.lbl_header_icon.sizePolicy().hasHeightForWidth())
+        self.lbl_header_icon.setSizePolicy(sizePolicy)
+        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }")
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/user_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.lbl_header_icon.setIcon(icon)
-        self.lbl_header_icon.setIconSize(QSize(22, 22))
+        self.lbl_header_icon.setIconSize(QSize(18, 18))
         self.lbl_header_icon.setAutoRaise(True)
 
         self.headerLayout.addWidget(self.lbl_header_icon)
@@ -62,7 +62,7 @@ class Ui_Dialog(object):
         self.headerTitleBox.setObjectName(u"headerTitleBox")
         self.lbl_header_title = QLabel(self.header)
         self.lbl_header_title.setObjectName(u"lbl_header_title")
-        self.lbl_header_title.setStyleSheet(u"font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;")
+        self.lbl_header_title.setStyleSheet(u"font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;")
 
         self.headerTitleBox.addWidget(self.lbl_header_title)
 
@@ -75,14 +75,14 @@ class Ui_Dialog(object):
 
         self.headerLayout.addLayout(self.headerTitleBox)
 
-        self.headerSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.headerSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.headerLayout.addItem(self.headerSpacer)
 
         self.lbl_status_badge = QLabel(self.header)
         self.lbl_status_badge.setObjectName(u"lbl_status_badge")
         self.lbl_status_badge.setVisible(False)
-        self.lbl_status_badge.setStyleSheet(u"background: rgba(255,255,255,0.18); color: #ffffff; padding: 6px 12px; border-radius: 10px; font-size: 10px; font-weight: 800; letter-spacing: 1px;")
+        self.lbl_status_badge.setStyleSheet(u"background: rgba(255,255,255,0.18); color: #ffffff; padding: 4px 10px; border-radius: 8px; font-size: 10px; font-weight: 800; letter-spacing: 1px;")
 
         self.headerLayout.addWidget(self.lbl_status_badge)
 
@@ -95,26 +95,27 @@ class Ui_Dialog(object):
         self.bodyLayout.setContentsMargins(0, 0, 0, 0)
         self.sidebar = QFrame(Dialog)
         self.sidebar.setObjectName(u"sidebar")
-        self.sidebar.setMinimumSize(QSize(280, 0))
-        self.sidebar.setMaximumSize(QSize(280, 16777215))
+        self.sidebar.setMinimumSize(QSize(200, 0))
+        self.sidebar.setMaximumSize(QSize(240, 16777215))
         self.sidebar.setStyleSheet(u"QFrame#sidebar { background: #ffffff; border-right: 1px solid #e2e8f0; }\n"
 "QFrame#sidebar QLabel { background: transparent; }")
         self.sidebarLayout = QVBoxLayout(self.sidebar)
-        self.sidebarLayout.setSpacing(10)
+        self.sidebarLayout.setSpacing(8)
         self.sidebarLayout.setObjectName(u"sidebarLayout")
-        self.sidebarLayout.setContentsMargins(24, 24, 24, 24)
+        self.sidebarLayout.setContentsMargins(14, 14, 14, 14)
         self.lbl_avatar = QLabel(self.sidebar)
         self.lbl_avatar.setObjectName(u"lbl_avatar")
-        self.lbl_avatar.setMinimumSize(QSize(96, 96))
-        self.lbl_avatar.setMaximumSize(QSize(96, 96))
-        self.lbl_avatar.setStyleSheet(u"background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #0077B6, stop:1 #00B4D8); color: #ffffff; border-radius: 48px; font-size: 32px; font-weight: 800;")
+        sizePolicy.setHeightForWidth(self.lbl_avatar.sizePolicy().hasHeightForWidth())
+        self.lbl_avatar.setSizePolicy(sizePolicy)
+        self.lbl_avatar.setMinimumSize(QSize(72, 72))
+        self.lbl_avatar.setStyleSheet(u"background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #0077B6, stop:1 #00B4D8); color: #ffffff; border-radius: 36px; font-size: 24px; font-weight: 800;")
         self.lbl_avatar.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.sidebarLayout.addWidget(self.lbl_avatar)
 
         self.lbl_sidebar_name = QLabel(self.sidebar)
         self.lbl_sidebar_name.setObjectName(u"lbl_sidebar_name")
-        self.lbl_sidebar_name.setStyleSheet(u"color: #0f172a; font-size: 14px; font-weight: 700;")
+        self.lbl_sidebar_name.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 700;")
         self.lbl_sidebar_name.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.sidebarLayout.addWidget(self.lbl_sidebar_name)
@@ -126,15 +127,15 @@ class Ui_Dialog(object):
 
         self.sidebarLayout.addWidget(self.lbl_sidebar_role)
 
-        self.sidebarSpacerTop = QSpacerItem(20, 8, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.sidebarSpacerTop = QSpacerItem(0, 4, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.sidebarLayout.addItem(self.sidebarSpacerTop)
 
         self.check_identity = QCheckBox(self.sidebar)
         self.check_identity.setObjectName(u"check_identity")
-        self.check_identity.setStyleSheet(u"QCheckBox { color: #475569; font-size: 11px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 10px; spacing: 8px; }\n"
+        self.check_identity.setStyleSheet(u"QCheckBox { color: #475569; font-size: 10px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; spacing: 6px; }\n"
 "QCheckBox:checked { background: #dcfce7; border-color: #86efac; color: #15803d; }\n"
-"QCheckBox::indicator { width: 16px; height: 16px; }\n"
+"QCheckBox::indicator { width: 14px; height: 14px; }\n"
 "QCheckBox::indicator:unchecked { image: url(:/Icon/Icons/circle.svg); }\n"
 "QCheckBox::indicator:checked { image: url(:/Icon/Icons/check-circle.svg); }")
 
@@ -142,9 +143,9 @@ class Ui_Dialog(object):
 
         self.check_contact = QCheckBox(self.sidebar)
         self.check_contact.setObjectName(u"check_contact")
-        self.check_contact.setStyleSheet(u"QCheckBox { color: #475569; font-size: 11px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 10px; spacing: 8px; }\n"
+        self.check_contact.setStyleSheet(u"QCheckBox { color: #475569; font-size: 10px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; spacing: 6px; }\n"
 "QCheckBox:checked { background: #dcfce7; border-color: #86efac; color: #15803d; }\n"
-"QCheckBox::indicator { width: 16px; height: 16px; }\n"
+"QCheckBox::indicator { width: 14px; height: 14px; }\n"
 "QCheckBox::indicator:unchecked { image: url(:/Icon/Icons/circle.svg); }\n"
 "QCheckBox::indicator:checked { image: url(:/Icon/Icons/check-circle.svg); }")
 
@@ -152,9 +153,9 @@ class Ui_Dialog(object):
 
         self.check_role = QCheckBox(self.sidebar)
         self.check_role.setObjectName(u"check_role")
-        self.check_role.setStyleSheet(u"QCheckBox { color: #475569; font-size: 11px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 10px; spacing: 8px; }\n"
+        self.check_role.setStyleSheet(u"QCheckBox { color: #475569; font-size: 10px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; spacing: 6px; }\n"
 "QCheckBox:checked { background: #dcfce7; border-color: #86efac; color: #15803d; }\n"
-"QCheckBox::indicator { width: 16px; height: 16px; }\n"
+"QCheckBox::indicator { width: 14px; height: 14px; }\n"
 "QCheckBox::indicator:unchecked { image: url(:/Icon/Icons/circle.svg); }\n"
 "QCheckBox::indicator:checked { image: url(:/Icon/Icons/check-circle.svg); }")
 
@@ -162,9 +163,9 @@ class Ui_Dialog(object):
 
         self.check_password = QCheckBox(self.sidebar)
         self.check_password.setObjectName(u"check_password")
-        self.check_password.setStyleSheet(u"QCheckBox { color: #475569; font-size: 11px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 10px; spacing: 8px; }\n"
+        self.check_password.setStyleSheet(u"QCheckBox { color: #475569; font-size: 10px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; spacing: 6px; }\n"
 "QCheckBox:checked { background: #dcfce7; border-color: #86efac; color: #15803d; }\n"
-"QCheckBox::indicator { width: 16px; height: 16px; }\n"
+"QCheckBox::indicator { width: 14px; height: 14px; }\n"
 "QCheckBox::indicator:unchecked { image: url(:/Icon/Icons/circle.svg); }\n"
 "QCheckBox::indicator:checked { image: url(:/Icon/Icons/check-circle.svg); }")
 
@@ -172,22 +173,22 @@ class Ui_Dialog(object):
 
         self.check_perms = QCheckBox(self.sidebar)
         self.check_perms.setObjectName(u"check_perms")
-        self.check_perms.setStyleSheet(u"QCheckBox { color: #475569; font-size: 11px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 10px; spacing: 8px; }\n"
+        self.check_perms.setStyleSheet(u"QCheckBox { color: #475569; font-size: 10px; font-weight: 600; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 4px 8px; spacing: 6px; }\n"
 "QCheckBox:checked { background: #dcfce7; border-color: #86efac; color: #15803d; }\n"
-"QCheckBox::indicator { width: 16px; height: 16px; }\n"
+"QCheckBox::indicator { width: 14px; height: 14px; }\n"
 "QCheckBox::indicator:unchecked { image: url(:/Icon/Icons/circle.svg); }\n"
 "QCheckBox::indicator:checked { image: url(:/Icon/Icons/check-circle.svg); }")
 
         self.sidebarLayout.addWidget(self.check_perms)
 
-        self.sidebarSpacer = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.sidebarSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.sidebarLayout.addItem(self.sidebarSpacer)
 
         self.chk_actif = QCheckBox(self.sidebar)
         self.chk_actif.setObjectName(u"chk_actif")
-        self.chk_actif.setStyleSheet(u"QCheckBox { color: #0f172a; font-size: 12px; font-weight: 600; background: transparent; }\n"
-"QCheckBox::indicator { width: 18px; height: 18px; }")
+        self.chk_actif.setStyleSheet(u"QCheckBox { color: #0f172a; font-size: 11px; font-weight: 600; background: transparent; }\n"
+"QCheckBox::indicator { width: 15px; height: 15px; }")
         self.chk_actif.setChecked(True)
 
         self.sidebarLayout.addWidget(self.chk_actif)
@@ -202,20 +203,20 @@ class Ui_Dialog(object):
         self.formScroll.setWidgetResizable(True)
         self.formContent = QWidget()
         self.formContent.setObjectName(u"formContent")
-        self.formContent.setGeometry(QRect(0, 0, 784, 741))
+        self.formContent.setGeometry(QRect(0, 0, 643, 620))
         self.formContent.setStyleSheet(u"QWidget#formContent { background: #f0f4f8; }")
         self.formLayout = QVBoxLayout(self.formContent)
-        self.formLayout.setSpacing(14)
+        self.formLayout.setSpacing(10)
         self.formLayout.setObjectName(u"formLayout")
-        self.formLayout.setContentsMargins(32, 24, 32, 24)
+        self.formLayout.setContentsMargins(20, 14, 20, 14)
         self.section_identity = QToolButton(self.formContent)
         self.section_identity.setObjectName(u"section_identity")
         self.section_identity.setCursor(QCursor(Qt.CursorShape.ArrowCursor))
-        self.section_identity.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
+        self.section_identity.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/user.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.section_identity.setIcon(icon1)
-        self.section_identity.setIconSize(QSize(18, 18))
+        self.section_identity.setIconSize(QSize(16, 16))
         self.section_identity.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.section_identity.setAutoRaise(True)
 
@@ -223,33 +224,32 @@ class Ui_Dialog(object):
 
         self.grid_identity = QGridLayout()
         self.grid_identity.setObjectName(u"grid_identity")
-        self.grid_identity.setHorizontalSpacing(16)
-        self.grid_identity.setVerticalSpacing(12)
+        self.grid_identity.setHorizontalSpacing(10)
+        self.grid_identity.setVerticalSpacing(8)
         self.inp_prenom = QLineEdit(self.formContent)
         self.inp_prenom.setObjectName(u"inp_prenom")
-        self.inp_prenom.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_prenom.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
 
         self.grid_identity.addWidget(self.inp_prenom, 0, 0, 1, 1)
 
         self.inp_nom = QLineEdit(self.formContent)
         self.inp_nom.setObjectName(u"inp_nom")
-        self.inp_nom.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_nom.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
 
         self.grid_identity.addWidget(self.inp_nom, 0, 1, 1, 1)
 
         self.inp_post = QLineEdit(self.formContent)
         self.inp_post.setObjectName(u"inp_post")
-        self.inp_post.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_post.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
 
         self.grid_identity.addWidget(self.inp_post, 1, 0, 1, 1)
 
         self.inp_natio = QComboBox(self.formContent)
         self.inp_natio.setObjectName(u"inp_natio")
-        self.inp_natio.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
-"QLineEdit:focus { border-color: #0077B6; }")
+        self.inp_natio.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }")
 
         self.grid_identity.addWidget(self.inp_natio, 1, 1, 1, 1)
 
@@ -257,15 +257,15 @@ class Ui_Dialog(object):
         self.combo_sexe.addItem("")
         self.combo_sexe.addItem("")
         self.combo_sexe.setObjectName(u"combo_sexe")
-        self.combo_sexe.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; min-height: 20px; }\n"
-"QComboBox::drop-down { border: none; width: 28px; }\n"
+        self.combo_sexe.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
+"QComboBox::drop-down { border: none; width: 22px; }\n"
 "QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; border: 1px solid #e2e8f0; selection-background-color: #e0f2fe; selection-color: #0f172a; }")
 
         self.grid_identity.addWidget(self.combo_sexe, 2, 0, 1, 1)
 
         self.inp_naissance = QDateEdit(self.formContent)
         self.inp_naissance.setObjectName(u"inp_naissance")
-        self.inp_naissance.setStyleSheet(u"QDateEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }")
+        self.inp_naissance.setStyleSheet(u"QDateEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }")
         self.inp_naissance.setCalendarPopup(True)
 
         self.grid_identity.addWidget(self.inp_naissance, 2, 1, 1, 1)
@@ -276,11 +276,11 @@ class Ui_Dialog(object):
         self.section_contact = QToolButton(self.formContent)
         self.section_contact.setObjectName(u"section_contact")
         self.section_contact.setCursor(QCursor(Qt.CursorShape.ArrowCursor))
-        self.section_contact.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
+        self.section_contact.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
         icon2 = QIcon()
         icon2.addFile(u":/Icon/Icons/phone.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.section_contact.setIcon(icon2)
-        self.section_contact.setIconSize(QSize(18, 18))
+        self.section_contact.setIconSize(QSize(16, 16))
         self.section_contact.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.section_contact.setAutoRaise(True)
 
@@ -288,18 +288,18 @@ class Ui_Dialog(object):
 
         self.grid_contact = QGridLayout()
         self.grid_contact.setObjectName(u"grid_contact")
-        self.grid_contact.setHorizontalSpacing(16)
-        self.grid_contact.setVerticalSpacing(12)
+        self.grid_contact.setHorizontalSpacing(10)
+        self.grid_contact.setVerticalSpacing(8)
         self.inp_email = QLineEdit(self.formContent)
         self.inp_email.setObjectName(u"inp_email")
-        self.inp_email.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_email.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
 
         self.grid_contact.addWidget(self.inp_email, 0, 0, 1, 1)
 
         self.inp_numero = QLineEdit(self.formContent)
         self.inp_numero.setObjectName(u"inp_numero")
-        self.inp_numero.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_numero.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
 
         self.grid_contact.addWidget(self.inp_numero, 0, 1, 1, 1)
@@ -310,11 +310,11 @@ class Ui_Dialog(object):
         self.section_role = QToolButton(self.formContent)
         self.section_role.setObjectName(u"section_role")
         self.section_role.setCursor(QCursor(Qt.CursorShape.ArrowCursor))
-        self.section_role.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
+        self.section_role.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
         icon3 = QIcon()
         icon3.addFile(u":/Icon/Icons/shield.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.section_role.setIcon(icon3)
-        self.section_role.setIconSize(QSize(18, 18))
+        self.section_role.setIconSize(QSize(16, 16))
         self.section_role.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.section_role.setAutoRaise(True)
 
@@ -325,19 +325,16 @@ class Ui_Dialog(object):
         self.combo_role.addItem("")
         self.combo_role.addItem("")
         self.combo_role.setObjectName(u"combo_role")
-        self.combo_role.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; min-height: 20px; }\n"
-"QComboBox::drop-down { border: none; width: 28px; }\n"
+        self.combo_role.setStyleSheet(u"QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
+"QComboBox::drop-down { border: none; width: 22px; }\n"
 "QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; border: 1px solid #e2e8f0; selection-background-color: #e0f2fe; selection-color: #0f172a; }\n"
-"QComboBox::down-arrow {\n"
-"    image: url(:/Icon/Icons/chevron-down.svg);\n"
-"    width: 12px; height: 12px;\n"
-"}")
+"QComboBox::down-arrow { image: url(:/Icon/Icons/chevron-down.svg); width: 10px; height: 10px; }")
 
         self.formLayout.addWidget(self.combo_role)
 
         self.lbl_role_desc = QLabel(self.formContent)
         self.lbl_role_desc.setObjectName(u"lbl_role_desc")
-        self.lbl_role_desc.setStyleSheet(u"color: #64748b; font-size: 11px; padding: 8px 12px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;")
+        self.lbl_role_desc.setStyleSheet(u"color: #64748b; font-size: 10px; padding: 6px 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px;")
         self.lbl_role_desc.setWordWrap(True)
 
         self.formLayout.addWidget(self.lbl_role_desc)
@@ -345,22 +342,22 @@ class Ui_Dialog(object):
         self.section_password = QToolButton(self.formContent)
         self.section_password.setObjectName(u"section_password")
         self.section_password.setCursor(QCursor(Qt.CursorShape.ArrowCursor))
-        self.section_password.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
+        self.section_password.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
         icon4 = QIcon()
         icon4.addFile(u":/Icon/Icons/lock.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.section_password.setIcon(icon4)
-        self.section_password.setIconSize(QSize(18, 18))
+        self.section_password.setIconSize(QSize(16, 16))
         self.section_password.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.section_password.setAutoRaise(True)
 
         self.formLayout.addWidget(self.section_password)
 
         self.pwdRow = QHBoxLayout()
-        self.pwdRow.setSpacing(8)
+        self.pwdRow.setSpacing(6)
         self.pwdRow.setObjectName(u"pwdRow")
         self.inp_pwd = QLineEdit(self.formContent)
         self.inp_pwd.setObjectName(u"inp_pwd")
-        self.inp_pwd.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_pwd.setStyleSheet(u"QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
 "QLineEdit:focus { border-color: #0077B6; }")
         self.inp_pwd.setEchoMode(QLineEdit.EchoMode.Password)
 
@@ -368,23 +365,22 @@ class Ui_Dialog(object):
 
         self.btn_toggle_pwd = QPushButton(self.formContent)
         self.btn_toggle_pwd.setObjectName(u"btn_toggle_pwd")
-        self.btn_toggle_pwd.setMinimumSize(QSize(44, 44))
-        self.btn_toggle_pwd.setMaximumSize(QSize(44, 44))
+        sizePolicy.setHeightForWidth(self.btn_toggle_pwd.sizePolicy().hasHeightForWidth())
+        self.btn_toggle_pwd.setSizePolicy(sizePolicy)
         self.btn_toggle_pwd.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_toggle_pwd.setStyleSheet(u"QPushButton { background: #f1f5f9; border: 1.5px solid #e2e8f0; border-radius: 8px; }\n"
+        self.btn_toggle_pwd.setStyleSheet(u"QPushButton { background: #f1f5f9; border: 1.5px solid #e2e8f0; border-radius: 6px; padding: 6px; }\n"
 "QPushButton:hover { background: #e2e8f0; }")
         icon5 = QIcon()
         icon5.addFile(u":/Icon/Icons/eye.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_toggle_pwd.setIcon(icon5)
-        self.btn_toggle_pwd.setIconSize(QSize(18, 18))
+        self.btn_toggle_pwd.setIconSize(QSize(14, 14))
 
         self.pwdRow.addWidget(self.btn_toggle_pwd)
 
         self.btn_gen_pwd = QPushButton(self.formContent)
         self.btn_gen_pwd.setObjectName(u"btn_gen_pwd")
-        self.btn_gen_pwd.setMinimumSize(QSize(0, 44))
         self.btn_gen_pwd.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_gen_pwd.setStyleSheet(u"QPushButton { background: #e0f2fe; color: #0077B6; border: 1px solid #bae6fd; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 0 16px; }\n"
+        self.btn_gen_pwd.setStyleSheet(u"QPushButton { background: #e0f2fe; color: #0077B6; border: 1px solid #bae6fd; border-radius: 6px; font-size: 11px; font-weight: 700; padding: 6px 14px; }\n"
 "QPushButton:hover { background: #bae6fd; }")
 
         self.pwdRow.addWidget(self.btn_gen_pwd)
@@ -401,11 +397,11 @@ class Ui_Dialog(object):
         self.section_perms = QToolButton(self.formContent)
         self.section_perms.setObjectName(u"section_perms")
         self.section_perms.setCursor(QCursor(Qt.CursorShape.ArrowCursor))
-        self.section_perms.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
+        self.section_perms.setStyleSheet(u"QToolButton { color: #023E8A; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; background: transparent; border: none; padding: 0; }")
         icon6 = QIcon()
         icon6.addFile(u":/Icon/Icons/key.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.section_perms.setIcon(icon6)
-        self.section_perms.setIconSize(QSize(18, 18))
+        self.section_perms.setIconSize(QSize(16, 16))
         self.section_perms.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.section_perms.setAutoRaise(True)
 
@@ -413,7 +409,7 @@ class Ui_Dialog(object):
 
         self.lbl_perm_info = QLabel(self.formContent)
         self.lbl_perm_info.setObjectName(u"lbl_perm_info")
-        self.lbl_perm_info.setStyleSheet(u"color: #64748b; font-size: 11px; padding: 8px 12px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px;")
+        self.lbl_perm_info.setStyleSheet(u"color: #64748b; font-size: 10px; padding: 6px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px;")
         self.lbl_perm_info.setWordWrap(True)
 
         self.formLayout.addWidget(self.lbl_perm_info)
@@ -422,13 +418,13 @@ class Ui_Dialog(object):
         self.perms_container.setObjectName(u"perms_container")
         self.perms_container.setStyleSheet(u"QWidget#perms_container { background: transparent; }")
         self.perms_container_layout = QVBoxLayout(self.perms_container)
-        self.perms_container_layout.setSpacing(10)
+        self.perms_container_layout.setSpacing(8)
         self.perms_container_layout.setObjectName(u"perms_container_layout")
         self.perms_container_layout.setContentsMargins(0, 0, 0, 0)
 
         self.formLayout.addWidget(self.perms_container)
 
-        self.formSpacer = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.formSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.formLayout.addItem(self.formSpacer)
 
@@ -441,13 +437,11 @@ class Ui_Dialog(object):
 
         self.footer = QFrame(Dialog)
         self.footer.setObjectName(u"footer")
-        self.footer.setMinimumSize(QSize(0, 72))
-        self.footer.setMaximumSize(QSize(16777215, 72))
         self.footer.setStyleSheet(u"QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }")
         self.footerLayout = QHBoxLayout(self.footer)
-        self.footerLayout.setSpacing(12)
+        self.footerLayout.setSpacing(8)
         self.footerLayout.setObjectName(u"footerLayout")
-        self.footerLayout.setContentsMargins(24, -1, 24, -1)
+        self.footerLayout.setContentsMargins(16, 10, 16, 10)
         self.lbl_error = QLabel(self.footer)
         self.lbl_error.setObjectName(u"lbl_error")
         self.lbl_error.setVisible(False)
@@ -455,24 +449,22 @@ class Ui_Dialog(object):
 
         self.footerLayout.addWidget(self.lbl_error)
 
-        self.footerSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.footerSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.footerLayout.addItem(self.footerSpacer)
 
         self.btn_cancel = QPushButton(self.footer)
         self.btn_cancel.setObjectName(u"btn_cancel")
-        self.btn_cancel.setMinimumSize(QSize(0, 42))
         self.btn_cancel.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_cancel.setStyleSheet(u"QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 12px; font-weight: 700; padding: 0 20px; }\n"
+        self.btn_cancel.setStyleSheet(u"QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 6px 16px; }\n"
 "QPushButton:hover { background: #e2e8f0; }")
 
         self.footerLayout.addWidget(self.btn_cancel)
 
         self.btn_save = QPushButton(self.footer)
         self.btn_save.setObjectName(u"btn_save")
-        self.btn_save.setMinimumSize(QSize(0, 42))
         self.btn_save.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_save.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }\n"
+        self.btn_save.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 18px; }\n"
 "QPushButton:hover { background: #0077B6; }\n"
 "QPushButton:disabled { background: #94a3b8; }")
 

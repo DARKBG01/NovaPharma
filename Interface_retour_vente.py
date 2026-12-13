@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_retour_venteqSgbsb.ui'
+## Form generated from reading UI file 'Interface_retour_ventevkOicF.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -26,74 +26,74 @@ class Ui_DialogRetourVente(object):
     def setupUi(self, DialogRetourVente):
         if not DialogRetourVente.objectName():
             DialogRetourVente.setObjectName(u"DialogRetourVente")
-        DialogRetourVente.resize(900, 907)
-        DialogRetourVente.setMinimumSize(QSize(900, 720))
-        DialogRetourVente.setStyleSheet(u"\n"
-"    QDialog { background: #f0f4f8; }\n"
-"    QFrame#header { background: qlineargradient(x1:0,y1:0,x2:1,y2:0,\n"
-"        stop:0 #991b1b, stop:1 #dc2626); border-top-left-radius:14px;\n"
-"        border-top-right-radius:14px; }\n"
-"    QLabel#header_title { color: white; font-size: 18px; font-weight: 800; }\n"
-"    QLabel#header_sub { color: #fecaca; font-size: 11px; }\n"
-"    QFrame#card { background: white; border: 1px solid #e2e8f0;\n"
-"        border-radius: 12px; }\n"
-"    QLabel { color: #334155; font-size: 13px; background: transparent; }\n"
-"    QLabel#section_title { color: #991b1b; font-size: 13px;\n"
-"        font-weight: 800; }\n"
-"    QTableWidget { background: white; border: 1px solid #e2e8f0;\n"
-"        border-radius: 10px; gridline-color: #f1f5f9; }\n"
-"    QHeaderView::section { background: #f8fafc; color: #64748b;\n"
-"        font-weight: 700; padding: 10px; border: none;\n"
-"        border-bottom: 1px solid #e2e8f0; }\n"
-"    QComboBox, QLineEdit, QPlainTextEdit { background: #f8fafc;\n"
-""
-                        "        border: 1.5px solid #e2e8f0; border-radius: 10px;\n"
-"        padding: 8px 12px; font-size: 13px; color: #0f172a; }\n"
-"    QComboBox:focus, QLineEdit:focus, QPlainTextEdit:focus {\n"
-"        background: white; border-color: #dc2626; }\n"
-"    QPushButton#btn_primary { background: qlineargradient(x1:0,y1:0,x2:0,y2:1,\n"
-"        stop:0 #dc2626, stop:1 #991b1b); color: white; border: none;\n"
-"        border-radius: 10px; padding: 10px 24px; font-weight: 800;\n"
-"        font-size: 13px; min-width: 150px; }\n"
-"    QPushButton#btn_primary:hover { background: #991b1b; }\n"
-"    QPushButton#btn_secondary { background: transparent;\n"
-"        color: #64748b; border: 1.5px solid #e2e8f0;\n"
-"        border-radius: 10px; padding: 10px 24px; font-weight: 700; }\n"
-"  ")
+        DialogRetourVente.resize(355, 540)
+        DialogRetourVente.setStyleSheet(u"QDialog { background: #f0f4f8; }\n"
+"QFrame#header { background: qlineargradient(x1:0,y1:0,x2:1,y2:0,\n"
+"    stop:0 #991b1b, stop:1 #dc2626); border-top-left-radius:12px;\n"
+"    border-top-right-radius:12px; }\n"
+"QLabel#header_title { color: white; font-size: 15px; font-weight: 800; }\n"
+"QLabel#header_sub { color: #fecaca; font-size: 10px; }\n"
+"QFrame#card { background: white; border: 1px solid #e2e8f0;\n"
+"    border-radius: 10px; }\n"
+"QLabel { color: #334155; font-size: 12px; background: transparent; }\n"
+"QLabel#section_title, QLabel#section_title_2, QLabel#section_title_3 {\n"
+"    color: #991b1b; font-size: 11px; font-weight: 800; }\n"
+"QTableWidget { background: white; border: 1px solid #e2e8f0;\n"
+"    border-radius: 8px; gridline-color: #f1f5f9; min-height: 100px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b;\n"
+"    font-weight: 700; padding: 7px; border: none;\n"
+"    border-bottom: 1px solid #e2e8f0; font-size: 10px; letter-spacing: 1px; }\n"
+"QComboBox, QLineEdit, QPlainTe"
+                        "xtEdit { background: #f8fafc;\n"
+"    border: 1.5px solid #e2e8f0; border-radius: 8px;\n"
+"    padding: 6px 9px; font-size: 12px; color: #0f172a; min-height: 18px; }\n"
+"QComboBox:focus, QLineEdit:focus, QPlainTextEdit:focus {\n"
+"    background: white; border-color: #dc2626; }\n"
+"QPushButton#btn_primary { background: qlineargradient(x1:0,y1:0,x2:0,y2:1,\n"
+"    stop:0 #dc2626, stop:1 #991b1b); color: white; border: none;\n"
+"    border-radius: 8px; padding: 7px 18px; font-weight: 800;\n"
+"    font-size: 12px; }\n"
+"QPushButton#btn_primary:hover { background: #991b1b; }\n"
+"QPushButton#btn_secondary { background: transparent;\n"
+"    color: #64748b; border: 1.5px solid #e2e8f0;\n"
+"    border-radius: 8px; padding: 7px 18px; font-weight: 700; font-size: 12px; }")
         self.root = QVBoxLayout(DialogRetourVente)
         self.root.setSpacing(0)
         self.root.setObjectName(u"root")
         self.root.setContentsMargins(0, 0, 0, 0)
         self.header = QFrame(DialogRetourVente)
         self.header.setObjectName(u"header")
-        self.header.setMinimumSize(QSize(0, 80))
-        self.hboxLayout = QHBoxLayout(self.header)
-        self.hboxLayout.setObjectName(u"hboxLayout")
-        self.hboxLayout.setContentsMargins(24, 16, 24, 16)
+        self.header_layout = QHBoxLayout(self.header)
+        self.header_layout.setSpacing(10)
+        self.header_layout.setObjectName(u"header_layout")
+        self.header_layout.setContentsMargins(16, 10, 16, 10)
         self.header_icon = QLabel(self.header)
         self.header_icon.setObjectName(u"header_icon")
-        self.header_icon.setMinimumSize(QSize(40, 40))
-        self.header_icon.setMaximumSize(QSize(40, 40))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.header_icon.sizePolicy().hasHeightForWidth())
+        self.header_icon.setSizePolicy(sizePolicy)
         self.header_icon.setPixmap(QPixmap(u":/Icon/Icons/arrow-left_white.svg"))
         self.header_icon.setScaledContents(True)
 
-        self.hboxLayout.addWidget(self.header_icon)
+        self.header_layout.addWidget(self.header_icon)
 
-        self.vboxLayout = QVBoxLayout()
-        self.vboxLayout.setSpacing(2)
-        self.vboxLayout.setObjectName(u"vboxLayout")
+        self.header_text_layout = QVBoxLayout()
+        self.header_text_layout.setSpacing(2)
+        self.header_text_layout.setObjectName(u"header_text_layout")
         self.header_title = QLabel(self.header)
         self.header_title.setObjectName(u"header_title")
 
-        self.vboxLayout.addWidget(self.header_title)
+        self.header_text_layout.addWidget(self.header_title)
 
         self.header_sub = QLabel(self.header)
         self.header_sub.setObjectName(u"header_sub")
 
-        self.vboxLayout.addWidget(self.header_sub)
+        self.header_text_layout.addWidget(self.header_sub)
 
 
-        self.hboxLayout.addLayout(self.vboxLayout)
+        self.header_layout.addLayout(self.header_text_layout)
 
 
         self.root.addWidget(self.header)
@@ -104,82 +104,87 @@ class Ui_DialogRetourVente(object):
         self.scrollArea.setWidgetResizable(True)
         self.scroll_content = QWidget()
         self.scroll_content.setObjectName(u"scroll_content")
-        self.scroll_content.setGeometry(QRect(0, 0, 900, 757))
+        self.scroll_content.setGeometry(QRect(0, 0, 341, 510))
+        self.scroll_content.setStyleSheet(u"background: transparent;")
         self.content_layout = QVBoxLayout(self.scroll_content)
-        self.content_layout.setSpacing(14)
+        self.content_layout.setSpacing(10)
         self.content_layout.setObjectName(u"content_layout")
-        self.content_layout.setContentsMargins(20, 20, 20, 20)
+        self.content_layout.setContentsMargins(14, 14, 14, 14)
         self.card = QFrame(self.scroll_content)
         self.card.setObjectName(u"card")
-        self.vboxLayout1 = QVBoxLayout(self.card)
-        self.vboxLayout1.setObjectName(u"vboxLayout1")
-        self.vboxLayout1.setContentsMargins(20, 16, 20, 16)
+        self.info_layout = QVBoxLayout(self.card)
+        self.info_layout.setSpacing(8)
+        self.info_layout.setObjectName(u"info_layout")
+        self.info_layout.setContentsMargins(14, 12, 14, 12)
         self.section_title = QLabel(self.card)
         self.section_title.setObjectName(u"section_title")
 
-        self.vboxLayout1.addWidget(self.section_title)
+        self.info_layout.addWidget(self.section_title)
 
-        self.formLayout = QFormLayout()
-        self.formLayout.setObjectName(u"formLayout")
-        self.formLayout.setHorizontalSpacing(10)
-        self.formLayout.setVerticalSpacing(10)
+        self.form_info = QFormLayout()
+        self.form_info.setObjectName(u"form_info")
+        self.form_info.setHorizontalSpacing(8)
+        self.form_info.setVerticalSpacing(8)
         self.label = QLabel(self.card)
         self.label.setObjectName(u"label")
 
-        self.formLayout.setWidget(0, QFormLayout.ItemRole.LabelRole, self.label)
+        self.form_info.setWidget(0, QFormLayout.ItemRole.LabelRole, self.label)
 
         self.lbl_num_fact = QLabel(self.card)
         self.lbl_num_fact.setObjectName(u"lbl_num_fact")
+        self.lbl_num_fact.setStyleSheet(u"font-weight: 800; color: #023E8A;")
 
-        self.formLayout.setWidget(0, QFormLayout.ItemRole.FieldRole, self.lbl_num_fact)
+        self.form_info.setWidget(0, QFormLayout.ItemRole.FieldRole, self.lbl_num_fact)
 
-        self.label1 = QLabel(self.card)
-        self.label1.setObjectName(u"label1")
+        self.label_2 = QLabel(self.card)
+        self.label_2.setObjectName(u"label_2")
 
-        self.formLayout.setWidget(1, QFormLayout.ItemRole.LabelRole, self.label1)
+        self.form_info.setWidget(1, QFormLayout.ItemRole.LabelRole, self.label_2)
 
         self.lbl_date = QLabel(self.card)
         self.lbl_date.setObjectName(u"lbl_date")
 
-        self.formLayout.setWidget(1, QFormLayout.ItemRole.FieldRole, self.lbl_date)
+        self.form_info.setWidget(1, QFormLayout.ItemRole.FieldRole, self.lbl_date)
 
-        self.label2 = QLabel(self.card)
-        self.label2.setObjectName(u"label2")
+        self.label_3 = QLabel(self.card)
+        self.label_3.setObjectName(u"label_3")
 
-        self.formLayout.setWidget(2, QFormLayout.ItemRole.LabelRole, self.label2)
+        self.form_info.setWidget(2, QFormLayout.ItemRole.LabelRole, self.label_3)
 
         self.lbl_client = QLabel(self.card)
         self.lbl_client.setObjectName(u"lbl_client")
 
-        self.formLayout.setWidget(2, QFormLayout.ItemRole.FieldRole, self.lbl_client)
+        self.form_info.setWidget(2, QFormLayout.ItemRole.FieldRole, self.lbl_client)
 
-        self.label3 = QLabel(self.card)
-        self.label3.setObjectName(u"label3")
+        self.label_4 = QLabel(self.card)
+        self.label_4.setObjectName(u"label_4")
 
-        self.formLayout.setWidget(3, QFormLayout.ItemRole.LabelRole, self.label3)
+        self.form_info.setWidget(3, QFormLayout.ItemRole.LabelRole, self.label_4)
 
         self.lbl_montant_initial = QLabel(self.card)
         self.lbl_montant_initial.setObjectName(u"lbl_montant_initial")
+        self.lbl_montant_initial.setStyleSheet(u"font-weight: 800; color: #16A34A;")
 
-        self.formLayout.setWidget(3, QFormLayout.ItemRole.FieldRole, self.lbl_montant_initial)
+        self.form_info.setWidget(3, QFormLayout.ItemRole.FieldRole, self.lbl_montant_initial)
 
 
-        self.vboxLayout1.addLayout(self.formLayout)
+        self.info_layout.addLayout(self.form_info)
 
 
         self.content_layout.addWidget(self.card)
 
-        self.card1 = QFrame(self.scroll_content)
-        self.card1.setObjectName(u"card1")
-        self.vboxLayout2 = QVBoxLayout(self.card1)
-        self.vboxLayout2.setObjectName(u"vboxLayout2")
-        self.vboxLayout2.setContentsMargins(20, 16, 20, 16)
-        self.section_title1 = QLabel(self.card1)
-        self.section_title1.setObjectName(u"section_title1")
+        self.card_articles = QFrame(self.scroll_content)
+        self.card_articles.setObjectName(u"card_articles")
+        self.articles_layout = QVBoxLayout(self.card_articles)
+        self.articles_layout.setSpacing(8)
+        self.articles_layout.setObjectName(u"articles_layout")
+        self.articles_layout.setContentsMargins(14, 12, 14, 12)
+        self.section_title_2 = QLabel(self.card_articles)
+        self.section_title_2.setObjectName(u"section_title_2")
 
-        self.vboxLayout2.addWidget(self.section_title1)
+        self.articles_layout.addWidget(self.section_title_2)
 
-        self.table_lignes = QTableWidget(self.card1)
+        self.table_lignes = QTableWidget(self.card_articles)
         if (self.table_lignes.columnCount() < 6):
             self.table_lignes.setColumnCount(6)
         __qtablewidgetitem = QTableWidgetItem()
@@ -196,32 +201,35 @@ class Ui_DialogRetourVente(object):
         self.table_lignes.setHorizontalHeaderItem(5, __qtablewidgetitem5)
         self.table_lignes.setObjectName(u"table_lignes")
         self.table_lignes.setColumnCount(6)
+        self.table_lignes.verticalHeader().setVisible(False)
+        self.table_lignes.verticalHeader().setDefaultSectionSize(34)
 
-        self.vboxLayout2.addWidget(self.table_lignes)
+        self.articles_layout.addWidget(self.table_lignes)
 
 
-        self.content_layout.addWidget(self.card1)
+        self.content_layout.addWidget(self.card_articles)
 
-        self.card2 = QFrame(self.scroll_content)
-        self.card2.setObjectName(u"card2")
-        self.vboxLayout3 = QVBoxLayout(self.card2)
-        self.vboxLayout3.setObjectName(u"vboxLayout3")
-        self.vboxLayout3.setContentsMargins(20, 16, 20, 16)
-        self.section_title2 = QLabel(self.card2)
-        self.section_title2.setObjectName(u"section_title2")
+        self.card_motif = QFrame(self.scroll_content)
+        self.card_motif.setObjectName(u"card_motif")
+        self.motif_layout = QVBoxLayout(self.card_motif)
+        self.motif_layout.setSpacing(8)
+        self.motif_layout.setObjectName(u"motif_layout")
+        self.motif_layout.setContentsMargins(14, 12, 14, 12)
+        self.section_title_3 = QLabel(self.card_motif)
+        self.section_title_3.setObjectName(u"section_title_3")
 
-        self.vboxLayout3.addWidget(self.section_title2)
+        self.motif_layout.addWidget(self.section_title_3)
 
-        self.formLayout1 = QFormLayout()
-        self.formLayout1.setObjectName(u"formLayout1")
-        self.formLayout1.setHorizontalSpacing(10)
-        self.formLayout1.setVerticalSpacing(10)
-        self.label4 = QLabel(self.card2)
-        self.label4.setObjectName(u"label4")
+        self.form_motif = QFormLayout()
+        self.form_motif.setObjectName(u"form_motif")
+        self.form_motif.setHorizontalSpacing(8)
+        self.form_motif.setVerticalSpacing(8)
+        self.label_5 = QLabel(self.card_motif)
+        self.label_5.setObjectName(u"label_5")
 
-        self.formLayout1.setWidget(0, QFormLayout.ItemRole.LabelRole, self.label4)
+        self.form_motif.setWidget(0, QFormLayout.ItemRole.LabelRole, self.label_5)
 
-        self.combo_motif = QComboBox(self.card2)
+        self.combo_motif = QComboBox(self.card_motif)
         self.combo_motif.addItem("")
         self.combo_motif.addItem("")
         self.combo_motif.addItem("")
@@ -230,45 +238,48 @@ class Ui_DialogRetourVente(object):
         self.combo_motif.addItem("")
         self.combo_motif.setObjectName(u"combo_motif")
 
-        self.formLayout1.setWidget(0, QFormLayout.ItemRole.FieldRole, self.combo_motif)
+        self.form_motif.setWidget(0, QFormLayout.ItemRole.FieldRole, self.combo_motif)
 
-        self.label5 = QLabel(self.card2)
-        self.label5.setObjectName(u"label5")
+        self.label_6 = QLabel(self.card_motif)
+        self.label_6.setObjectName(u"label_6")
 
-        self.formLayout1.setWidget(1, QFormLayout.ItemRole.LabelRole, self.label5)
+        self.form_motif.setWidget(1, QFormLayout.ItemRole.LabelRole, self.label_6)
 
-        self.txt_notes = QPlainTextEdit(self.card2)
+        self.txt_notes = QPlainTextEdit(self.card_motif)
         self.txt_notes.setObjectName(u"txt_notes")
 
-        self.formLayout1.setWidget(1, QFormLayout.ItemRole.FieldRole, self.txt_notes)
+        self.form_motif.setWidget(1, QFormLayout.ItemRole.FieldRole, self.txt_notes)
 
 
-        self.vboxLayout3.addLayout(self.formLayout1)
+        self.motif_layout.addLayout(self.form_motif)
 
 
-        self.content_layout.addWidget(self.card2)
+        self.content_layout.addWidget(self.card_motif)
 
-        self.card3 = QFrame(self.scroll_content)
-        self.card3.setObjectName(u"card3")
-        self.hboxLayout1 = QHBoxLayout(self.card3)
-        self.hboxLayout1.setObjectName(u"hboxLayout1")
-        self.hboxLayout1.setContentsMargins(20, 16, 20, 16)
-        self.label6 = QLabel(self.card3)
-        self.label6.setObjectName(u"label6")
+        self.card_total = QFrame(self.scroll_content)
+        self.card_total.setObjectName(u"card_total")
+        self.total_layout = QHBoxLayout(self.card_total)
+        self.total_layout.setSpacing(10)
+        self.total_layout.setObjectName(u"total_layout")
+        self.total_layout.setContentsMargins(14, 12, 14, 12)
+        self.label_7 = QLabel(self.card_total)
+        self.label_7.setObjectName(u"label_7")
+        self.label_7.setStyleSheet(u"font-size: 12px; font-weight: 700;")
 
-        self.hboxLayout1.addWidget(self.label6)
+        self.total_layout.addWidget(self.label_7)
 
-        self.spacerItem = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.total_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
-        self.hboxLayout1.addItem(self.spacerItem)
+        self.total_layout.addItem(self.total_spacer)
 
-        self.lbl_total = QLabel(self.card3)
+        self.lbl_total = QLabel(self.card_total)
         self.lbl_total.setObjectName(u"lbl_total")
+        self.lbl_total.setStyleSheet(u"font-size: 18px; font-weight: 800; color: #dc2626;")
 
-        self.hboxLayout1.addWidget(self.lbl_total)
+        self.total_layout.addWidget(self.lbl_total)
 
 
-        self.content_layout.addWidget(self.card3)
+        self.content_layout.addWidget(self.card_total)
 
         self.scrollArea.setWidget(self.scroll_content)
 
@@ -276,23 +287,24 @@ class Ui_DialogRetourVente(object):
 
         self.frame = QFrame(DialogRetourVente)
         self.frame.setObjectName(u"frame")
-        self.frame.setMinimumSize(QSize(0, 70))
-        self.hboxLayout2 = QHBoxLayout(self.frame)
-        self.hboxLayout2.setObjectName(u"hboxLayout2")
-        self.hboxLayout2.setContentsMargins(20, -1, 20, -1)
-        self.spacerItem1 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.frame.setStyleSheet(u"QFrame#frame { background: white; border-top: 1px solid #e2e8f0; }")
+        self.footer_layout = QHBoxLayout(self.frame)
+        self.footer_layout.setSpacing(8)
+        self.footer_layout.setObjectName(u"footer_layout")
+        self.footer_layout.setContentsMargins(14, 10, 14, 10)
+        self.footer_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
-        self.hboxLayout2.addItem(self.spacerItem1)
+        self.footer_layout.addItem(self.footer_spacer)
 
         self.btn_secondary = QPushButton(self.frame)
         self.btn_secondary.setObjectName(u"btn_secondary")
 
-        self.hboxLayout2.addWidget(self.btn_secondary)
+        self.footer_layout.addWidget(self.btn_secondary)
 
         self.btn_primary = QPushButton(self.frame)
         self.btn_primary.setObjectName(u"btn_primary")
 
-        self.hboxLayout2.addWidget(self.btn_primary)
+        self.footer_layout.addWidget(self.btn_primary)
 
 
         self.root.addWidget(self.frame)
@@ -307,19 +319,16 @@ class Ui_DialogRetourVente(object):
         DialogRetourVente.setWindowTitle(QCoreApplication.translate("DialogRetourVente", u"Retour de vente", None))
         self.header_title.setText(QCoreApplication.translate("DialogRetourVente", u"Retour de vente / Avoir", None))
         self.header_sub.setText(QCoreApplication.translate("DialogRetourVente", u"Facture d'origine : \u2014", None))
-        self.scroll_content.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"background: transparent;", None))
         self.section_title.setText(QCoreApplication.translate("DialogRetourVente", u"Informations", None))
         self.label.setText(QCoreApplication.translate("DialogRetourVente", u"Num\u00e9ro facture", None))
-        self.lbl_num_fact.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"font-weight: 800; color: #023E8A;", None))
         self.lbl_num_fact.setText(QCoreApplication.translate("DialogRetourVente", u"\u2014", None))
-        self.label1.setText(QCoreApplication.translate("DialogRetourVente", u"Date", None))
+        self.label_2.setText(QCoreApplication.translate("DialogRetourVente", u"Date", None))
         self.lbl_date.setText(QCoreApplication.translate("DialogRetourVente", u"\u2014", None))
-        self.label2.setText(QCoreApplication.translate("DialogRetourVente", u"Client", None))
+        self.label_3.setText(QCoreApplication.translate("DialogRetourVente", u"Client", None))
         self.lbl_client.setText(QCoreApplication.translate("DialogRetourVente", u"\u2014", None))
-        self.label3.setText(QCoreApplication.translate("DialogRetourVente", u"Montant initial", None))
-        self.lbl_montant_initial.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"font-weight: 800; color: #16A34A;", None))
+        self.label_4.setText(QCoreApplication.translate("DialogRetourVente", u"Montant initial", None))
         self.lbl_montant_initial.setText(QCoreApplication.translate("DialogRetourVente", u"\u2014", None))
-        self.section_title1.setText(QCoreApplication.translate("DialogRetourVente", u"Articles \u00e0 retourner", None))
+        self.section_title_2.setText(QCoreApplication.translate("DialogRetourVente", u"Articles \u00e0 retourner", None))
         ___qtablewidgetitem = self.table_lignes.horizontalHeaderItem(0)
         ___qtablewidgetitem.setText(QCoreApplication.translate("DialogRetourVente", u"Retour ?", None))
         ___qtablewidgetitem1 = self.table_lignes.horizontalHeaderItem(1)
@@ -332,8 +341,8 @@ class Ui_DialogRetourVente(object):
         ___qtablewidgetitem4.setText(QCoreApplication.translate("DialogRetourVente", u"P.U.", None))
         ___qtablewidgetitem5 = self.table_lignes.horizontalHeaderItem(5)
         ___qtablewidgetitem5.setText(QCoreApplication.translate("DialogRetourVente", u"Total", None))
-        self.section_title2.setText(QCoreApplication.translate("DialogRetourVente", u"Motif du retour", None))
-        self.label4.setText(QCoreApplication.translate("DialogRetourVente", u"Motif", None))
+        self.section_title_3.setText(QCoreApplication.translate("DialogRetourVente", u"Motif du retour", None))
+        self.label_5.setText(QCoreApplication.translate("DialogRetourVente", u"Motif", None))
         self.combo_motif.setItemText(0, QCoreApplication.translate("DialogRetourVente", u"Erreur de saisie", None))
         self.combo_motif.setItemText(1, QCoreApplication.translate("DialogRetourVente", u"Client s'est ravis\u00e9", None))
         self.combo_motif.setItemText(2, QCoreApplication.translate("DialogRetourVente", u"Produit d\u00e9fectueux", None))
@@ -341,12 +350,9 @@ class Ui_DialogRetourVente(object):
         self.combo_motif.setItemText(4, QCoreApplication.translate("DialogRetourVente", u"Prix incorrect", None))
         self.combo_motif.setItemText(5, QCoreApplication.translate("DialogRetourVente", u"Autre", None))
 
-        self.label5.setText(QCoreApplication.translate("DialogRetourVente", u"Notes", None))
-        self.label6.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"font-size: 14px; font-weight: 700;", None))
-        self.label6.setText(QCoreApplication.translate("DialogRetourVente", u"Montant \u00e0 rembourser :", None))
-        self.lbl_total.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"font-size: 22px; font-weight: 800; color: #dc2626;", None))
+        self.label_6.setText(QCoreApplication.translate("DialogRetourVente", u"Notes", None))
+        self.label_7.setText(QCoreApplication.translate("DialogRetourVente", u"Montant \u00e0 rembourser :", None))
         self.lbl_total.setText(QCoreApplication.translate("DialogRetourVente", u"0 FC", None))
-        self.frame.setStyleSheet(QCoreApplication.translate("DialogRetourVente", u"QFrame { background: white; border-top: 1px solid #e2e8f0; }", None))
         self.btn_secondary.setText(QCoreApplication.translate("DialogRetourVente", u"Annuler", None))
         self.btn_primary.setText(QCoreApplication.translate("DialogRetourVente", u"Valider le retour", None))
     # retranslateUi

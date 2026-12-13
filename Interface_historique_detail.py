@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_historique_detailjzpPHE.ui'
+## Form generated from reading UI file 'Interface_historique_detaildWipyc.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,7 +25,7 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(760, 649)
+        Dialog.resize(424, 535)
         Dialog.setStyleSheet(u"QDialog#Dialog { background: #f0f4f8; }\n"
 "QDialog#Dialog QLabel { background: transparent; }")
         self.mainLayout = QVBoxLayout(Dialog)
@@ -34,23 +34,24 @@ class Ui_Dialog(object):
         self.mainLayout.setContentsMargins(0, 0, 0, 0)
         self.header = QFrame(Dialog)
         self.header.setObjectName(u"header")
-        self.header.setMinimumSize(QSize(0, 88))
-        self.header.setMaximumSize(QSize(16777215, 88))
         self.header.setStyleSheet(u"QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }\n"
 "QFrame#header QLabel { background: transparent; color: #ffffff; }")
         self.headerLayout = QHBoxLayout(self.header)
-        self.headerLayout.setSpacing(16)
+        self.headerLayout.setSpacing(12)
         self.headerLayout.setObjectName(u"headerLayout")
-        self.headerLayout.setContentsMargins(24, -1, 24, -1)
+        self.headerLayout.setContentsMargins(16, 10, 16, 10)
         self.lbl_header_icon = QToolButton(self.header)
         self.lbl_header_icon.setObjectName(u"lbl_header_icon")
-        self.lbl_header_icon.setMinimumSize(QSize(44, 44))
-        self.lbl_header_icon.setMaximumSize(QSize(44, 44))
-        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }")
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.lbl_header_icon.sizePolicy().hasHeightForWidth())
+        self.lbl_header_icon.setSizePolicy(sizePolicy)
+        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }")
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/invoice_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.lbl_header_icon.setIcon(icon)
-        self.lbl_header_icon.setIconSize(QSize(22, 22))
+        self.lbl_header_icon.setIconSize(QSize(18, 18))
         self.lbl_header_icon.setAutoRaise(True)
 
         self.headerLayout.addWidget(self.lbl_header_icon)
@@ -60,7 +61,7 @@ class Ui_Dialog(object):
         self.headerTitleBox.setObjectName(u"headerTitleBox")
         self.lbl_header_title = QLabel(self.header)
         self.lbl_header_title.setObjectName(u"lbl_header_title")
-        self.lbl_header_title.setStyleSheet(u"font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;")
+        self.lbl_header_title.setStyleSheet(u"font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;")
 
         self.headerTitleBox.addWidget(self.lbl_header_title)
 
@@ -77,18 +78,18 @@ class Ui_Dialog(object):
         self.mainLayout.addWidget(self.header)
 
         self.bodyLayout = QVBoxLayout()
-        self.bodyLayout.setSpacing(12)
+        self.bodyLayout.setSpacing(10)
         self.bodyLayout.setObjectName(u"bodyLayout")
-        self.bodyLayout.setContentsMargins(24, 20, 24, 20)
+        self.bodyLayout.setContentsMargins(16, 14, 16, 14)
         self.info_card = QFrame(Dialog)
         self.info_card.setObjectName(u"info_card")
-        self.info_card.setStyleSheet(u"QFrame#info_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; }\n"
+        self.info_card.setStyleSheet(u"QFrame#info_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; }\n"
 "QFrame#info_card QLabel { background: transparent; }")
         self.infoGrid = QGridLayout(self.info_card)
         self.infoGrid.setObjectName(u"infoGrid")
-        self.infoGrid.setHorizontalSpacing(24)
-        self.infoGrid.setVerticalSpacing(12)
-        self.infoGrid.setContentsMargins(20, 20, 20, 20)
+        self.infoGrid.setHorizontalSpacing(16)
+        self.infoGrid.setVerticalSpacing(8)
+        self.infoGrid.setContentsMargins(14, 14, 14, 14)
         self.lbl_k_fact = QLabel(self.info_card)
         self.lbl_k_fact.setObjectName(u"lbl_k_fact")
         self.lbl_k_fact.setStyleSheet(u"color: #94a3b8; font-size: 10px; font-weight: 800; letter-spacing: 1px;")
@@ -97,7 +98,7 @@ class Ui_Dialog(object):
 
         self.val_fact = QLabel(self.info_card)
         self.val_fact.setObjectName(u"val_fact")
-        self.val_fact.setStyleSheet(u"color: #023E8A; font-size: 13px; font-weight: 800; font-family: 'Courier New';")
+        self.val_fact.setStyleSheet(u"color: #023E8A; font-size: 12px; font-weight: 800; font-family: 'Courier New';")
 
         self.infoGrid.addWidget(self.val_fact, 0, 1, 1, 1)
 
@@ -109,7 +110,7 @@ class Ui_Dialog(object):
 
         self.val_date = QLabel(self.info_card)
         self.val_date.setObjectName(u"val_date")
-        self.val_date.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 600;")
+        self.val_date.setStyleSheet(u"color: #0f172a; font-size: 12px; font-weight: 600;")
 
         self.infoGrid.addWidget(self.val_date, 1, 1, 1, 1)
 
@@ -121,7 +122,7 @@ class Ui_Dialog(object):
 
         self.val_client = QLabel(self.info_card)
         self.val_client.setObjectName(u"val_client")
-        self.val_client.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 600;")
+        self.val_client.setStyleSheet(u"color: #0f172a; font-size: 12px; font-weight: 600;")
 
         self.infoGrid.addWidget(self.val_client, 2, 1, 1, 1)
 
@@ -133,7 +134,7 @@ class Ui_Dialog(object):
 
         self.val_caissier = QLabel(self.info_card)
         self.val_caissier.setObjectName(u"val_caissier")
-        self.val_caissier.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 600;")
+        self.val_caissier.setStyleSheet(u"color: #0f172a; font-size: 12px; font-weight: 600;")
 
         self.infoGrid.addWidget(self.val_caissier, 3, 1, 1, 1)
 
@@ -145,7 +146,7 @@ class Ui_Dialog(object):
 
         self.val_statut = QLabel(self.info_card)
         self.val_statut.setObjectName(u"val_statut")
-        self.val_statut.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 600;")
+        self.val_statut.setStyleSheet(u"color: #0f172a; font-size: 12px; font-weight: 600;")
 
         self.infoGrid.addWidget(self.val_statut, 4, 1, 1, 1)
 
@@ -170,31 +171,32 @@ class Ui_Dialog(object):
         __qtablewidgetitem3 = QTableWidgetItem()
         self.table_lignes.setHorizontalHeaderItem(3, __qtablewidgetitem3)
         self.table_lignes.setObjectName(u"table_lignes")
-        self.table_lignes.setMinimumSize(QSize(0, 200))
-        self.table_lignes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; gridline-color: transparent; color: #0f172a; }\n"
-"QTableWidget::item { padding: 6px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+        self.table_lignes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; min-height: 140px; }\n"
+"QTableWidget::item { padding: 5px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_lignes.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
         self.table_lignes.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.table_lignes.setShowGrid(False)
+        self.table_lignes.verticalHeader().setVisible(False)
+        self.table_lignes.verticalHeader().setDefaultSectionSize(32)
 
         self.bodyLayout.addWidget(self.table_lignes)
 
         self.totalRow = QHBoxLayout()
         self.totalRow.setObjectName(u"totalRow")
-        self.totalSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.totalSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.totalRow.addItem(self.totalSpacer)
 
         self.lbl_total_label = QLabel(Dialog)
         self.lbl_total_label.setObjectName(u"lbl_total_label")
-        self.lbl_total_label.setStyleSheet(u"color: #475569; font-size: 12px; font-weight: 800; letter-spacing: 1px; background: transparent;")
+        self.lbl_total_label.setStyleSheet(u"color: #475569; font-size: 11px; font-weight: 800; letter-spacing: 1px; background: transparent;")
 
         self.totalRow.addWidget(self.lbl_total_label)
 
         self.lbl_total_value = QLabel(Dialog)
         self.lbl_total_value.setObjectName(u"lbl_total_value")
-        self.lbl_total_value.setStyleSheet(u"color: #16A34A; font-size: 22px; font-weight: 800; background: transparent;")
+        self.lbl_total_value.setStyleSheet(u"color: #16A34A; font-size: 18px; font-weight: 800; background: transparent;")
 
         self.totalRow.addWidget(self.lbl_total_value)
 
@@ -204,7 +206,7 @@ class Ui_Dialog(object):
         self.lbl_motif_annul = QLabel(Dialog)
         self.lbl_motif_annul.setObjectName(u"lbl_motif_annul")
         self.lbl_motif_annul.setVisible(False)
-        self.lbl_motif_annul.setStyleSheet(u"color: #b91c1c; font-size: 11px; font-weight: 600; background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 8px 12px;")
+        self.lbl_motif_annul.setStyleSheet(u"color: #b91c1c; font-size: 11px; font-weight: 600; background: #fef2f2; border: 1px solid #fecaca; border-radius: 6px; padding: 6px 10px;")
         self.lbl_motif_annul.setWordWrap(True)
 
         self.bodyLayout.addWidget(self.lbl_motif_annul)
@@ -214,59 +216,54 @@ class Ui_Dialog(object):
 
         self.footer = QFrame(Dialog)
         self.footer.setObjectName(u"footer")
-        self.footer.setMinimumSize(QSize(0, 72))
-        self.footer.setMaximumSize(QSize(16777215, 72))
         self.footer.setStyleSheet(u"QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }")
         self.footerLayout = QHBoxLayout(self.footer)
-        self.footerLayout.setSpacing(12)
+        self.footerLayout.setSpacing(8)
         self.footerLayout.setObjectName(u"footerLayout")
-        self.footerLayout.setContentsMargins(24, -1, 24, -1)
-        self.footerSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.footerLayout.setContentsMargins(16, 10, 16, 10)
+        self.footerSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.footerLayout.addItem(self.footerSpacer)
 
         self.btn_close = QPushButton(self.footer)
         self.btn_close.setObjectName(u"btn_close")
-        self.btn_close.setMinimumSize(QSize(0, 42))
         self.btn_close.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_close.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }\n"
+        self.btn_close.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 18px; }\n"
 "QPushButton:hover { background: #0077B6; }")
 
         self.footerLayout.addWidget(self.btn_close)
 
         self.btn_reprint = QPushButton(self.footer)
         self.btn_reprint.setObjectName(u"btn_reprint")
-        self.btn_reprint.setMinimumSize(QSize(0, 42))
         self.btn_reprint.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_reprint.setStyleSheet(u"QPushButton {\n"
 "    background: #eff6ff;\n"
 "    color: #023E8A;\n"
 "    border: 1.5px solid #bfdbfe;\n"
-"    border-radius: 10px;\n"
+"    border-radius: 8px;\n"
 "    font-size: 12px;\n"
 "    font-weight: 700;\n"
-"    padding: 0 18px;\n"
+"    padding: 6px 14px;\n"
 "}\n"
 "QPushButton:hover { background: #dbeafe; }")
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/printer.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_reprint.setIcon(icon1)
-        self.btn_reprint.setIconSize(QSize(16, 16))
+        self.btn_reprint.setIconSize(QSize(14, 14))
 
         self.footerLayout.addWidget(self.btn_reprint)
 
         self.btn_cancel_sale = QPushButton(self.footer)
         self.btn_cancel_sale.setObjectName(u"btn_cancel_sale")
-        self.btn_cancel_sale.setMinimumSize(QSize(0, 42))
         self.btn_cancel_sale.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_cancel_sale.setStyleSheet(u"QPushButton {\n"
 "    background: #fef2f2;\n"
 "    color: #b91c1c;\n"
 "    border: 1.5px solid #fecaca;\n"
-"    border-radius: 10px;\n"
+"    border-radius: 8px;\n"
 "    font-size: 12px;\n"
 "    font-weight: 800;\n"
-"    padding: 0 20px;\n"
+"    padding: 6px 16px;\n"
 "}\n"
 "QPushButton:hover { background: #fee2e2; }")
 

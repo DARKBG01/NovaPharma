@@ -6,15 +6,9 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>640</width>
-    <height>620</height>
+    <width>360</width>
+    <height>422</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>560</width>
-    <height>560</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Nouveau fournisseur — Nova Pharma</string>
@@ -41,48 +35,36 @@ QDialog#DialogAddFournisseur QLabel { background: transparent; }</string>
    </property>
    <item>
     <widget class="QFrame" name="header">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>88</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>88</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }
 QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      </property>
      <layout class="QHBoxLayout" name="headerLayout">
       <property name="spacing">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>18</number>
+      </property>
+      <property name="topMargin">
+       <number>12</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>18</number>
+      </property>
+      <property name="bottomMargin">
+       <number>12</number>
       </property>
       <item>
        <widget class="QToolButton" name="lbl_header_icon">
-        <property name="minimumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="styleSheet">
-         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }</string>
+         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }</string>
         </property>
         <property name="icon">
          <iconset resource="../Icon.qrc">
@@ -90,8 +72,8 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>22</width>
-          <height>22</height>
+          <width>18</width>
+          <height>18</height>
          </size>
         </property>
         <property name="autoRaise">
@@ -107,7 +89,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         <item>
          <widget class="QLabel" name="lbl_header_title">
           <property name="styleSheet">
-           <string notr="true">font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;</string>
+           <string notr="true">font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;</string>
           </property>
           <property name="text">
            <string>Nouveau fournisseur</string>
@@ -132,46 +114,46 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
    <item>
     <layout class="QVBoxLayout" name="bodyLayout">
      <property name="spacing">
-      <number>16</number>
+      <number>10</number>
      </property>
      <property name="leftMargin">
-      <number>28</number>
+      <number>20</number>
      </property>
      <property name="topMargin">
-      <number>24</number>
+      <number>16</number>
      </property>
      <property name="rightMargin">
-      <number>28</number>
+      <number>20</number>
      </property>
      <property name="bottomMargin">
-      <number>20</number>
+      <number>14</number>
      </property>
      <item>
       <widget class="QFrame" name="form_card">
        <property name="styleSheet">
-        <string notr="true">QFrame#form_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; }
+        <string notr="true">QFrame#form_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; }
 QFrame#form_card QLabel { background: transparent; }</string>
        </property>
        <layout class="QVBoxLayout" name="formLayout">
         <property name="spacing">
-         <number>14</number>
+         <number>10</number>
         </property>
         <property name="leftMargin">
-         <number>20</number>
+         <number>16</number>
         </property>
         <property name="topMargin">
-         <number>20</number>
+         <number>16</number>
         </property>
         <property name="rightMargin">
-         <number>20</number>
+         <number>16</number>
         </property>
         <property name="bottomMargin">
-         <number>20</number>
+         <number>16</number>
         </property>
         <item>
          <layout class="QVBoxLayout" name="row_entreprise">
           <property name="spacing">
-           <number>6</number>
+           <number>4</number>
           </property>
           <item>
            <widget class="QLabel" name="lbl_entreprise">
@@ -185,14 +167,8 @@ QFrame#form_card QLabel { background: transparent; }</string>
           </item>
           <item>
            <widget class="QLineEdit" name="edit_raison_sociale">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>42</height>
-             </size>
-            </property>
             <property name="styleSheet">
-             <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; }
+             <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
 QLineEdit:focus { border-color: #0077B6; }</string>
             </property>
             <property name="placeholderText">
@@ -205,12 +181,12 @@ QLineEdit:focus { border-color: #0077B6; }</string>
         <item>
          <layout class="QHBoxLayout" name="row_cat_resp">
           <property name="spacing">
-           <number>16</number>
+           <number>12</number>
           </property>
           <item>
            <layout class="QVBoxLayout" name="row_categorie">
             <property name="spacing">
-             <number>6</number>
+             <number>4</number>
             </property>
             <item>
              <widget class="QLabel" name="lbl_categorie">
@@ -224,15 +200,9 @@ QLineEdit:focus { border-color: #0077B6; }</string>
             </item>
             <item>
              <widget class="QComboBox" name="cmb_categorie">
-              <property name="minimumSize">
-               <size>
-                <width>0</width>
-                <height>40</height>
-               </size>
-              </property>
               <property name="styleSheet">
-               <string notr="true">QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; min-height: 20px; }
-QComboBox::drop-down { border: none; width: 28px; }
+               <string notr="true">QComboBox { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; min-height: 18px; }
+QComboBox::drop-down { border: none; width: 22px; }
 QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-background-color: #e0f2fe; selection-color: #0f172a; }</string>
               </property>
               <item>
@@ -267,7 +237,7 @@ QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-bac
           <item>
            <layout class="QVBoxLayout" name="row_responsable">
             <property name="spacing">
-             <number>6</number>
+             <number>4</number>
             </property>
             <item>
              <widget class="QLabel" name="lbl_responsable">
@@ -281,14 +251,8 @@ QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-bac
             </item>
             <item>
              <widget class="QLineEdit" name="edit_nom_contact">
-              <property name="minimumSize">
-               <size>
-                <width>0</width>
-                <height>42</height>
-               </size>
-              </property>
               <property name="styleSheet">
-               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; }
+               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
 QLineEdit:focus { border-color: #0077B6; }</string>
               </property>
               <property name="placeholderText">
@@ -303,12 +267,12 @@ QLineEdit:focus { border-color: #0077B6; }</string>
         <item>
          <layout class="QHBoxLayout" name="row_tel_email">
           <property name="spacing">
-           <number>16</number>
+           <number>12</number>
           </property>
           <item>
            <layout class="QVBoxLayout" name="row_tel">
             <property name="spacing">
-             <number>6</number>
+             <number>4</number>
             </property>
             <item>
              <widget class="QLabel" name="lbl_tel">
@@ -322,14 +286,8 @@ QLineEdit:focus { border-color: #0077B6; }</string>
             </item>
             <item>
              <widget class="QLineEdit" name="edit_tel_contact">
-              <property name="minimumSize">
-               <size>
-                <width>0</width>
-                <height>42</height>
-               </size>
-              </property>
               <property name="styleSheet">
-               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; }
+               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
 QLineEdit:focus { border-color: #0077B6; }</string>
               </property>
               <property name="placeholderText">
@@ -342,7 +300,7 @@ QLineEdit:focus { border-color: #0077B6; }</string>
           <item>
            <layout class="QVBoxLayout" name="row_email">
             <property name="spacing">
-             <number>6</number>
+             <number>4</number>
             </property>
             <item>
              <widget class="QLabel" name="lbl_email">
@@ -356,14 +314,8 @@ QLineEdit:focus { border-color: #0077B6; }</string>
             </item>
             <item>
              <widget class="QLineEdit" name="edit_email_contact">
-              <property name="minimumSize">
-               <size>
-                <width>0</width>
-                <height>42</height>
-               </size>
-              </property>
               <property name="styleSheet">
-               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; }
+               <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
 QLineEdit:focus { border-color: #0077B6; }</string>
               </property>
               <property name="placeholderText">
@@ -378,7 +330,7 @@ QLineEdit:focus { border-color: #0077B6; }</string>
         <item>
          <layout class="QVBoxLayout" name="row_adresse">
           <property name="spacing">
-           <number>6</number>
+           <number>4</number>
           </property>
           <item>
            <widget class="QLabel" name="lbl_adresse">
@@ -392,14 +344,8 @@ QLineEdit:focus { border-color: #0077B6; }</string>
           </item>
           <item>
            <widget class="QLineEdit" name="edit_adresse">
-            <property name="minimumSize">
-             <size>
-              <width>0</width>
-              <height>42</height>
-             </size>
-            </property>
             <property name="styleSheet">
-             <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 8px 14px; font-size: 13px; color: #0f172a; }
+             <string notr="true">QLineEdit { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
 QLineEdit:focus { border-color: #0077B6; }</string>
             </property>
             <property name="placeholderText">
@@ -415,7 +361,7 @@ QLineEdit:focus { border-color: #0077B6; }</string>
            <bool>false</bool>
           </property>
           <property name="styleSheet">
-           <string notr="true">color: #DC2626; font-size: 11px; font-weight: 600; background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 8px 12px;</string>
+           <string notr="true">color: #DC2626; font-size: 11px; font-weight: 600; background: #fef2f2; border: 1px solid #fecaca; border-radius: 6px; padding: 6px 10px;</string>
           </property>
           <property name="text">
            <string/>
@@ -435,8 +381,8 @@ QLineEdit:focus { border-color: #0077B6; }</string>
        </property>
        <property name="sizeHint" stdset="0">
         <size>
-         <width>20</width>
-         <height>20</height>
+         <width>0</width>
+         <height>0</height>
         </size>
        </property>
       </spacer>
@@ -445,30 +391,24 @@ QLineEdit:focus { border-color: #0077B6; }</string>
    </item>
    <item>
     <widget class="QFrame" name="footer">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>72</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>72</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }</string>
      </property>
      <layout class="QHBoxLayout" name="footerLayout">
       <property name="spacing">
-       <number>12</number>
+       <number>10</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>18</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>18</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <spacer name="footerSpacer">
@@ -477,25 +417,19 @@ QLineEdit:focus { border-color: #0077B6; }</string>
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
       </item>
       <item>
        <widget class="QPushButton" name="btn_cancel">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 12px; font-weight: 700; padding: 0 20px; }
+         <string notr="true">QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 6px 16px; }
 QPushButton:hover { background: #e2e8f0; }</string>
         </property>
         <property name="text">
@@ -508,17 +442,11 @@ QPushButton:hover { background: #e2e8f0; }</string>
         <property name="enabled">
          <bool>false</bool>
         </property>
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }
+         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 20px; }
 QPushButton:hover { background: #0077B6; }
 QPushButton:disabled { background: #94a3b8; }</string>
         </property>

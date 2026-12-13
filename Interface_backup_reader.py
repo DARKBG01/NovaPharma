@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_backup_readerLaIlSU.ui'
+## Form generated from reading UI file 'Interface_backup_readerTOBYVO.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,8 +25,7 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(860, 640)
-        Dialog.setMinimumSize(QSize(720, 520))
+        Dialog.resize(320, 490)
         Dialog.setStyleSheet(u"QDialog#Dialog { background: #f0f4f8; }\n"
 "QDialog#Dialog QLabel { background: transparent; }")
         self.mainLayout = QVBoxLayout(Dialog)
@@ -35,23 +34,24 @@ class Ui_Dialog(object):
         self.mainLayout.setContentsMargins(0, 0, 0, 0)
         self.header = QFrame(Dialog)
         self.header.setObjectName(u"header")
-        self.header.setMinimumSize(QSize(0, 88))
-        self.header.setMaximumSize(QSize(16777215, 88))
         self.header.setStyleSheet(u"QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #64748b, stop:1 #475569); border: none; }\n"
 "QFrame#header QLabel { background: transparent; color: #ffffff; }")
         self.headerLayout = QHBoxLayout(self.header)
-        self.headerLayout.setSpacing(16)
+        self.headerLayout.setSpacing(12)
         self.headerLayout.setObjectName(u"headerLayout")
-        self.headerLayout.setContentsMargins(24, -1, 24, -1)
+        self.headerLayout.setContentsMargins(16, 10, 16, 10)
         self.lbl_header_icon = QToolButton(self.header)
         self.lbl_header_icon.setObjectName(u"lbl_header_icon")
-        self.lbl_header_icon.setMinimumSize(QSize(44, 44))
-        self.lbl_header_icon.setMaximumSize(QSize(44, 44))
-        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }")
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.lbl_header_icon.sizePolicy().hasHeightForWidth())
+        self.lbl_header_icon.setSizePolicy(sizePolicy)
+        self.lbl_header_icon.setStyleSheet(u"QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }")
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/lock_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.lbl_header_icon.setIcon(icon)
-        self.lbl_header_icon.setIconSize(QSize(22, 22))
+        self.lbl_header_icon.setIconSize(QSize(18, 18))
         self.lbl_header_icon.setAutoRaise(True)
 
         self.headerLayout.addWidget(self.lbl_header_icon)
@@ -61,7 +61,7 @@ class Ui_Dialog(object):
         self.headerTitleBox.setObjectName(u"headerTitleBox")
         self.lbl_header_title = QLabel(self.header)
         self.lbl_header_title.setObjectName(u"lbl_header_title")
-        self.lbl_header_title.setStyleSheet(u"font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;")
+        self.lbl_header_title.setStyleSheet(u"font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;")
 
         self.headerTitleBox.addWidget(self.lbl_header_title)
 
@@ -78,29 +78,29 @@ class Ui_Dialog(object):
         self.mainLayout.addWidget(self.header)
 
         self.bodyLayout = QVBoxLayout()
-        self.bodyLayout.setSpacing(14)
+        self.bodyLayout.setSpacing(10)
         self.bodyLayout.setObjectName(u"bodyLayout")
-        self.bodyLayout.setContentsMargins(24, 20, 24, 20)
+        self.bodyLayout.setContentsMargins(16, 14, 16, 14)
         self.lbl_warning = QLabel(Dialog)
         self.lbl_warning.setObjectName(u"lbl_warning")
-        self.lbl_warning.setStyleSheet(u"color: #b45309; font-size: 11px; font-weight: 600; background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 14px;")
+        self.lbl_warning.setStyleSheet(u"color: #b45309; font-size: 11px; font-weight: 600; background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 8px 12px;")
         self.lbl_warning.setWordWrap(True)
 
         self.bodyLayout.addWidget(self.lbl_warning)
 
         self.tabs = QTabWidget(Dialog)
         self.tabs.setObjectName(u"tabs")
-        self.tabs.setStyleSheet(u"QTabWidget::pane { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; top: -1px; }\n"
+        self.tabs.setStyleSheet(u"QTabWidget::pane { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; top: -1px; }\n"
 "QTabBar { background: #ffffff; }\n"
-"QTabBar::tab { background: #ffffff; color: #64748b; padding: 10px 20px; font-size: 12px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }\n"
+"QTabBar::tab { background: #ffffff; color: #64748b; padding: 8px 14px; font-size: 11px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }\n"
 "QTabBar::tab:selected { color: #023E8A; border-bottom: 3px solid #023E8A; }\n"
 "QTabBar::tab:hover:!selected { color: #0077B6; }")
         self.tab_ventes = QWidget()
         self.tab_ventes.setObjectName(u"tab_ventes")
         self.tabVentesLayout = QVBoxLayout(self.tab_ventes)
-        self.tabVentesLayout.setSpacing(14)
+        self.tabVentesLayout.setSpacing(10)
         self.tabVentesLayout.setObjectName(u"tabVentesLayout")
-        self.tabVentesLayout.setContentsMargins(20, 20, 20, 20)
+        self.tabVentesLayout.setContentsMargins(14, 14, 14, 14)
         self.lbl_ventes_stats = QLabel(self.tab_ventes)
         self.lbl_ventes_stats.setObjectName(u"lbl_ventes_stats")
         self.lbl_ventes_stats.setStyleSheet(u"color: #0f172a; font-size: 12px; background: transparent; line-height: 1.8;")
@@ -118,9 +118,9 @@ class Ui_Dialog(object):
         __qtablewidgetitem2 = QTableWidgetItem()
         self.table_top_produits.setHorizontalHeaderItem(2, __qtablewidgetitem2)
         self.table_top_produits.setObjectName(u"table_top_produits")
-        self.table_top_produits.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }\n"
-"QTableWidget::item { padding: 8px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+        self.table_top_produits.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }\n"
+"QTableWidget::item { padding: 6px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_top_produits.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
 
         self.tabVentesLayout.addWidget(self.table_top_produits)
@@ -129,9 +129,9 @@ class Ui_Dialog(object):
         self.tab_clients = QWidget()
         self.tab_clients.setObjectName(u"tab_clients")
         self.tabClientsLayout = QVBoxLayout(self.tab_clients)
-        self.tabClientsLayout.setSpacing(14)
+        self.tabClientsLayout.setSpacing(10)
         self.tabClientsLayout.setObjectName(u"tabClientsLayout")
-        self.tabClientsLayout.setContentsMargins(20, 20, 20, 20)
+        self.tabClientsLayout.setContentsMargins(14, 14, 14, 14)
         self.lbl_clients_stats = QLabel(self.tab_clients)
         self.lbl_clients_stats.setObjectName(u"lbl_clients_stats")
         self.lbl_clients_stats.setStyleSheet(u"color: #0f172a; font-size: 12px; background: transparent; line-height: 1.8;")
@@ -147,9 +147,9 @@ class Ui_Dialog(object):
         __qtablewidgetitem4 = QTableWidgetItem()
         self.table_top_clients.setHorizontalHeaderItem(1, __qtablewidgetitem4)
         self.table_top_clients.setObjectName(u"table_top_clients")
-        self.table_top_clients.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }\n"
-"QTableWidget::item { padding: 8px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+        self.table_top_clients.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }\n"
+"QTableWidget::item { padding: 6px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_top_clients.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
 
         self.tabClientsLayout.addWidget(self.table_top_clients)
@@ -158,9 +158,9 @@ class Ui_Dialog(object):
         self.tab_stocks = QWidget()
         self.tab_stocks.setObjectName(u"tab_stocks")
         self.tabStocksLayout = QVBoxLayout(self.tab_stocks)
-        self.tabStocksLayout.setSpacing(14)
+        self.tabStocksLayout.setSpacing(10)
         self.tabStocksLayout.setObjectName(u"tabStocksLayout")
-        self.tabStocksLayout.setContentsMargins(20, 20, 20, 20)
+        self.tabStocksLayout.setContentsMargins(14, 14, 14, 14)
         self.lbl_stocks_stats = QLabel(self.tab_stocks)
         self.lbl_stocks_stats.setObjectName(u"lbl_stocks_stats")
         self.lbl_stocks_stats.setStyleSheet(u"color: #0f172a; font-size: 12px; background: transparent; line-height: 1.8;")
@@ -176,9 +176,9 @@ class Ui_Dialog(object):
         __qtablewidgetitem6 = QTableWidgetItem()
         self.table_rupture.setHorizontalHeaderItem(1, __qtablewidgetitem6)
         self.table_rupture.setObjectName(u"table_rupture")
-        self.table_rupture.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }\n"
-"QTableWidget::item { padding: 8px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+        self.table_rupture.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }\n"
+"QTableWidget::item { padding: 6px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_rupture.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
 
         self.tabStocksLayout.addWidget(self.table_rupture)
@@ -192,22 +192,19 @@ class Ui_Dialog(object):
 
         self.footer = QFrame(Dialog)
         self.footer.setObjectName(u"footer")
-        self.footer.setMinimumSize(QSize(0, 72))
-        self.footer.setMaximumSize(QSize(16777215, 72))
         self.footer.setStyleSheet(u"QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }")
         self.footerLayout = QHBoxLayout(self.footer)
-        self.footerLayout.setSpacing(12)
+        self.footerLayout.setSpacing(8)
         self.footerLayout.setObjectName(u"footerLayout")
-        self.footerLayout.setContentsMargins(24, -1, 24, -1)
-        self.footerSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.footerLayout.setContentsMargins(16, 10, 16, 10)
+        self.footerSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.footerLayout.addItem(self.footerSpacer)
 
         self.btn_close = QPushButton(self.footer)
         self.btn_close.setObjectName(u"btn_close")
-        self.btn_close.setMinimumSize(QSize(0, 42))
         self.btn_close.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_close.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }\n"
+        self.btn_close.setStyleSheet(u"QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 18px; }\n"
 "QPushButton:hover { background: #0077B6; }")
 
         self.footerLayout.addWidget(self.btn_close)

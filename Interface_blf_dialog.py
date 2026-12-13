@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_blf_dialogEtHKcC.ui'
+## Form generated from reading UI file 'Interface_blf_dialogfojGzd.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -26,17 +26,12 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(1200, 780)
-        Dialog.setMinimumSize(QSize(1100, 700))
-        Dialog.setStyleSheet(u"/* ============================================================\n"
-"   NOVA PHARMA \u2014 DIALOG BLF\n"
-"   ============================================================ */\n"
-"\n"
-"QDialog { background-color: #f0f4f8; }\n"
+        Dialog.resize(844, 523)
+        Dialog.setStyleSheet(u"QDialog { background-color: #f0f4f8; }\n"
 "\n"
 "QWidget {\n"
 "    font-family: \"Segoe UI\", \"Inter\", \"Roboto\", sans-serif;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    color: #0f172a;\n"
 "    outline: none;\n"
 "}\n"
@@ -45,43 +40,43 @@ class Ui_Dialog(object):
 "QFrame#panel_catalogue {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 18px;\n"
+"    border-radius: 12px;\n"
 "}\n"
 "QLabel#catalogue_title {\n"
 "    color: #0f172a;\n"
-"    font-size: 16px;\n"
+"    font-size: 14px;\n"
 "    font-weight: 800;\n"
 "    background: transparent;\n"
 "}\n"
 "QLabel#catalogue_subtitle {\n"
 "    color: #94a3b8;\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    background: transparent;\n"
 "}\n"
 "QLineEdit#search_produit {\n"
 "    background-color: #f8fafc;\n"
-"    bor"
-                        "der: 1.5px solid #dbe3ec;\n"
-"    border-radius: 10px;\n"
-"    padding: 10px 14px;\n"
-"    font-size: 13px;\n"
+"    border: 1.5px solid #dbe3ec;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 10px;\n"
+"    font-size: 12px;\n"
 "    color: #0f172a;\n"
 "}\n"
 "QLineEdit#search_produit:focus {\n"
-"    background-color: #ffffff;\n"
+"    "
+                        "background-color: #ffffff;\n"
 "    border-color: #0077B6;\n"
 "}\n"
 "QTableWidget#table_produits {\n"
 "    background-color: #ffffff;\n"
 "    alternate-background-color: #fbfcfe;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 10px;\n"
+"    border-radius: 8px;\n"
 "    gridline-color: transparent;\n"
 "    outline: none;\n"
 "    color: #334155;\n"
 "}\n"
 "QTableWidget#table_produits::item {\n"
-"    padding: 8px 6px;\n"
+"    padding: 6px 4px;\n"
 "    border-bottom: 1px solid #f1f5f9;\n"
 "}\n"
 "QTableWidget#table_produits::item:selected {\n"
@@ -91,7 +86,7 @@ class Ui_Dialog(object):
 "QHeaderView::section {\n"
 "    background-color: #f8fafc;\n"
 "    color: #94a3b8;\n"
-"    padding: 10px 8px;\n"
+"    padding: 8px 6px;\n"
 "    border: none;\n"
 "    border-bottom: 2px solid #e6ebf2;\n"
 "    font-size: 10px;\n"
@@ -99,58 +94,59 @@ class Ui_Dialog(object):
 "    letter-spacing: 1px;\n"
 "}\n"
 "\n"
-"/* \u2550\u2550"
-                        "\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PANNEAU BLF (droite) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
+"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PANNEAU BLF (droite) \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QFrame#panel_blf {\n"
-"    background-color: #ffffff;\n"
+"    background-colo"
+                        "r: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 18px;\n"
+"    border-radius: 12px;\n"
 "}\n"
 "\n"
 "QFrame#blf_header {\n"
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n"
 "        stop:0 #023E8A, stop:0.4 #0077B6, stop:1 #00B4D8);\n"
-"    border-top-left-radius: 18px;\n"
-"    border-top-right-radius: 18px;\n"
+"    border-top-left-radius: 12px;\n"
+"    border-top-right-radius: 12px;\n"
 "    border: none;\n"
 "}\n"
 "QLabel#blf_header_title {\n"
 "    color: #ffffff;\n"
-"    font-size: 20px;\n"
+"    font-size: 16px;\n"
 "    font-weight: 800;\n"
 "    background: transparent;\n"
 "}\n"
 "QLabel#blf_header_subtitle {\n"
 "    color: #CAF0F8;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    background: transparent;\n"
 "}\n"
 "QLabel#blf_header_icon {\n"
 "    background-color: rgba(255,255,255,0.15);\n"
 "    border: 1px solid rgba(255,255,255,0.25);\n"
-"    border-radius: 14px;\n"
-"    padding: 10px;\n"
+"    border-radius: 10px;\n"
+"    padding: 8px;\n"
 "}\n"
 "\n"
 "/* Champs */\n"
 "QLabel#field_label {\n"
-"   "
-                        " color: #64748b;\n"
+"    color: #64748b;\n"
 "    font-size: 11px;\n"
 "    font-weight: 700;\n"
 "    letter-spacing: 0.5px;\n"
 "    background: transparent;\n"
 "}\n"
 "QComboBox#combo_fournisseur,\n"
-"QLineEdit#edit_ref_externe,\n"
+"QLineE"
+                        "dit#edit_ref_externe,\n"
 "QLineEdit#edit_notes {\n"
 "    background-color: #f8fafc;\n"
 "    border: 1.5px solid #dbe3ec;\n"
-"    border-radius: 10px;\n"
-"    padding: 10px 14px;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 10px;\n"
 "    color: #0f172a;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 500;\n"
+"    min-height: 18px;\n"
 "}\n"
 "QComboBox#combo_fournisseur:focus,\n"
 "QLineEdit#edit_ref_externe:focus,\n"
@@ -158,37 +154,37 @@ class Ui_Dialog(object):
 "    background-color: #ffffff;\n"
 "    border-color: #0077B6;\n"
 "}\n"
-"QComboBox#combo_fournisseur::drop-down { border: none; width: 26px; }\n"
+"QComboBox#combo_fournisseur::drop-down { border: none; width: 22px; }\n"
 "QComboBox#combo_fournisseur::down-arrow {\n"
 "    image: url(:/Icon/Icons/chevron-down.svg);\n"
-"    width: 12px; height: 12px;\n"
+"    width: 10px; height: 10px;\n"
 "}\n"
 "QComboBox QAbstractItemView {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 10px;\n"
-"    padding: 6px;\n"
-"    selection-background-color: "
-                        "#eff6ff;\n"
+"    border-radius: 8px;\n"
+"    padding: 4px;\n"
+"    selection-background-color: #eff6ff;\n"
 "    selection-color: #0077B6;\n"
 "}\n"
 "\n"
 "/* Zone scrollable lignes */\n"
 "QScrollArea#scroll_lignes {\n"
 "    background-color: transparent;\n"
-"    border: none;\n"
+""
+                        "    border: none;\n"
 "}\n"
 "QWidget#scroll_content {\n"
 "    background-color: transparent;\n"
 "}\n"
 "QLabel#label_empty {\n"
 "    color: #94a3b8;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-style: italic;\n"
 "    background-color: #fbfcfe;\n"
 "    border: 1px dashed #dbe3ec;\n"
-"    border-radius: 12px;\n"
-"    padding: 30px;\n"
+"    border-radius: 10px;\n"
+"    padding: 20px;\n"
 "    qproperty-alignment: 'AlignCenter';\n"
 "}\n"
 "\n"
@@ -197,46 +193,44 @@ class Ui_Dialog(object):
 "    background-color: #eff6ff;\n"
 "    border: 1.5px solid #dbeafe;\n"
 "    border-left: 4px solid #0077B6;\n"
-"    border-radius: 12px;\n"
+"    border-radius: 10px;\n"
 "}\n"
 "QLabel#label_nb_articles {\n"
 "    color: #1e40af;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
 "    background: transparent;\n"
 "}\n"
 "QLabel#label_total_caption {\n"
 "    color: #1e40af;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 800;\n"
 "    background: transparent;\n"
 "}\n"
-"QL"
-                        "abel#label_total_value {\n"
+"QLabel#label_total_value {\n"
 "    color: #023E8A;\n"
-"    font-size: 18px;\n"
+"    font-size: 16px;\n"
 "    font-weight: 800;\n"
 "    background: transparent;\n"
 "}\n"
 "\n"
 "/* Footer */\n"
-"QFrame#blf_footer {\n"
+""
+                        "QFrame#blf_footer {\n"
 "    background-color: #f8fafc;\n"
 "    border-top: 1px solid #eef2f7;\n"
-"    border-bottom-left-radius: 18px;\n"
-"    border-bottom-right-radius: 18px;\n"
+"    border-bottom-left-radius: 12px;\n"
+"    border-bottom-right-radius: 12px;\n"
 "}\n"
 "\n"
 "QPushButton#btn_cancel {\n"
 "    background-color: #ffffff;\n"
 "    color: #64748b;\n"
 "    border: 1.5px solid #dbe3ec;\n"
-"    border-radius: 10px;\n"
-"    padding: 10px 24px;\n"
-"    font-size: 13px;\n"
+"    border-radius: 8px;\n"
+"    padding: 8px 16px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 600;\n"
-"    min-width: 110px;\n"
-"    min-height: 42px;\n"
 "}\n"
 "QPushButton#btn_cancel:hover {\n"
 "    background-color: #fef2f2;\n"
@@ -248,12 +242,10 @@ class Ui_Dialog(object):
 "    background-color: #ffffff;\n"
 "    color: #0077B6;\n"
 "    border: 1.5px solid #bae6fd;\n"
-"    border-radius: 10px;\n"
-"    padding: 10px 22px;\n"
-"    font-size: 13px;\n"
+"    border-radius: 8px;\n"
+"    padding: 8px 16px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 700;\n"
-"    min-h"
-                        "eight: 42px;\n"
 "}\n"
 "QPushButton#btn_draft:hover { background-color: #eff6ff; }\n"
 "\n"
@@ -261,13 +253,12 @@ class Ui_Dialog(object):
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n"
 "        stop:0 #0077B6, stop:1 #00B4D8);\n"
 "    color: #ffffff;\n"
-"    border: none;\n"
-"    border-radius: 10px;\n"
-"    padding: 10px 28px;\n"
-"    font-size: 13px;\n"
+""
+                        "    border: none;\n"
+"    border-radius: 8px;\n"
+"    padding: 8px 20px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 800;\n"
-"    min-width: 220px;\n"
-"    min-height: 42px;\n"
 "}\n"
 "QPushButton#btn_validate:hover {\n"
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n"
@@ -277,27 +268,27 @@ class Ui_Dialog(object):
 "/* Scrollbar */\n"
 "QScrollBar:vertical {\n"
 "    border: none; background: transparent;\n"
-"    width: 10px; margin: 2px;\n"
+"    width: 8px; margin: 2px;\n"
 "}\n"
 "QScrollBar::handle:vertical {\n"
-"    background: #cbd5e1; min-height: 32px; border-radius: 5px;\n"
+"    background: #cbd5e1; min-height: 24px; border-radius: 4px;\n"
 "}\n"
 "QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
 "QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }\n"
 "")
         self.root_layout = QHBoxLayout(Dialog)
-        self.root_layout.setSpacing(20)
+        self.root_layout.setSpacing(10)
         self.root_layout.setObjectName(u"root_layout")
-        self.root_layout.setContentsMargins(20, 20, 20, 20)
+        self.root_layout.setContentsMargins(14, 14, 14, 14)
         self.panel_catalogue = QFrame(Dialog)
         self.panel_catalogue.setObjectName(u"panel_catalogue")
-        self.panel_catalogue.setMinimumSize(QSize(420, 0))
-        self.panel_catalogue.setMaximumSize(QSize(460, 16777215))
+        self.panel_catalogue.setMinimumSize(QSize(300, 0))
+        self.panel_catalogue.setMaximumSize(QSize(380, 16777215))
         self.panel_catalogue.setFrameShape(QFrame.Shape.NoFrame)
         self.catalogue_layout = QVBoxLayout(self.panel_catalogue)
-        self.catalogue_layout.setSpacing(12)
+        self.catalogue_layout.setSpacing(8)
         self.catalogue_layout.setObjectName(u"catalogue_layout")
-        self.catalogue_layout.setContentsMargins(20, 20, 20, 20)
+        self.catalogue_layout.setContentsMargins(14, 14, 14, 14)
         self.catalogue_title = QLabel(self.panel_catalogue)
         self.catalogue_title.setObjectName(u"catalogue_title")
 
@@ -333,7 +324,7 @@ class Ui_Dialog(object):
         self.table_produits.setVerticalScrollMode(QAbstractItemView.ScrollMode.ScrollPerPixel)
         self.table_produits.setShowGrid(False)
         self.table_produits.verticalHeader().setVisible(False)
-        self.table_produits.verticalHeader().setDefaultSectionSize(40)
+        self.table_produits.verticalHeader().setDefaultSectionSize(38)
 
         self.catalogue_layout.addWidget(self.table_produits)
 
@@ -349,24 +340,25 @@ class Ui_Dialog(object):
         self.blf_layout.setContentsMargins(0, 0, 0, 0)
         self.blf_header = QFrame(self.panel_blf)
         self.blf_header.setObjectName(u"blf_header")
-        self.blf_header.setMinimumSize(QSize(0, 90))
-        self.blf_header.setMaximumSize(QSize(16777215, 90))
         self.blf_header.setFrameShape(QFrame.Shape.NoFrame)
         self.blf_header_layout = QHBoxLayout(self.blf_header)
-        self.blf_header_layout.setSpacing(16)
+        self.blf_header_layout.setSpacing(12)
         self.blf_header_layout.setObjectName(u"blf_header_layout")
-        self.blf_header_layout.setContentsMargins(28, 16, 28, 16)
+        self.blf_header_layout.setContentsMargins(20, 12, 20, 12)
         self.blf_header_icon = QLabel(self.blf_header)
         self.blf_header_icon.setObjectName(u"blf_header_icon")
-        self.blf_header_icon.setMinimumSize(QSize(48, 48))
-        self.blf_header_icon.setMaximumSize(QSize(48, 48))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.blf_header_icon.sizePolicy().hasHeightForWidth())
+        self.blf_header_icon.setSizePolicy(sizePolicy)
         self.blf_header_icon.setPixmap(QPixmap(u":/Icon/Icons/package_white.svg"))
         self.blf_header_icon.setScaledContents(True)
 
         self.blf_header_layout.addWidget(self.blf_header_icon)
 
         self.blf_header_text = QVBoxLayout()
-        self.blf_header_text.setSpacing(4)
+        self.blf_header_text.setSpacing(2)
         self.blf_header_text.setObjectName(u"blf_header_text")
         self.blf_header_title = QLabel(self.blf_header)
         self.blf_header_title.setObjectName(u"blf_header_title")
@@ -389,11 +381,11 @@ class Ui_Dialog(object):
         self.blf_layout.addWidget(self.blf_header)
 
         self.blf_content_layout = QVBoxLayout()
-        self.blf_content_layout.setSpacing(14)
+        self.blf_content_layout.setSpacing(10)
         self.blf_content_layout.setObjectName(u"blf_content_layout")
-        self.blf_content_layout.setContentsMargins(24, 20, 24, 20)
+        self.blf_content_layout.setContentsMargins(16, 14, 16, 14)
         self.fournisseur_row = QHBoxLayout()
-        self.fournisseur_row.setSpacing(12)
+        self.fournisseur_row.setSpacing(10)
         self.fournisseur_row.setObjectName(u"fournisseur_row")
         self.fournisseur_layout = QVBoxLayout()
         self.fournisseur_layout.setSpacing(4)
@@ -406,7 +398,6 @@ class Ui_Dialog(object):
 
         self.combo_fournisseur = QComboBox(self.panel_blf)
         self.combo_fournisseur.setObjectName(u"combo_fournisseur")
-        self.combo_fournisseur.setMinimumSize(QSize(0, 42))
 
         self.fournisseur_layout.addWidget(self.combo_fournisseur)
 
@@ -424,7 +415,6 @@ class Ui_Dialog(object):
 
         self.edit_ref_externe = QLineEdit(self.panel_blf)
         self.edit_ref_externe.setObjectName(u"edit_ref_externe")
-        self.edit_ref_externe.setMinimumSize(QSize(0, 42))
 
         self.ref_layout.addWidget(self.edit_ref_externe)
 
@@ -436,7 +426,7 @@ class Ui_Dialog(object):
 
         self.label_section_produits = QLabel(self.panel_blf)
         self.label_section_produits.setObjectName(u"label_section_produits")
-        self.label_section_produits.setStyleSheet(u"color: #0f172a; font-size: 13px; font-weight: 800; background: transparent;")
+        self.label_section_produits.setStyleSheet(u"color: #0f172a; font-size: 12px; font-weight: 800; background: transparent;")
 
         self.blf_content_layout.addWidget(self.label_section_produits)
 
@@ -447,10 +437,10 @@ class Ui_Dialog(object):
         self.scroll_lignes.setWidgetResizable(True)
         self.scroll_content = QWidget()
         self.scroll_content.setObjectName(u"scroll_content")
-        self.scroll_content.setGeometry(QRect(0, 0, 670, 156))
+        self.scroll_content.setGeometry(QRect(0, 0, 472, 62))
         self.scroll_content.setStyleSheet(u"background-color: transparent;")
         self.verticalLayout_lignes = QVBoxLayout(self.scroll_content)
-        self.verticalLayout_lignes.setSpacing(8)
+        self.verticalLayout_lignes.setSpacing(6)
         self.verticalLayout_lignes.setObjectName(u"verticalLayout_lignes")
         self.verticalLayout_lignes.setContentsMargins(0, 0, 0, 0)
         self.lignes_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
@@ -478,7 +468,6 @@ class Ui_Dialog(object):
 
         self.edit_notes = QLineEdit(self.panel_blf)
         self.edit_notes.setObjectName(u"edit_notes")
-        self.edit_notes.setMinimumSize(QSize(0, 42))
 
         self.notes_layout.addWidget(self.edit_notes)
 
@@ -487,12 +476,11 @@ class Ui_Dialog(object):
 
         self.total_box = QFrame(self.panel_blf)
         self.total_box.setObjectName(u"total_box")
-        self.total_box.setMinimumSize(QSize(0, 56))
         self.total_box.setFrameShape(QFrame.Shape.NoFrame)
         self.total_layout = QHBoxLayout(self.total_box)
-        self.total_layout.setSpacing(12)
+        self.total_layout.setSpacing(10)
         self.total_layout.setObjectName(u"total_layout")
-        self.total_layout.setContentsMargins(18, 12, 18, 12)
+        self.total_layout.setContentsMargins(14, 8, 14, 8)
         self.label_nb_articles = QLabel(self.total_box)
         self.label_nb_articles.setObjectName(u"label_nb_articles")
 
@@ -520,13 +508,11 @@ class Ui_Dialog(object):
 
         self.blf_footer = QFrame(self.panel_blf)
         self.blf_footer.setObjectName(u"blf_footer")
-        self.blf_footer.setMinimumSize(QSize(0, 80))
-        self.blf_footer.setMaximumSize(QSize(16777215, 80))
         self.blf_footer.setFrameShape(QFrame.Shape.NoFrame)
         self.blf_footer_layout = QHBoxLayout(self.blf_footer)
-        self.blf_footer_layout.setSpacing(10)
+        self.blf_footer_layout.setSpacing(8)
         self.blf_footer_layout.setObjectName(u"blf_footer_layout")
-        self.blf_footer_layout.setContentsMargins(24, 0, 24, 0)
+        self.blf_footer_layout.setContentsMargins(16, 10, 16, 10)
         self.footer_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.blf_footer_layout.addItem(self.footer_spacer)
@@ -549,7 +535,7 @@ class Ui_Dialog(object):
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/check-circle_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_validate.setIcon(icon)
-        self.btn_validate.setIconSize(QSize(16, 16))
+        self.btn_validate.setIconSize(QSize(14, 14))
 
         self.blf_footer_layout.addWidget(self.btn_validate)
 

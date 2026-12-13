@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_clientiPPnKB.ui'
+## Form generated from reading UI file 'Interface_clientEHdOkc.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,54 +25,51 @@ class Ui_PageClients(object):
     def setupUi(self, PageClients):
         if not PageClients.objectName():
             PageClients.setObjectName(u"PageClients")
-        PageClients.resize(858, 763)
-        PageClients.setStyleSheet(u"/* ============================================================\n"
-"   NOVA PHARMA \u2014 PAGE CLIENTS (table performante)\n"
-"   ============================================================ */\n"
-"\n"
-"QWidget#PageClients { background-color: transparent; }\n"
+        PageClients.resize(662, 431)
+        PageClients.setStyleSheet(u"QWidget#PageClients { background-color: transparent; }\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 CARTE PRINCIPALE \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QFrame#card {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 18px;\n"
+"    border-radius: 12px;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 HEADER \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QLabel#page_title {\n"
 "    color: #0f172a;\n"
-"    font-size: 20px;\n"
+"    font-size: 16px;\n"
 "    font-weight: 800;\n"
 "    letter-spacing: -0.3px;\n"
 "    background: transparent;\n"
 "}\n"
 "QLabel#page_subtitle {\n"
 "    color: #64748b;\n"
-"    font-size: 12px;\n"
-""
-                        "    background: transparent;\n"
+"    font-size: 11px;\n"
+"    background: transparent;\n"
 "}\n"
 "QLabel#count_badge {\n"
 "    color: #0077B6;\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    font-weight: 800;\n"
 "    background-color: #e0f7fa;\n"
-"    border: 1px solid #bae6fd;\n"
-"    border-radius: 10px;\n"
-"    padding: 4px 10px;\n"
+"    border: 1px solid #bae6fd"
+                        ";\n"
+"    border-radius: 8px;\n"
+"    padding: 3px 8px;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 RECHERCHE \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QLineEdit#search_input {\n"
 "    background-color: #ffffff;\n"
 "    border: 2px solid #94a3b8;\n"
-"    border-radius: 11px;\n"
-"    padding: 10px 14px;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 10px;\n"
 "    color: #0f172a;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 500;\n"
 "    selection-background-color: #bfdbfe;\n"
+"    min-height: 18px;\n"
 "}\n"
 "QLineEdit#search_input:hover {\n"
 "    border-color: #64748b;\n"
@@ -81,52 +78,48 @@ class Ui_PageClients(object):
 "QLineEdit#search_input:focus {\n"
 "    background-color: #ffffff;\n"
 "    border: 2px solid #0077B6;\n"
-"    box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);\n"
-"}\n"
-"QLine"
-                        "Edit#search_input::placeholder {\n"
-"    color: #94a3b8;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 COMBO FILTRE \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QComboBox#filter_combo {\n"
-"    background-color: #f8fafc;\n"
+"    backgroun"
+                        "d-color: #f8fafc;\n"
 "    border: 1.5px solid #dbe3ec;\n"
-"    border-radius: 11px;\n"
-"    padding: 10px 14px;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 10px;\n"
 "    color: #0f172a;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 600;\n"
-"    min-width: 160px;\n"
+"    min-width: 130px;\n"
+"    min-height: 18px;\n"
 "}\n"
 "QComboBox#filter_combo:hover { border-color: #b9c6d8; }\n"
 "QComboBox#filter_combo:focus { border-color: #0077B6; }\n"
-"QComboBox#filter_combo::drop-down { border: none; width: 26px; }\n"
+"QComboBox#filter_combo::drop-down { border: none; width: 22px; }\n"
 "QComboBox#filter_combo::down-arrow {\n"
 "    image: url(:/Icon/Icons/chevron-down.svg);\n"
-"    width: 12px; height: 12px;\n"
+"    width: 10px; height: 10px;\n"
 "}\n"
 "QComboBox#filter_combo QAbstractItemView {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 10px;\n"
-"    padding: 6px;\n"
-"    s"
-                        "election-background-color: #eff6ff;\n"
+"    border-radius: 8px;\n"
+"    padding: 4px;\n"
+"    selection-background-color: #eff6ff;\n"
 "    selection-color: #0077B6;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 BOUTONS \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
-"QPushButton#btn_new {\n"
+"QPushButton"
+                        "#btn_new {\n"
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n"
 "        stop:0 #0077B6, stop:1 #00B4D8);\n"
 "    color: #ffffff;\n"
 "    border: none;\n"
-"    border-radius: 11px;\n"
-"    padding: 11px 22px;\n"
-"    font-size: 13px;\n"
+"    border-radius: 8px;\n"
+"    padding: 7px 16px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 800;\n"
-"    min-height: 42px;\n"
 "    letter-spacing: 0.2px;\n"
 "}\n"
 "QPushButton#btn_new:hover {\n"
@@ -139,13 +132,10 @@ class Ui_PageClients(object):
 "    background-color: #ffffff;\n"
 "    color: #475569;\n"
 "    border: 1.5px solid #dbe3ec;\n"
-"    border-radius: 11px;\n"
-"    padding: 11px 16px;\n"
-"    font-size: 1"
-                        "3px;\n"
+"    border-radius: 8px;\n"
+"    padding: 7px 12px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 600;\n"
-"    min-width: 44px;\n"
-"    min-height: 42px;\n"
 "}\n"
 "QPushButton#btn_refresh:hover {\n"
 "    background-color: #f8fafc;\n"
@@ -157,12 +147,12 @@ class Ui_PageClients(object):
 "QPushButton#btn_view {\n"
 "    background-color: #eff6ff;\n"
 "    color: #0077B6;\n"
-"    border: 1px solid #dbeafe;\n"
-"    border-radius: 11px;\n"
-"    padding: 9px 18px;\n"
-"    font-size: 12px;\n"
+"    bord"
+                        "er: 1px solid #dbeafe;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 14px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
-"    min-height: 38px;\n"
 "}\n"
 "QPushButton#btn_view:hover { background-color: #dbeafe; }\n"
 "QPushButton#btn_view:disabled {\n"
@@ -175,14 +165,12 @@ class Ui_PageClients(object):
 "    background-color: #fef3c7;\n"
 "    color: #92400e;\n"
 "    border: 1px solid #fcd34d;\n"
-"    border-radius: 11px;\n"
-"    padding: 9px 18px;\n"
-"    font-size: 12px;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 14px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
-"    min-height: 38px;\n"
 "}\n"
-"QPushButton#btn_edit:hover { backgr"
-                        "ound-color: #fde68a; }\n"
+"QPushButton#btn_edit:hover { background-color: #fde68a; }\n"
 "QPushButton#btn_edit:disabled {\n"
 "    background-color: #f8fafc;\n"
 "    color: #cbd5e1;\n"
@@ -193,13 +181,13 @@ class Ui_PageClients(object):
 "    background-color: #fef2f2;\n"
 "    color: #dc2626;\n"
 "    border: 1px solid #fecaca;\n"
-"    border-radius: 11px;\n"
-"    padding: 9px 18px;\n"
-"    font-size: 12px;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 14px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
-"    min-height: 38px;\n"
 "}\n"
-"QPushButton#btn_delete:hover { background-color: #fee2e2; }\n"
+"QPushButton#btn_dele"
+                        "te:hover { background-color: #fee2e2; }\n"
 "QPushButton#btn_delete:disabled {\n"
 "    background-color: #f8fafc;\n"
 "    color: #cbd5e1;\n"
@@ -212,15 +200,14 @@ class Ui_PageClients(object):
 "    alternate-background-color: #fbfcfe;\n"
 "    border: none;\n"
 "    border-top: 1px solid #eef2f7;\n"
-"    border-bottom: 1px solid #eef2f7"
-                        ";\n"
+"    border-bottom: 1px solid #eef2f7;\n"
 "    gridline-color: transparent;\n"
 "    outline: none;\n"
 "    color: #334155;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "}\n"
 "QTableWidget#clients_table::item {\n"
-"    padding: 12px 8px;\n"
+"    padding: 7px 6px;\n"
 "    border-bottom: 1px solid #f1f5f9;\n"
 "    color: #334155;\n"
 "}\n"
@@ -229,7 +216,8 @@ class Ui_PageClients(object):
 "}\n"
 "QTableWidget#clients_table::item:selected {\n"
 "    background-color: #eff6ff;\n"
-"    color: #0077B6;\n"
+"    color: #0077B6;"
+                        "\n"
 "}\n"
 "\n"
 "QHeaderView {\n"
@@ -239,13 +227,12 @@ class Ui_PageClients(object):
 "QHeaderView::section {\n"
 "    background-color: #f8fafc;\n"
 "    color: #94a3b8;\n"
-"    padding: 14px 10px;\n"
+"    padding: 8px 6px;\n"
 "    border: none;\n"
 "    border-bottom: 2px solid #e6ebf2;\n"
 "    font-size: 10px;\n"
 "    font-weight: 800;\n"
 "    letter-spacing: 1px;\n"
-"    text-transform: uppercase;\n"
 "}\n"
 "QHeaderView::section:hover {\n"
 "    background-color: #eff6ff;\n"
@@ -254,8 +241,7 @@ class Ui_PageClients(object):
 "\n"
 "QTableCornerButton::section {\n"
 "    background-color: #f8fafc;\n"
-"    bo"
-                        "rder: none;\n"
+"    border: none;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PAGINATION \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
@@ -267,13 +253,12 @@ class Ui_PageClients(object):
 "QPushButton#btn_prev, QPushButton#btn_next {\n"
 "    background-color: #ffffff;\n"
 "    color: #475569;\n"
-"    border: 1.5px solid #dbe3ec;\n"
-"    border-radius: 10px;\n"
-"    padding: 8px 16px;\n"
-"    font-size: 12px;\n"
+"    bord"
+                        "er: 1.5px solid #dbe3ec;\n"
+"    border-radius: 8px;\n"
+"    padding: 5px 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
-"    min-width: 90px;\n"
-"    min-height: 36px;\n"
 "}\n"
 "QPushButton#btn_prev:hover:enabled, QPushButton#btn_next:hover:enabled {\n"
 "    background-color: #eff6ff;\n"
@@ -286,17 +271,16 @@ class Ui_PageClients(object):
 "    border-color: #e6ebf2;\n"
 "}\n"
 "\n"
-"QLabel#"
-                        "page_info {\n"
+"QLabel#page_info {\n"
 "    color: #475569;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
 "    background: transparent;\n"
-"    padding: 0 16px;\n"
+"    padding: 0 10px;\n"
 "}\n"
 "QLabel#total_info {\n"
 "    color: #94a3b8;\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    font-weight: 600;\n"
 "    background: transparent;\n"
 "}\n"
@@ -304,29 +288,29 @@ class Ui_PageClients(object):
 "QFrame#empty_state {\n"
 "    background-color: #fbfcfe;\n"
 "    border: 1px dashed #dbe3ec;\n"
-"    border-radius: 14px;\n"
+"    border-radius: 10px;\n"
 "}\n"
 "QLabel#empty_text {\n"
 "    color: #94a3b8;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 600;\n"
-"    background: transparent;\n"
+"    back"
+                        "ground: transparent;\n"
 "}\n"
 "\n"
 "/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 SCROLLBAR \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QScrollBar:vertical {\n"
 "    border: none;\n"
 "    background: transparent;\n"
-"    width: 10px;\n"
+"    width: 8px;\n"
 "    margin: 2px;\n"
 "}\n"
 "QScrollBar::handle:vertical {\n"
 "    background: #cbd5e1;\n"
-"    min-height: 32px;\n"
-"    border-radius: 5px;\n"
+"    min-height: 24px;\n"
+"    border-radius: 4px;\n"
 "}\n"
-"QScrollBar:"
-                        ":handle:vertical:hover { background: #94a3b8; }\n"
+"QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
 "QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {\n"
 "    height: 0px; background: transparent;\n"
 "}\n"
@@ -336,7 +320,7 @@ class Ui_PageClients(object):
 "")
         self.root_layout = QVBoxLayout(PageClients)
         self.root_layout.setObjectName(u"root_layout")
-        self.root_layout.setContentsMargins(20, 20, 20, 20)
+        self.root_layout.setContentsMargins(14, 14, 14, 14)
         self.card = QFrame(PageClients)
         self.card.setObjectName(u"card")
         self.card.setFrameShape(QFrame.Shape.NoFrame)
@@ -346,15 +330,14 @@ class Ui_PageClients(object):
         self.card_layout.setContentsMargins(0, 0, 0, 0)
         self.header_frame = QFrame(self.card)
         self.header_frame.setObjectName(u"header_frame")
-        self.header_frame.setMinimumSize(QSize(0, 80))
-        self.header_frame.setStyleSheet(u"background-color: #ffffff; border-top-left-radius: 18px; border-top-right-radius: 18px;")
+        self.header_frame.setStyleSheet(u"background-color: #ffffff; border-top-left-radius: 12px; border-top-right-radius: 12px;")
         self.header_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.header_layout = QVBoxLayout(self.header_frame)
         self.header_layout.setSpacing(4)
         self.header_layout.setObjectName(u"header_layout")
-        self.header_layout.setContentsMargins(24, 18, 24, 14)
+        self.header_layout.setContentsMargins(16, 12, 16, 10)
         self.title_row = QHBoxLayout()
-        self.title_row.setSpacing(12)
+        self.title_row.setSpacing(10)
         self.title_row.setObjectName(u"title_row")
         self.page_title = QLabel(self.header_frame)
         self.page_title.setObjectName(u"page_title")
@@ -383,17 +366,16 @@ class Ui_PageClients(object):
 
         self.toolbar_frame = QFrame(self.card)
         self.toolbar_frame.setObjectName(u"toolbar_frame")
-        self.toolbar_frame.setMinimumSize(QSize(0, 70))
         self.toolbar_frame.setStyleSheet(u"background-color: #ffffff; border-bottom: 1px solid #eef2f7;")
         self.toolbar_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.toolbar_layout = QHBoxLayout(self.toolbar_frame)
-        self.toolbar_layout.setSpacing(12)
+        self.toolbar_layout.setSpacing(10)
         self.toolbar_layout.setObjectName(u"toolbar_layout")
-        self.toolbar_layout.setContentsMargins(24, 14, 24, 14)
+        self.toolbar_layout.setContentsMargins(16, 10, 16, 10)
         self.search_wrapper = QFrame(self.toolbar_frame)
         self.search_wrapper.setObjectName(u"search_wrapper")
-        self.search_wrapper.setMinimumSize(QSize(280, 42))
-        self.search_wrapper.setMaximumSize(QSize(400, 42))
+        self.search_wrapper.setMinimumSize(QSize(200, 0))
+        self.search_wrapper.setMaximumSize(QSize(320, 16777215))
         self.search_wrapper.setStyleSheet(u"background: transparent; border: none;")
         self.search_wrapper.setFrameShape(QFrame.Shape.NoFrame)
         self.search_wrapper_layout = QHBoxLayout(self.search_wrapper)
@@ -402,7 +384,6 @@ class Ui_PageClients(object):
         self.search_wrapper_layout.setContentsMargins(0, 0, 0, 0)
         self.search_input = QLineEdit(self.search_wrapper)
         self.search_input.setObjectName(u"search_input")
-        self.search_input.setMinimumSize(QSize(0, 42))
         self.search_input.setClearButtonEnabled(True)
 
         self.search_wrapper_layout.addWidget(self.search_input)
@@ -416,7 +397,7 @@ class Ui_PageClients(object):
         self.filter_combo.addItem("")
         self.filter_combo.addItem("")
         self.filter_combo.setObjectName(u"filter_combo")
-        self.filter_combo.setMinimumSize(QSize(192, 42))
+        self.filter_combo.setMinimumSize(QSize(154, 33))
 
         self.toolbar_layout.addWidget(self.filter_combo)
 
@@ -430,7 +411,7 @@ class Ui_PageClients(object):
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/refresh.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_refresh.setIcon(icon)
-        self.btn_refresh.setIconSize(QSize(16, 16))
+        self.btn_refresh.setIconSize(QSize(14, 14))
 
         self.toolbar_layout.addWidget(self.btn_refresh)
 
@@ -440,7 +421,7 @@ class Ui_PageClients(object):
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/plus_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_new.setIcon(icon1)
-        self.btn_new.setIconSize(QSize(16, 16))
+        self.btn_new.setIconSize(QSize(14, 14))
 
         self.toolbar_layout.addWidget(self.btn_new)
 
@@ -465,7 +446,6 @@ class Ui_PageClients(object):
         __qtablewidgetitem6 = QTableWidgetItem()
         self.clients_table.setHorizontalHeaderItem(6, __qtablewidgetitem6)
         self.clients_table.setObjectName(u"clients_table")
-        self.clients_table.setMinimumSize(QSize(0, 400))
         self.clients_table.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
         self.clients_table.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
         self.clients_table.setAlternatingRowColors(True)
@@ -476,19 +456,17 @@ class Ui_PageClients(object):
         self.clients_table.setShowGrid(False)
         self.clients_table.setSortingEnabled(False)
         self.clients_table.verticalHeader().setVisible(False)
-        self.clients_table.verticalHeader().setDefaultSectionSize(52)
+        self.clients_table.verticalHeader().setDefaultSectionSize(40)
 
         self.card_layout.addWidget(self.clients_table)
 
         self.pagination_bar = QFrame(self.card)
         self.pagination_bar.setObjectName(u"pagination_bar")
-        self.pagination_bar.setMinimumSize(QSize(0, 60))
-        self.pagination_bar.setMaximumSize(QSize(16777215, 60))
         self.pagination_bar.setFrameShape(QFrame.Shape.NoFrame)
         self.pagination_layout = QHBoxLayout(self.pagination_bar)
         self.pagination_layout.setSpacing(8)
         self.pagination_layout.setObjectName(u"pagination_layout")
-        self.pagination_layout.setContentsMargins(24, 10, 24, 10)
+        self.pagination_layout.setContentsMargins(16, 8, 16, 8)
         self.btn_prev = QPushButton(self.pagination_bar)
         self.btn_prev.setObjectName(u"btn_prev")
         self.btn_prev.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
@@ -521,16 +499,15 @@ class Ui_PageClients(object):
 
         self.actions_frame = QFrame(self.card)
         self.actions_frame.setObjectName(u"actions_frame")
-        self.actions_frame.setMinimumSize(QSize(0, 72))
-        self.actions_frame.setStyleSheet(u"background-color: #ffffff; border-bottom-left-radius: 18px; border-bottom-right-radius: 18px;")
+        self.actions_frame.setStyleSheet(u"background-color: #ffffff; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;")
         self.actions_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.actions_layout = QHBoxLayout(self.actions_frame)
-        self.actions_layout.setSpacing(10)
+        self.actions_layout.setSpacing(8)
         self.actions_layout.setObjectName(u"actions_layout")
-        self.actions_layout.setContentsMargins(24, 14, 24, 14)
+        self.actions_layout.setContentsMargins(16, 10, 16, 10)
         self.hint_selection = QLabel(self.actions_frame)
         self.hint_selection.setObjectName(u"hint_selection")
-        self.hint_selection.setStyleSheet(u"color: #94a3b8; font-size: 11px; font-weight: 600; background: transparent;")
+        self.hint_selection.setStyleSheet(u"color: #94a3b8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.actions_layout.addWidget(self.hint_selection)
 
@@ -545,7 +522,7 @@ class Ui_PageClients(object):
         icon2 = QIcon()
         icon2.addFile(u":/Icon/Icons/eye.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_view.setIcon(icon2)
-        self.btn_view.setIconSize(QSize(14, 14))
+        self.btn_view.setIconSize(QSize(12, 12))
 
         self.actions_layout.addWidget(self.btn_view)
 
@@ -556,7 +533,7 @@ class Ui_PageClients(object):
         icon3 = QIcon()
         icon3.addFile(u":/Icon/Icons/edit.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_edit.setIcon(icon3)
-        self.btn_edit.setIconSize(QSize(14, 14))
+        self.btn_edit.setIconSize(QSize(12, 12))
 
         self.actions_layout.addWidget(self.btn_edit)
 
@@ -567,7 +544,7 @@ class Ui_PageClients(object):
         icon4 = QIcon()
         icon4.addFile(u":/Icon/Icons/trash.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_delete.setIcon(icon4)
-        self.btn_delete.setIconSize(QSize(14, 14))
+        self.btn_delete.setIconSize(QSize(12, 12))
 
         self.actions_layout.addWidget(self.btn_delete)
 

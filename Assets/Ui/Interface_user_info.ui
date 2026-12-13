@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>840</width>
-    <height>720</height>
+    <width>565</width>
+    <height>450</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -35,48 +35,42 @@ QDialog#Dialog QLabel { background: transparent; }</string>
    </property>
    <item>
     <widget class="QFrame" name="header">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>120</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>120</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }
 QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      </property>
      <layout class="QHBoxLayout" name="headerLayout">
       <property name="spacing">
-       <number>16</number>
+       <number>10</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <widget class="QLabel" name="lbl_avatar">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
         <property name="minimumSize">
          <size>
-          <width>72</width>
-          <height>72</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>72</width>
-          <height>72</height>
+          <width>56</width>
+          <height>56</height>
          </size>
         </property>
         <property name="styleSheet">
-         <string notr="true">background: rgba(255,255,255,0.2); color: #ffffff; border-radius: 36px; font-size: 24px; font-weight: 800;</string>
+         <string notr="true">background: rgba(255,255,255,0.2); color: #ffffff; border-radius: 28px; font-size: 20px; font-weight: 800;</string>
         </property>
         <property name="text">
          <string>?</string>
@@ -89,12 +83,12 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
       <item>
        <layout class="QVBoxLayout" name="headerInfoBox">
         <property name="spacing">
-         <number>4</number>
+         <number>2</number>
         </property>
         <item>
          <widget class="QLabel" name="lbl_name">
           <property name="styleSheet">
-           <string notr="true">font-size: 20px; font-weight: 800; color: #ffffff; background: transparent;</string>
+           <string notr="true">font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;</string>
           </property>
           <property name="text">
            <string>Nom Prénom</string>
@@ -120,8 +114,8 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
@@ -129,12 +123,12 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
       <item>
        <layout class="QVBoxLayout" name="headerBadgesBox">
         <property name="spacing">
-         <number>6</number>
+         <number>4</number>
         </property>
         <item>
          <widget class="QLabel" name="lbl_role_badge">
           <property name="styleSheet">
-           <string notr="true">background: rgba(255,255,255,0.2); color: #ffffff; padding: 4px 12px; border-radius: 10px; font-size: 10px; font-weight: 800; letter-spacing: 1px;</string>
+           <string notr="true">background: rgba(255,255,255,0.2); color: #ffffff; padding: 3px 10px; border-radius: 8px; font-size: 10px; font-weight: 800; letter-spacing: 1px;</string>
           </property>
           <property name="text">
            <string>ADMIN</string>
@@ -147,7 +141,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         <item>
          <widget class="QLabel" name="lbl_status_badge">
           <property name="styleSheet">
-           <string notr="true">background: #dcfce7; color: #15803d; padding: 4px 12px; border-radius: 10px; font-size: 10px; font-weight: 800; letter-spacing: 1px;</string>
+           <string notr="true">background: #dcfce7; color: #15803d; padding: 3px 10px; border-radius: 8px; font-size: 10px; font-weight: 800; letter-spacing: 1px;</string>
           </property>
           <property name="text">
            <string>ACTIF</string>
@@ -167,7 +161,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      <property name="styleSheet">
       <string notr="true">QTabWidget::pane { background: #f0f4f8; border: none; }
 QTabBar { background: #ffffff; }
-QTabBar::tab { background: #ffffff; color: #64748b; padding: 12px 20px; font-size: 12px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }
+QTabBar::tab { background: #ffffff; color: #64748b; padding: 8px 14px; font-size: 11px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }
 QTabBar::tab:selected { color: #023E8A; border-bottom: 3px solid #023E8A; }
 QTabBar::tab:hover:!selected { color: #0077B6; }</string>
      </property>
@@ -183,44 +177,44 @@ QTabBar::tab:hover:!selected { color: #0077B6; }</string>
       </attribute>
       <layout class="QVBoxLayout" name="tabInfosLayout">
        <property name="spacing">
-        <number>12</number>
+        <number>10</number>
        </property>
        <property name="leftMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="topMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="rightMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="bottomMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <item>
         <widget class="QFrame" name="info_card">
          <property name="styleSheet">
-          <string notr="true">QFrame#info_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; }
+          <string notr="true">QFrame#info_card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; }
 QFrame#info_card QLabel { background: transparent; }</string>
          </property>
          <layout class="QGridLayout" name="infoGrid">
           <property name="leftMargin">
-           <number>20</number>
+           <number>14</number>
           </property>
           <property name="topMargin">
-           <number>20</number>
+           <number>14</number>
           </property>
           <property name="rightMargin">
-           <number>20</number>
+           <number>14</number>
           </property>
           <property name="bottomMargin">
-           <number>20</number>
+           <number>14</number>
           </property>
           <property name="horizontalSpacing">
-           <number>24</number>
+           <number>16</number>
           </property>
           <property name="verticalSpacing">
-           <number>16</number>
+           <number>10</number>
           </property>
           <item row="0" column="0">
            <widget class="QLabel" name="lbl_k_prenom">
@@ -235,7 +229,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="0" column="1">
            <widget class="QLabel" name="val_prenom">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -255,7 +249,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="1" column="1">
            <widget class="QLabel" name="val_nom">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -275,7 +269,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="2" column="1">
            <widget class="QLabel" name="val_email">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -295,7 +289,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="3" column="1">
            <widget class="QLabel" name="val_numero">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -315,7 +309,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="4" column="1">
            <widget class="QLabel" name="val_sexe">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -335,7 +329,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="5" column="1">
            <widget class="QLabel" name="val_ddn">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -355,7 +349,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="6" column="1">
            <widget class="QLabel" name="val_natio">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -375,7 +369,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="7" column="1">
            <widget class="QLabel" name="val_created">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -395,7 +389,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           <item row="8" column="1">
            <widget class="QLabel" name="val_last">
             <property name="styleSheet">
-             <string notr="true">color: #0f172a; font-size: 13px; font-weight: 600;</string>
+             <string notr="true">color: #0f172a; font-size: 12px; font-weight: 600;</string>
             </property>
             <property name="text">
              <string>—</string>
@@ -412,8 +406,8 @@ QFrame#info_card QLabel { background: transparent; }</string>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
-           <width>20</width>
-           <height>40</height>
+           <width>0</width>
+           <height>0</height>
           </size>
          </property>
         </spacer>
@@ -429,24 +423,24 @@ QFrame#info_card QLabel { background: transparent; }</string>
       </attribute>
       <layout class="QVBoxLayout" name="tabPermsLayout">
        <property name="spacing">
-        <number>12</number>
+        <number>10</number>
        </property>
        <property name="leftMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="topMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="rightMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="bottomMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <item>
         <widget class="QLabel" name="lbl_perms_info">
          <property name="styleSheet">
-          <string notr="true">color: #64748b; font-size: 11px; padding: 8px 12px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px;</string>
+          <string notr="true">color: #64748b; font-size: 11px; padding: 6px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px;</string>
          </property>
          <property name="text">
           <string>Permissions actives pour cet utilisateur (lecture seule).</string>
@@ -472,8 +466,8 @@ QFrame#info_card QLabel { background: transparent; }</string>
            <rect>
             <x>0</x>
             <y>0</y>
-            <width>792</width>
-            <height>399</height>
+            <width>537</width>
+            <height>221</height>
            </rect>
           </property>
           <property name="styleSheet">
@@ -481,7 +475,7 @@ QFrame#info_card QLabel { background: transparent; }</string>
           </property>
           <layout class="QVBoxLayout" name="permsListLayout">
            <property name="spacing">
-            <number>8</number>
+            <number>6</number>
            </property>
           </layout>
          </widget>
@@ -498,30 +492,36 @@ QFrame#info_card QLabel { background: transparent; }</string>
       </attribute>
       <layout class="QVBoxLayout" name="tabHistoryLayout">
        <property name="spacing">
-        <number>12</number>
+        <number>10</number>
        </property>
        <property name="leftMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="topMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="rightMargin">
-        <number>24</number>
+        <number>14</number>
        </property>
        <property name="bottomMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <item>
         <widget class="QTableWidget" name="history_table">
          <property name="styleSheet">
-          <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; gridline-color: transparent; color: #0f172a; }
-QTableWidget::item { padding: 6px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; }</string>
+          <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }
+QTableWidget::item { padding: 5px; }
+QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; }</string>
          </property>
          <property name="selectionBehavior">
           <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
          </property>
+         <attribute name="verticalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <attribute name="verticalHeaderDefaultSectionSize">
+          <number>32</number>
+         </attribute>
          <column>
           <property name="text">
            <string>DATE</string>
@@ -545,44 +545,32 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
    </item>
    <item>
     <widget class="QFrame" name="footer">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>72</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>72</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }</string>
      </property>
      <layout class="QHBoxLayout" name="footerLayout">
       <property name="spacing">
-       <number>12</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <widget class="QPushButton" name="btn_delete">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 10px; font-size: 12px; font-weight: 700; padding: 0 20px; }
+         <string notr="true">QPushButton { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 6px 14px; }
 QPushButton:hover { background: #fee2e2; }</string>
         </property>
         <property name="text">
@@ -594,25 +582,19 @@ QPushButton:hover { background: #fee2e2; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>16</width>
-          <height>16</height>
+          <width>14</width>
+          <height>14</height>
          </size>
         </property>
        </widget>
       </item>
       <item>
        <widget class="QPushButton" name="btn_reset_pwd">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; border-radius: 10px; font-size: 12px; font-weight: 700; padding: 0 20px; }
+         <string notr="true">QPushButton { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 6px 14px; }
 QPushButton:hover { background: #fef3c7; }</string>
         </property>
         <property name="text">
@@ -624,8 +606,8 @@ QPushButton:hover { background: #fef3c7; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>16</width>
-          <height>16</height>
+          <width>14</width>
+          <height>14</height>
          </size>
         </property>
        </widget>
@@ -637,25 +619,19 @@ QPushButton:hover { background: #fef3c7; }</string>
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
       </item>
       <item>
        <widget class="QPushButton" name="btn_close">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 12px; font-weight: 700; padding: 0 24px; }
+         <string notr="true">QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 12px; font-weight: 700; padding: 6px 18px; }
 QPushButton:hover { background: #e2e8f0; }</string>
         </property>
         <property name="text">
@@ -665,17 +641,11 @@ QPushButton:hover { background: #e2e8f0; }</string>
       </item>
       <item>
        <widget class="QPushButton" name="btn_edit">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }
+         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 18px; }
 QPushButton:hover { background: #0077B6; }</string>
         </property>
         <property name="text">
@@ -687,8 +657,8 @@ QPushButton:hover { background: #0077B6; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>16</width>
-          <height>16</height>
+          <width>14</width>
+          <height>14</height>
          </size>
         </property>
        </widget>

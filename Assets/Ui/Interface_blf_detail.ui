@@ -6,29 +6,19 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>980</width>
-    <height>760</height>
+    <width>419</width>
+    <height>575</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>900</width>
-    <height>700</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Détail BLF — Nova Pharma</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">/* ============================================================
-   NOVA PHARMA — DÉTAIL BLF
-   ============================================================ */
-
-QDialog { background-color: #f0f4f8; }
+   <string notr="true">QDialog { background-color: #f0f4f8; }
 
 QWidget {
     font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Roboto&quot;, sans-serif;
-    font-size: 13px;
+    font-size: 12px;
     color: #0f172a;
     outline: none;
 }
@@ -37,34 +27,34 @@ QWidget {
 QFrame#header_frame {
     background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
         stop:0 #023E8A, stop:0.4 #0077B6, stop:1 #00B4D8);
-    border-top-left-radius: 18px;
-    border-top-right-radius: 18px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
     border: none;
 }
 QLabel#header_icon {
     background-color: rgba(255,255,255,0.15);
     border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 14px;
-    padding: 10px;
+    border-radius: 10px;
+    padding: 8px;
 }
 QLabel#header_numero {
     color: #ffffff;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 800;
     background: transparent;
     letter-spacing: 0.3px;
 }
 QLabel#header_sub {
     color: #CAF0F8;
-    font-size: 12px;
+    font-size: 11px;
     background: transparent;
 }
 QLabel#statut_badge {
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 1px;
-    border-radius: 10px;
-    padding: 8px 16px;
+    border-radius: 8px;
+    padding: 6px 12px;
 }
 
 /* ══════════ CARTE ══════════ */
@@ -72,8 +62,8 @@ QFrame#card {
     background-color: #ffffff;
     border: 1px solid #e6ebf2;
     border-top: none;
-    border-bottom-left-radius: 18px;
-    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
 }
 
 /* ══════════ MÉTADONNÉES ══════════ */
@@ -86,7 +76,7 @@ QLabel#meta_key {
 }
 QLabel#meta_value {
     color: #0f172a;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
     background: transparent;
 }
@@ -109,7 +99,7 @@ QTableWidget#table_lignes {
     color: #334155;
 }
 QTableWidget#table_lignes::item {
-    padding: 10px 8px;
+    padding: 7px 6px;
     border-bottom: 1px solid #f1f5f9;
 }
 QTableWidget#table_lignes::item:selected {
@@ -119,7 +109,7 @@ QTableWidget#table_lignes::item:selected {
 QHeaderView::section {
     background-color: #f8fafc;
     color: #94a3b8;
-    padding: 12px 8px;
+    padding: 8px 6px;
     border: none;
     border-bottom: 2px solid #e6ebf2;
     font-size: 10px;
@@ -134,19 +124,19 @@ QFrame#total_box {
 }
 QLabel#total_caption {
     color: #1e40af;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     background: transparent;
 }
 QLabel#total_value {
     color: #023E8A;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 800;
     background: transparent;
 }
 QLabel#total_info {
     color: #1e40af;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     background: transparent;
 }
@@ -158,7 +148,7 @@ QFrame#notes_wrap {
 }
 QLabel#notes_text {
     color: #854d0e;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
     background: transparent;
 }
@@ -170,7 +160,7 @@ QFrame#motif_wrap {
 }
 QLabel#motif_text {
     color: #991b1b;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
     background: transparent;
 }
@@ -179,18 +169,17 @@ QLabel#motif_text {
 QFrame#footer_frame {
     background-color: #ffffff;
     border: 1px solid #e6ebf2;
-    border-radius: 18px;
+    border-radius: 12px;
 }
 
 QPushButton#btn_cancel_blf {
     background-color: #ffffff;
     color: #dc2626;
     border: 1.5px solid #fecaca;
-    border-radius: 10px;
-    padding: 10px 22px;
-    font-size: 13px;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 12px;
     font-weight: 700;
-    min-height: 42px;
 }
 QPushButton#btn_cancel_blf:hover { background-color: #fef2f2; }
 
@@ -199,12 +188,10 @@ QPushButton#btn_validate_blf {
         stop:0 #16A34A, stop:1 #22c55e);
     color: #ffffff;
     border: none;
-    border-radius: 10px;
-    padding: 10px 24px;
-    font-size: 13px;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 12px;
     font-weight: 800;
-    min-width: 180px;
-    min-height: 42px;
 }
 QPushButton#btn_validate_blf:hover {
     background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
@@ -215,22 +202,20 @@ QPushButton#btn_close {
     background-color: #ffffff;
     color: #475569;
     border: 1.5px solid #dbe3ec;
-    border-radius: 10px;
-    padding: 10px 24px;
-    font-size: 13px;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 12px;
     font-weight: 600;
-    min-width: 110px;
-    min-height: 42px;
 }
 QPushButton#btn_close:hover { background-color: #f8fafc; }
 
 /* Scrollbar */
 QScrollBar:vertical {
     border: none; background: transparent;
-    width: 10px; margin: 2px;
+    width: 8px; margin: 2px;
 }
 QScrollBar::handle:vertical {
-    background: #cbd5e1; min-height: 32px; border-radius: 5px;
+    background: #cbd5e1; min-height: 24px; border-radius: 4px;
 }
 QScrollBar::handle:vertical:hover { background: #94a3b8; }
 QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
@@ -238,66 +223,48 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
   </property>
   <layout class="QVBoxLayout" name="root_layout">
    <property name="spacing">
-    <number>14</number>
+    <number>10</number>
    </property>
    <property name="leftMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="topMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="rightMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <property name="bottomMargin">
-    <number>20</number>
+    <number>14</number>
    </property>
    <item>
     <widget class="QFrame" name="header_frame">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>110</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>110</height>
-      </size>
-     </property>
      <property name="frameShape">
       <enum>QFrame::Shape::NoFrame</enum>
      </property>
      <layout class="QHBoxLayout" name="header_layout">
       <property name="spacing">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="leftMargin">
-       <number>28</number>
+       <number>20</number>
       </property>
       <property name="topMargin">
-       <number>20</number>
+       <number>14</number>
       </property>
       <property name="rightMargin">
-       <number>28</number>
+       <number>20</number>
       </property>
       <property name="bottomMargin">
-       <number>20</number>
+       <number>14</number>
       </property>
       <item>
        <widget class="QLabel" name="header_icon">
-        <property name="minimumSize">
-         <size>
-          <width>48</width>
-          <height>48</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>48</width>
-          <height>48</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="pixmap">
          <pixmap resource="../Icon.qrc">:/Icon/Icons/package_white.svg</pixmap>
@@ -310,7 +277,7 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
       <item>
        <layout class="QVBoxLayout" name="header_text">
         <property name="spacing">
-         <number>4</number>
+         <number>2</number>
         </property>
         <item>
          <widget class="QLabel" name="header_numero">
@@ -375,22 +342,22 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
       <item>
        <layout class="QGridLayout" name="meta_grid">
         <property name="leftMargin">
-         <number>28</number>
+         <number>20</number>
         </property>
         <property name="topMargin">
-         <number>22</number>
+         <number>16</number>
         </property>
         <property name="rightMargin">
-         <number>28</number>
+         <number>20</number>
         </property>
         <property name="bottomMargin">
-         <number>18</number>
+         <number>14</number>
         </property>
         <property name="horizontalSpacing">
-         <number>30</number>
+         <number>20</number>
         </property>
         <property name="verticalSpacing">
-         <number>12</number>
+         <number>10</number>
         </property>
         <item row="0" column="0">
          <widget class="QLabel" name="key_fournisseur">
@@ -480,12 +447,6 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
       </item>
       <item>
        <widget class="QFrame" name="sep_1">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>1</height>
-         </size>
-        </property>
         <property name="maximumSize">
          <size>
           <width>16777215</width>
@@ -503,7 +464,7 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
       <item>
        <widget class="QLabel" name="section_title">
         <property name="styleSheet">
-         <string notr="true">color: #334155; font-size: 11px; font-weight: 800; letter-spacing: 1px; background: transparent; padding: 18px 28px 10px 28px;</string>
+         <string notr="true">color: #334155; font-size: 11px; font-weight: 800; letter-spacing: 1px; background: transparent; padding: 14px 20px 8px 20px;</string>
         </property>
         <property name="text">
          <string>DÉTAIL DES PRODUITS</string>
@@ -531,7 +492,7 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
          <bool>false</bool>
         </attribute>
         <attribute name="verticalHeaderDefaultSectionSize">
-         <number>46</number>
+         <number>38</number>
         </attribute>
         <column>
          <property name="text">
@@ -572,35 +533,29 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
       </item>
       <item>
        <widget class="QFrame" name="total_box">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>60</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
         <layout class="QHBoxLayout" name="total_layout">
          <property name="spacing">
-          <number>30</number>
+          <number>20</number>
          </property>
          <property name="leftMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>14</number>
+          <number>10</number>
          </property>
          <item>
           <widget class="QLabel" name="val_nb_articles">
            <property name="styleSheet">
-            <string notr="true">color: #1e40af; font-size: 12px; font-weight: 700; background: transparent;</string>
+            <string notr="true">color: #1e40af; font-size: 11px; font-weight: 700; background: transparent;</string>
            </property>
            <property name="text">
             <string>0 article(s)</string>
@@ -610,7 +565,7 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
          <item>
           <widget class="QLabel" name="val_nb_unites">
            <property name="styleSheet">
-            <string notr="true">color: #1e40af; font-size: 12px; font-weight: 700; background: transparent;</string>
+            <string notr="true">color: #1e40af; font-size: 11px; font-weight: 700; background: transparent;</string>
            </property>
            <property name="text">
             <string>0 unité(s)</string>
@@ -657,33 +612,27 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
         </property>
         <layout class="QHBoxLayout" name="notes_layout">
          <property name="spacing">
-          <number>10</number>
+          <number>8</number>
          </property>
          <property name="leftMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>12</number>
+          <number>10</number>
          </property>
          <item>
           <widget class="QLabel" name="notes_icon">
-           <property name="minimumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/info.svg</pixmap>
@@ -716,33 +665,27 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
         </property>
         <layout class="QHBoxLayout" name="motif_layout">
          <property name="spacing">
-          <number>10</number>
+          <number>8</number>
          </property>
          <property name="leftMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>12</number>
+          <number>10</number>
          </property>
          <item>
           <widget class="QLabel" name="motif_icon">
-           <property name="minimumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/alert-circle.svg</pixmap>
@@ -770,36 +713,24 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
    </item>
    <item>
     <widget class="QFrame" name="footer_frame">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>80</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>80</height>
-      </size>
-     </property>
      <property name="frameShape">
       <enum>QFrame::Shape::NoFrame</enum>
      </property>
      <layout class="QHBoxLayout" name="footer_layout">
       <property name="spacing">
-       <number>10</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
       </property>
       <property name="topMargin">
-       <number>0</number>
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
       </property>
       <property name="bottomMargin">
-       <number>0</number>
+       <number>10</number>
       </property>
       <item>
        <widget class="QPushButton" name="btn_cancel_blf">
@@ -815,8 +746,8 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
         </property>
         <property name="iconSize">
          <size>
-          <width>16</width>
-          <height>16</height>
+          <width>14</width>
+          <height>14</height>
          </size>
         </property>
        </widget>
@@ -848,8 +779,8 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
         </property>
         <property name="iconSize">
          <size>
-          <width>16</width>
-          <height>16</height>
+          <width>14</width>
+          <height>14</height>
          </size>
         </property>
        </widget>

@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_mainZDlrMm.ui'
+## Form generated from reading UI file 'Interface_mainhdPsPd.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -30,848 +30,657 @@ class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         if not MainWindow.objectName():
             MainWindow.setObjectName(u"MainWindow")
-        MainWindow.setWindowModality(Qt.WindowModality.WindowModal)
-        MainWindow.resize(1240, 926)
-        MainWindow.setMinimumSize(QSize(1100, 700))
+        MainWindow.resize(790, 696)
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/1758107223736.jpg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         MainWindow.setWindowIcon(icon)
         MainWindow.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
         MainWindow.setAutoFillBackground(False)
-        MainWindow.setStyleSheet(u"/*\n"
-"                ==================================================================\n"
-"                NOVA PHARMA \u2014 DESIGN SYSTEM v2\n"
-"                ------------------------------------------------------------------\n"
-"                Palette\n"
-"                Fond app : #eef2f7 -> #f7f9fc (d\u00e9grad\u00e9 tr\u00e8s l\u00e9ger)\n"
-"                Cartes : #ffffff / bordure #e6ebf2\n"
-"                Primaire : #2563eb (hover #1d4ed8, pressed #1e40af)\n"
-"                Sidebar : #0b1220 -> #111c33 (navy profond)\n"
-"                Texte : #0f172a / #475569 / #94a3b8\n"
-"                Succ\u00e8s #16a34a \u00b7 Danger #dc2626 \u00b7 Warning #d97706\n"
-"                Rayons : cartes 18px \u00b7 contr\u00f4les 10-12px \u00b7 boutons nav 12px\n"
-"                ================================================================== */\n"
+        MainWindow.setStyleSheet(u"QMainWindow {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.35, y2:1,\n"
+"        stop:0 #eef2f7, stop:1 #f8fafc);\n"
+"}\n"
 "\n"
-"                /* ---------------------------- BASE ---------------------------- */\n"
-"                QMainWindow {\n"
-"                backgrou"
-                        "nd-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.35, y2:1,\n"
-"                stop:0 #eef2f7, stop:1 #f8fafc);\n"
-"                }\n"
+"QWidget {\n"
+"    background-color: #f8fafc;\n"
+"    color: #0f172a;\n"
+"    font-family: \"Segoe UI\", \"Inter\", \"Roboto\",\n"
+"        \"Helvetica Neue\", sans-serif;\n"
+"    font-size: 12px;\n"
+"    outline: none;\n"
+"    selection-background-color: #bfdbfe;\n"
+"    selection-color: #0f172a;\n"
+"}\n"
 "\n"
-"                QWidget {\n"
-"                background-color: #f8fafc;\n"
-"                color: #0f172a;\n"
-"                font-family: \"Segoe UI\", \"Inter\", \"Roboto\",\n"
-"                \"Helvetica Neue\", sans-serif;\n"
-"                font-size: 13px;\n"
-"                outline: none;\n"
-"                selection-background-color: #bfdbfe;\n"
-"                selection-color: #0f172a;\n"
-"                }\n"
+"#centralwidget { background-color: transparent; }\n"
 "\n"
-"                #centralwidget { background-color: transparent; }\n"
+"QToolTip {\n"
+"    background-color: #0f172a;\n"
+"    color: #f8fafc;\n"
+"    border: 1px solid #334155;\n"
+"    border-radius: 6px;\n"
+"    padding: 4px 8px;\n"
+"    font-size: 11px;\n"
+"}\n"
 "\n"
-"                QToolTip {\n"
-"                background-color: #0f172a;\n"
-"                color: #f8fafc;\n"
-"                border: 1px solid #334155;\n"
-"                border-radius: 6px;\n"
-"                padding: 6px 10px;\n"
-"                font-size: 12px;\n"
-"                }\n"
+"QLabel { background-color: transparent; border: none; }\n"
 "\n"
-"                QLabel { background-color: transparent; bord"
-                        "er: none; }\n"
+"QFrame[frameShape=\"4\"], QFrame[frameShape=\"5\"] {\n"
+"    color: #e2e8f0;\n"
+"    background-color: #e2e8f0;\n"
+"    max-width: 1px;\n"
+"    max-height: 1px;\n"
+"}\n"
 "\n"
-"                /* S\u00e9parateurs (QLine) */\n"
-"                QFrame[frameShape=\"4\"], QFrame[frameShape=\"5\"] {\n"
-"                color: #e2e8f0;\n"
-"                background-color: #e2e8f0;\n"
-"                max-width: 1px;\n"
-"                max-height: 1px;\n"
-"                }\n"
+"/* ------------------------- BARRE LAT\u00c9RALE ---------"
+                        "---------------- */\n"
+"#frm_nav {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.6, y2:1,\n"
+"        stop:0 #0b1220, stop:1 #16233d);\n"
+"    border: none;\n"
+"    border-right: 1px solid rgba(255, 255, 255, 18);\n"
+"}\n"
+"#frm_nav > QWidget { background-color: transparent; }\n"
+"#frm_nav QLabel { background-color: transparent; color: #e2e8f0; }\n"
+"#frm_nav QFrame { background-color: transparent; border: none; }\n"
 "\n"
-"                /* ------------------------- BARRE LAT\u00c9RALE ------------------------- */\n"
-"                #frm_nav {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.6, y2:1,\n"
-"                stop:0 #0b1220, stop:1 #16233d);\n"
-"                border: none;\n"
-"                border-right: 1px solid rgba(255, 255, 255, 18);\n"
-"                }\n"
-"                #frm_nav > QWidget { background-color: transparent; }\n"
-"                #frm_nav QLabel { background-color: transparent; color: #e2e8f0; }\n"
-"                #frm_nav QFrame { background-color: transparent; border: none; }\n"
+"#frame_2 { background-color: transparent; border: none; }\n"
 "\n"
-"                /* Logo */\n"
-"                "
-                        "#frame_2 { background-color: transparent; border: none; }\n"
+"#label {\n"
+"    background-color: transparent;\n"
+"    color: #f8fafc;\n"
+"    font-size: 13px;\n"
+"    font-weight: 700;\n"
+"}\n"
 "\n"
-"                #label {\n"
-"                background-color: transparent;\n"
-"                color: #f8fafc;\n"
-"                font-size: 15px;\n"
-"                font-weight: 700;\n"
-"                }\n"
+"#lbl_nav_section {\n"
+"    background-color: transparent;\n"
+"    color: #64748b;\n"
+"    font-size: 9px;\n"
+"    font-weight: 700;\n"
+"    letter-spacing: 2px;\n"
+"    padding-left: 10px;\n"
+"    padding-bottom: 2px;\n"
+"}\n"
 "\n"
-"                /* Caption de section */\n"
-"                #lbl_nav_section {\n"
-"                background-color: transparent;\n"
-"                color: #64748b;\n"
-"                font-size: 10px;\n"
-"                font-weight: 700;\n"
-"                letter-spacing: 2px;\n"
-"                padding-left: 14px;\n"
-"                padding-bottom: 2px;\n"
-"                }\n"
+"#frm_nav QPushButton {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"    border-radius: 10px;\n"
+"    min-height: 18"
+                        "px;\n"
+"    padding: 8px 10px;\n"
+"    margin: 1px 0px;\n"
+"    color: #cbd5e1;\n"
+"    font-size: 12px;\n"
+"    font-weight: 600;\n"
+"    text-align: left;\n"
+"}\n"
+"#frm_nav QPushButton:hover {\n"
+"    background-color: rgba(255, 255, 255, 20);\n"
+"    color: #ffffff;\n"
+"}\n"
+"#frm_nav QPushButton:pressed { background-color: rgba(255, 255, 255, 32); }\n"
+"#frm_nav QPushButton:checked {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
+"        stop:0 #2563eb, stop:1 #3b82f6);\n"
+"    color: #ffffff;\n"
+"    border-left: 3px solid #bfdbfe;\n"
+"    padding-left: 8px;\n"
+"}\n"
+"#frm_nav QPushButton:checked:hover {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
+"        stop:0 #1d4ed8, stop:1 #2f74e8);\n"
+"}\n"
+"#frm_nav QPushButton:disabled { color: #475569; }\n"
 "\n"
-"                /* Boutons de navigation */\n"
-"                #frm_nav QPushButton {\n"
-"                background-color: transparent;\n"
-"                border: none;\n"
-"                border-radius: 12px;\n"
-"                min-height: 22px;\n"
-"                padding: 11px 14px;\n"
-"                margin: 2px 0px;\n"
-"             "
-                        "   color: #cbd5e1;\n"
-"                font-size: 13px;\n"
-"                font-weight: 600;\n"
-"                text-align: left;\n"
-"                }\n"
-"                #frm_nav QPushButton:hover {\n"
-"                background-color: rgba(255, 255, 255, 20);\n"
-"                color: #ffffff;\n"
-"                }\n"
-"                #frm_nav QPushButton:pressed { background-color: rgba(255, 255, 255, 32); }\n"
-"                #frm_nav QPushButton:checked {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
-"                stop:0 #2563eb, stop:1 #3b82f6);\n"
-"                color: #ffffff;\n"
-"                border-left: 4px solid #bfdbfe;\n"
-"                padding-left: 10px;\n"
-"                }\n"
-"                #frm_nav QPushButton:checked:hover {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
-"                stop:0 #1d4ed8, stop:1 #2f74e8);\n"
-"                }\n"
-"                #frm_nav QPushButto"
-                        "n:disabled { color: #475569; }\n"
+"#frame_3 {\n"
+"    background-color: rgba(255, 255, 255, 14);\n"
+"    border: 1px solid rgba(255, 255, 255, 22);\n"
+"    border-radius: 12px;\n"
+"    margin: 4px 0px;\n"
+"    paddi"
+                        "ng: 2px;\n"
+"}\n"
+"#label_26 { background-color: transparent; color: #f1f5f9; }\n"
 "\n"
-"                /* Carte profil utilisateur */\n"
-"                #frame_3 {\n"
-"                background-color: rgba(255, 255, 255, 14);\n"
-"                border: 1px solid rgba(255, 255, 255, 22);\n"
-"                border-radius: 16px;\n"
-"                margin: 6px 0px;\n"
-"                padding: 4px;\n"
-"                }\n"
-"                #label_26 { background-color: transparent; color: #f1f5f9; }\n"
+"/* ---------------------------- HEADER ---------------------------- */\n"
+"#frame_4 {\n"
+"    background-color: rgba(255, 255, 255, 245);\n"
+"    border: none;\n"
+"    border-bottom: 1px solid #e6ebf2;\n"
+"    border-radius: 0px;\n"
+"    padding: 2px;\n"
+"}\n"
 "\n"
-"                /* ---------------------------- HEADER ---------------------------- */\n"
-"                #frame_4 {\n"
-"                background-color: rgba(255, 255, 255, 245);\n"
-"                border: none;\n"
-"                border-bottom: 1px solid #e6ebf2;\n"
-"                border-radius: 0px;\n"
-"                padding: 4px;\n"
-"                }\n"
+"#lbl_titre_change {\n"
+"    background-color: transparent;\n"
+"    font-size: 17px;\n"
+"    font-weight: 800;\n"
+"    color: #0f172a;\n"
+"    letter-spacing: -0.2px;\n"
+"}\n"
 "\n"
-"                #lbl_titre_change {\n"
-"                background-color: transparent;\n"
-"                font-size: 21px;\n"
-"                font-weight: 800;\n"
-"                "
-                        "color: #0f172a;\n"
-"                letter-spacing: -0.2px;\n"
-"                }\n"
+"#lbl_temps { background-color: transparent; color: #64748b; }\n"
 "\n"
-"                #lbl_temps { background-color: transparent; color: #64748b; }\n"
-"\n"
-"                #edit_recheche_rapide {\n"
-"                background-color: #f1f5f9;\n"
-"                border: 1px solid transparent;\n"
-"                border-radius: 999px;\n"
-"                padding: 9px 18px;\n"
-"                min-height: 20px;\n"
-"                color: #0f172a;\n"
-"                font-size: 13px;\n"
-"                selection-background-color: #bfdbfe;\n"
-"                }\n"
-"                #edit_recheche_rapide:hover { background-color: #e8eef6; }\n"
-"                #edit_recheche_rapide:focus {\n"
-"                background-color: #ffffff;\n"
-"                border: 1px solid #2563eb;\n"
-"                }\n"
-"\n"
-"                /* ---------------------- CONTENUS / SCROLL ---------------------- */\n"
-"                QStackedWidget, QStackedWidget > QWidget, QScrollArea,\n"
-"                QSc"
-                        "rollArea > QWidget > QWidget, #scrollAreaWidgetContents {\n"
-"                background-color: transparent;\n"
-"                border: none;\n"
-"                }\n"
-"                #page, #page_2, #page_3, #page_4, #page_5, #page_6,\n"
-"                #page_7, #page_8, #page_9, #page_10, #page_11, #page_12 {\n"
-"                background-color: transparent;\n"
-"                }\n"
-"\n"
-"                /* --------------------------- BOUTONS --------------------------- */\n"
-"                QPushButton {\n"
-"                background-color: #ffffff;\n"
-"                color: #334155;\n"
-"                border: 1px solid #dbe3ec;\n"
-"                border-radius: 12px;\n"
-"                padding: 10px 18px;\n"
-"                min-height: 20px;\n"
-"                font-size: 13px;\n"
-"                font-weight: 600;\n"
-"                }\n"
-"                QPushButton:hover { background-color: #f8fafc; border-color: #c3cedd; color:\n"
-"                #0f172a; }\n"
-"                QPushButton:pr"
-                        "essed { background-color: #eef2f7; }\n"
-"                QPushButton:disabled { background-color: #f1f5f9; color: #a3aec0; border-color:\n"
-"                #e6ebf2; }\n"
-"                QPushButton:checked { background-color: #eff6ff; border-color: #93c5fd; color:\n"
-"                #1d4ed8; }\n"
-"\n"
-"                /* Primaire (bleu) */\n"
-"                #btn_nouvelle_vente, #btn_ajouter_produit, #btn_ajouter_caissier,\n"
-"                #btn_add_produit_for_facture, #btn_recheche_person_facture,\n"
-"                #btn_blf_new_order, #switch_btn, #btn_generer_pdf, #btn_sauvegarder_imprimer {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #3b82f6, stop:1 #2563eb);\n"
-"                color: #ffffff;\n"
-"                border: 1px solid #1d4ed8;\n"
-"                border-radius: 12px;\n"
-"                padding: 11px 20px;\n"
-"                font-weight: 700;\n"
-"                }\n"
-"                #btn_nouvelle_vente:hover, #"
-                        "btn_ajouter_produit:hover, #btn_ajouter_caissier:hover,\n"
-"                #btn_add_produit_for_facture:hover, #btn_recheche_person_facture:hover,\n"
-"                #btn_blf_new_order:hover, #switch_btn:hover, #btn_generer_pdf:hover,\n"
-"                #btn_sauvegarder_imprimer:hover {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #2f74e8, stop:1 #1d4ed8);\n"
-"                border-color: #1e40af;\n"
-"                color: #ffffff;\n"
-"                }\n"
-"                #btn_nouvelle_vente:pressed, #btn_ajouter_produit:pressed,\n"
-"                #btn_ajouter_caissier:pressed,\n"
-"                #btn_add_produit_for_facture:pressed, #btn_recheche_person_facture:pressed,\n"
-"                #btn_blf_new_order:pressed, #switch_btn:pressed, #btn_generer_pdf:pressed,\n"
-"                #btn_sauvegarder_imprimer:pressed {\n"
-"                background-color: #1e40af;\n"
-"                border-color: #1e3a8a;\n"
-"                pad"
-                        "ding-top: 12px;\n"
-"                }\n"
-"\n"
-"                /* Bouton blanc sur le hero (gradient) */\n"
-"                #frame_5 #btn_nouvelle_vente {\n"
-"                background-color: #ffffff;\n"
-"                color: #1d4ed8;\n"
-"                border: 1px solid #ffffff;\n"
-"                font-weight: 800;\n"
-"                }\n"
-"                #frame_5 #btn_nouvelle_vente:hover { background-color: #eff6ff; border-color:\n"
-"                #eff6ff; }\n"
-"                #frame_5 #btn_nouvelle_vente:pressed { background-color: #dbeafe; padding-top: 11px;\n"
-"                }\n"
-"\n"
-"                #frame_5 #btn_voir_inventaire {\n"
-"                background-color: rgba(255, 255, 255, 38);\n"
-"                color: #ffffff;\n"
-"                border: 1px solid rgba(255, 255, 255, 120);\n"
-"                font-weight: 700;\n"
-"                }\n"
-"                #frame_5 #btn_voir_inventaire:hover {\n"
-"                background-color: rgba(255, 255, 255, 66);\n"
-"                bo"
-                        "rder-color: rgba(255, 255, 255, 180);\n"
-"                color: #ffffff;\n"
-"                }\n"
-"                #frame_5 #btn_voir_inventaire:pressed { background-color: rgba(255, 255, 255, 90); }\n"
-"                /* Succ\u00e8s (vert) */\n"
-"                #btn_register_new_client {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #22c55e, stop:1 #16a34a);\n"
-"                color: #ffffff;\n"
-"                border: 1px solid #15803d;\n"
-"                border-radius: 12px;\n"
-"                padding: 11px 20px;\n"
-"                font-weight: 700;\n"
-"                }\n"
-"                #btn_register_new_client:hover {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #16a34a, stop:1 #15803d);\n"
-"                color: #ffffff;\n"
-"                }\n"
-"                #btn_register_new_client:pressed { background-color: #166534; padding-top: 12px; }\n"
-"\n"
+"#edit_recheche_rapide {\n"
+"    background-color: #f1f5f9;\n"
+"    border: 1px solid transparent;\n"
+"    border-radius: 999px;\n"
+"    padding: 6px 14px;\n"
+"    min-height: 16px;\n"
+"    color: #0f172a;\n"
+"    font-size: 12px;\n"
+"    selection-background-color: #bfdbfe;\n"
+"}\n"
+"#edit_recheche_rapide:hover { background-color: #e8eef6; }\n"
+"#edit_recheche_rapide:focus {\n"
+"    background-color: #ffffff;\n"
 ""
-                        "                /* Avertissement (jaune) */\n"
-"                #btn_modifier_stock {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #facc15, stop:1 #eab308);\n"
-"                color: #422006;\n"
-"                border: 1px solid #ca8a04;\n"
-"                }\n"
-"                #btn_modifier_stock:hover {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #eab308, stop:1 #ca8a04);\n"
-"                color: #422006;\n"
-"                }\n"
-"                #btn_modifier_stock:pressed { background-color: #ca8a04; }\n"
+                        "    border: 1px solid #2563eb;\n"
+"}\n"
 "\n"
-"                /* Danger (rouge doux) */\n"
-"                #btn_voir_rupture_produit {\n"
-"                background-color: #ffffff;\n"
-"                color: #dc2626;\n"
-"                border: 1px solid #fecaca;\n"
-"                }\n"
-"                #btn_voir_rupture_produit:hover { background-color: #fef2f2; border-color: #fca5a5;\n"
-"    "
-                        "            color: #b91c1c; }\n"
-"                #btn_voir_rupture_produit:pressed { background-color: #fee2e2; }\n"
+"/* ---------------------- CONTENUS / SCROLL ---------------------- */\n"
+"QStackedWidget, QStackedWidget > QWidget, QScrollArea,\n"
+"QScrollArea > QWidget > QWidget, #scrollAreaWidgetContents {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"}\n"
+"#page, #page_2, #page_3, #page_4, #page_5, #page_6,\n"
+"#page_7, #page_8, #page_9, #page_10, #page_11, #page_12,\n"
+"#page_13, #page_alertes, #page_surveillance {\n"
+"    background-color: transparent;\n"
+"}\n"
 "\n"
-"                /* Secondaire / ghost */\n"
-"                #btn_voir_inventaire, #btn_voir_tout_produit, #btn_generer_csv,\n"
-"                #btn_blf_new_supplier {\n"
-"                background-color: #ffffff;\n"
-"                color: #475569;\n"
-"                border: 1px solid #dbe3ec;\n"
-"                }\n"
-"                #btn_voir_tout_produit:hover, #btn_generer_csv:hover, #btn_blf_new_supplier:hover {\n"
-"                background-color: #f8fafc;\n"
-"                border-color: #c3cedd;\n"
-"                color: #0f172a;\n"
-"                }\n"
+"/* --------------------------- BOUTONS --------------------------- */\n"
+"QPushButton {\n"
+"    background-color: #ffffff;\n"
+"    color: #334155;\n"
+"    border: 1px solid #dbe3ec;\n"
+"    border-radius: 10px;\n"
+"    padding: 7px 14px;\n"
+"    min-height: 16px;\n"
+"    font-size: 12px;\n"
+"    font-weight: 600;\n"
+"}\n"
+"QPushButton:hover { background-color: #f8fafc; border-color: #c3cedd; color: #0f172a; }\n"
+"QPushButton:pressed { background-color: #eef2f7; }\n"
+"QPushButton:disabled { ba"
+                        "ckground-color: #f1f5f9; color: #a3aec0; border-color: #e6ebf2; }\n"
+"QPushButton:checked { background-color: #eff6ff; border-color: #93c5fd; color: #1d4ed8; }\n"
 "\n"
-"                /* Lien texte (Annuler la saisie) */\n"
-"                #btn_clear_table_facture {\n"
-"                background-color: transparent;\n"
-"                border: none;\n"
-"                color: #94a3b8;\n"
-"                font-weight: 600;\n"
-"                padding: 6px;\n"
-"                }\n"
+"#btn_nouvelle_vente, #btn_ajouter_produit, #btn_ajouter_caissier,\n"
+"#btn_add_produit_for_facture, #btn_recheche_person_facture,\n"
+"#btn_blf_new_order, #switch_btn, #btn_generer_pdf, #btn_sauvegarder_imprimer {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #3b82f6, stop:1 #2563eb);\n"
+"    color: #ffffff;\n"
+"    border: 1px solid #1d4ed8;\n"
+"    border-radius: 10px;\n"
+"    padding: 8px 16px;\n"
+"    font-weight: 700;\n"
+"}\n"
+"#btn_nouvelle_vente:hover, #btn_ajouter_produit:hover, #btn_ajouter_caissier:hover,\n"
+"#btn_add_produit_for_facture:hover, #btn_recheche_person_facture:hover,\n"
+"#btn_blf_new_order:hover, #switch_btn:hover, #btn_generer_pdf:hover,\n"
+"#btn_sauvegarder_imprimer:hover {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #"
+                        "2f74e8, stop:1 #1d4ed8);\n"
+"    border-color: #1e40af;\n"
+"    color: #ffffff;\n"
+"}\n"
+"\n"
+"#frame_5 #btn_nouvelle_vente {\n"
+"    background-color: #ffffff;\n"
+"    color: #1d4ed8;\n"
+"    border: 1px solid #ffffff;\n"
+"    font-weight: 800;\n"
+"}\n"
+"#frame_5 #btn_nouvelle_vente:hover { background-color: #eff6ff; border-color: #eff6ff; }\n"
+"\n"
+"#frame_5 #btn_voir_inventaire {\n"
+"    background-color: rgba(255, 255, 255, 38);\n"
+"    color: #ffffff;\n"
+"    border: 1px solid rgba(255, 255, 255, 120);\n"
+"    font-weight: 700;\n"
+"}\n"
+"#frame_5 #btn_voir_inventaire:hover {\n"
+"    background-color: rgba(255, 255, 255, 66);\n"
+"    border-color: rgba(255, 255, 255, 180);\n"
+"    color: #ffffff;\n"
+"}\n"
+"\n"
+"#btn_register_new_client {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #22c55e, stop:1 #16a34a);\n"
+"    color: #ffffff;\n"
+"    border: 1px solid #15803d;\n"
+"    border-radius: 10px;\n"
+"    padding: 8px 16px;\n"
+"    font-weight: 700;\n"
+"}\n"
 ""
-                        "                #btn_clear_table_facture:hover { color: #2563eb; background-color: transparent;\n"
-"                border: none; }\n"
+                        "#btn_register_new_client:hover {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #16a34a, stop:1 #15803d);\n"
+"    color: #ffffff;\n"
+"}\n"
 "\n"
-"                /* Impression (sombre) */\n"
-"                #btn_print_facture {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #1e293b, stop:1 #0f172a);\n"
-"                color: #ffffff;\n"
-"                border: 1px solid #0b1220;\n"
-"                border-radius: 12px;\n"
-"                padding: 12px 18px;\n"
-"                font-weight: 700;\n"
-"                }\n"
-"                #btn_print_facture:hover {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
-"                stop:0 #334155, stop:1 #1e293b);\n"
-"                color: #ffffff;\n"
-"                }\n"
-"                #btn_print_facture:pressed { background-color: #0b1220; }\n"
+"#btn_modifier_stock {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #facc15, stop:1 #eab308);\n"
+"    color: #422006;\n"
+"    border: 1px solid #ca8a04;\n"
+"}\n"
+"#btn_modifier_stock:hover {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #eab308, stop:1 #ca8a04);\n"
+"}\n"
 "\n"
-"                /* --------------------------- CHAMPS --------------------------- */\n"
-"          "
-                        "      QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit,\n"
-"                QPlainTextEdit {\n"
-"                background-color: #ffffff;\n"
-"                border: 1px solid #dbe3ec;\n"
-"                border-radius: 11px;\n"
-"                padding: 8px 12px;\n"
-"                min-height: 20px;\n"
-"                color: #0f172a;\n"
-"                selection-background-color: #bfdbfe;\n"
-"                selection-color: #0f172a;\n"
-"                }\n"
-"                QLineEdit:hover, QSpinBox:hover, QDoubleSpinBox:hover, QComboBox:hover,\n"
-"                QDateEdit:hover, QDateTimeEdit:hover { border-color: #b9c6d8; }\n"
-"                QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus,\n"
-"                QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {\n"
-"                border: 1px solid #2563eb;\n"
-"                background-color: #ffffff;\n"
-"                }\n"
-"                QLineEdit:disabled, QS"
-                        "pinBox:disabled, QDoubleSpinBox:disabled, QComboBox:disabled {\n"
-"                background-color: #f1f5f9;\n"
-"                color: #94a3b8;\n"
-"                border-color: #e6ebf2;\n"
-"                }\n"
-"                QLineEdit:read-only, QSpinBox:read-only { background-color: #f8fafc; color: #475569;\n"
-"                }\n"
-"                QLineEdit[readOnly=\"true\"] { background-color: #f8fafc; color: #475569; }\n"
-"                QComboBox::drop-down { border: none; width: 26px; }\n"
-"                QComboBox QAbstractItemView {\n"
-"                background-color: #ffffff;\n"
-"                border: 1px solid #e6ebf2;\n"
-"                border-radius: 10px;\n"
-"                padding: 6px;\n"
-"                selection-background-color: #eff6ff;\n"
-"                selection-color: #1d4ed8;\n"
-"                outline: none;\n"
-"                }\n"
+"#btn_voir_rupture_produit {\n"
+"    background-color: #ffffff;\n"
+"    color: #dc2626;\n"
+"    border: 1px solid #fecaca;\n"
+"}\n"
+"#btn_voir_rupture_produit:hover { background-color: #fef2f2; border-color: #fca5a5; color: #b91c1c; }\n"
 "\n"
-"                QCheckBox, QRadioButton { background-color: transparent; color: #334155; spacing:\n"
-"                8px; }\n"
-"  "
-                        "              QCheckBox::indicator, QRadioButton::indicator {\n"
-"                width: 18px; height: 18px;\n"
-"                border: 1px solid #cbd5e1;\n"
-"                background-color: #ffffff;\n"
-"                border-radius: 5px;\n"
-"                }\n"
-"                QRadioButton::indicator { border-radius: 9px; }\n"
-"                QCheckBox::indicator:hover, QRadioButton::indicator:hover { border-color: #2563eb; }\n"
-"                QCheckBox::indicator:checked, QRadioButton::indicator:checked {\n"
-"                background-color: #2563eb;\n"
-"                border-color: #2563eb;\n"
-"                }\n"
+"#btn_voir_inventaire, #btn_voir_tout_produit, #btn_generer_csv,\n"
+"#btn_blf_new_supplier {\n"
+"    background-color: #ffffff;\n"
+"    color: #475569;\n"
+"    border: 1px solid #dbe3ec;\n"
+"}\n"
+"#btn_voir_t"
+                        "out_produit:hover, #btn_generer_csv:hover, #btn_blf_new_supplier:hover {\n"
+"    background-color: #f8fafc;\n"
+"    border-color: #c3cedd;\n"
+"    color: #0f172a;\n"
+"}\n"
 "\n"
-"                QProgressBar {\n"
-"                background-color: #eef2f7;\n"
-"                border: 1px solid #e6ebf2;\n"
-"                border-radius: 8px;\n"
-"                height: 14px;\n"
-"                text-align: center;\n"
-"                color: #475569;\n"
-"                font-size: 10px;\n"
-"                font-weight: 700;\n"
-"                }\n"
-"      "
-                        "          QProgressBar::chunk {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
-"                stop:0 #3b82f6, stop:1 #2563eb);\n"
-"                border-radius: 7px;\n"
-"                }\n"
+"#btn_clear_table_facture {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"    color: #94a3b8;\n"
+"    font-weight: 600;\n"
+"    padding: 4px;\n"
+"}\n"
+"#btn_clear_table_facture:hover { color: #2563eb; background-color: transparent; border: none; }\n"
 "\n"
-"                QGroupBox {\n"
-"                background-color: #ffffff;\n"
-"                border: 1px solid #e6ebf2;\n"
-"                border-radius: 14px;\n"
-"                margin-top: 14px;\n"
-"                padding-top: 8px;\n"
-"                font-weight: 700;\n"
-"                color: #0f172a;\n"
-"                }\n"
-"                QGroupBox::title { subcontrol-origin: margin; left: 14px; padding: 0px 6px; }\n"
-"                QTabWidget::pane { background-color: #ffffff; border: 1px solid #e6ebf2;\n"
-"                border-radius: 14px; top: -1px; }\n"
-"                QTabBar::tab {\n"
-"                background-color: transparent;\n"
-"                color: #64748b;\n"
-"                padding: 9px 18px;\n"
-"                border: none;\n"
-""
-                        "                border-bottom: 2px solid transparent;\n"
-"                font-weight: 700;\n"
-"                }\n"
-"                QTabBar::tab:hover { color: #2563eb; }\n"
-"                QTabBar::tab:selected { color: #2563eb; border-bottom: 2px solid #2563eb; }\n"
+"#btn_print_facture {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #1e293b, stop:1 #0f172a);\n"
+"    color: #ffffff;\n"
+"    border: 1px solid #0b1220;\n"
+"    border-radius: 10px;\n"
+"    padding: 8px 14px;\n"
+"    font-weight: 700;\n"
+"}\n"
+"#btn_print_facture:hover {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
+"        stop:0 #334155, stop:1 #1e293b);\n"
+"    color: #ffffff;\n"
+"}\n"
 "\n"
-"                /* --------------------------- CARTES --------------------------- */\n"
-"                #frame, #frame_6, #frame_12, #frame_13, #frame_14, #frame_15, #frame_16,\n"
-"                #frame_17, #frame_18, #frame_20, #frame_21, #frame_22, #frame_11,\n"
-"                #frame_blf_header, #frame_blf_table,\n"
-"                #frame_blf_stat1, #frame_blf_stat2, #frame_blf_stat3,\n"
-"                #frame_7, #frame_8, #frame_9, #frame_10 {\n"
-"                background-color: #ffffff;\n"
-"                border: 1px solid #e6ebf2;\n"
-"                border-radius: 18px;\n"
-"                }\n"
+"/* --------------------------- CHAMPS --------------------------- */\n"
+"QLineEdit, QSpi"
+                        "nBox, QDoubleSpinBox, QComboBox, QDateEdit, QDateTimeEdit, QTextEdit,\n"
+"QPlainTextEdit {\n"
+"    background-color: #ffffff;\n"
+"    border: 1px solid #dbe3ec;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px 9px;\n"
+"    min-height: 16px;\n"
+"    color: #0f172a;\n"
+"    selection-background-color: #bfdbfe;\n"
+"    selection-color: #0f172a;\n"
+"}\n"
+"QLineEdit:hover, QSpinBox:hover, QDoubleSpinBox:hover, QComboBox:hover,\n"
+"QDateEdit:hover, QDateTimeEdit:hover { border-color: #b9c6d8; }\n"
+"QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus,\n"
+"QDateEdit:focus, QDateTimeEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {\n"
+"    border: 1px solid #2563eb;\n"
+"    background-color: #ffffff;\n"
+"}\n"
+"QLineEdit:disabled, QSpinBox:disabled, QDoubleSpinBox:disabled, QComboBox:disabled {\n"
+"    background-color: #f1f5f9;\n"
+"    color: #94a3b8;\n"
+"    border-color: #e6ebf2;\n"
+"}\n"
+"QLineEdit:read-only, QSpinBox:read-only { background-color: #f8fafc; color: #475569; }\n"
+"QLineEdit[readOnl"
+                        "y=\"true\"] { background-color: #f8fafc; color: #475569; }\n"
+"QComboBox::drop-down { border: none; width: 22px; }\n"
+"QComboBox QAbstractItemView {\n"
+"    background-color: #ffffff;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 8px;\n"
+"    padding: 4px;\n"
+"    selection-background-color: #eff6ff;\n"
+"    selection-color: #1d4ed8;\n"
+"    outline: none;\n"
+"}\n"
 "\n"
-"                /* Conteneurs transparents (ne pas cartonner) */\n"
-"                #frame_17, #frame_14, #frame_6, #frame_"
-                        "blf_stats {\n"
-"                background-color: transparent;\n"
-"                border: none;\n"
-"                }\n"
+"QCheckBox, QRadioButton { background-color: transparent; color: #334155; spacing: 6px; }\n"
+"QCheckBox::indicator, QRadioButton::indicator {\n"
+"    width: 15px; height: 15px;\n"
+"    border: 1px solid #cbd5e1;\n"
+"    background-color: #ffffff;\n"
+"    border-radius: 4px;\n"
+"}\n"
+"QRadioButton::indicator { border-radius: 8px; }\n"
+"QCheckBox::indicator:hover, QRadioButton::indicator:hover { border-color: #2563eb; }\n"
+"QCheckBox::indicator:checked, QRadioButton::indicator:checked {\n"
+"    background-color: #2563eb;\n"
+"    border-color: #2563eb;\n"
+"}\n"
 "\n"
-"                /* Cartes de statistiques \u2014 effet de survol */\n"
-"                #frame_7, #frame_8, #frame_9, #frame_10 { border-radius: 20px; }\n"
-"                #frame_7:hover, #frame_8:hover, #frame_9:hover, #frame_10:hover {\n"
-"                border: 1px solid #bfdbfe;\n"
-"                background-color: #fdfeff;\n"
-"                }\n"
+"QProgressBar {\n"
+"    background-color: #eef2f7;\n"
+"    border: 1px"
+                        " solid #e6ebf2;\n"
+"    border-radius: 6px;\n"
+"    height: 10px;\n"
+"    text-align: center;\n"
+"    color: #475569;\n"
+"    font-size: 9px;\n"
+"    font-weight: 700;\n"
+"}\n"
+"QProgressBar::chunk {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0,\n"
+"        stop:0 #3b82f6, stop:1 #2563eb);\n"
+"    border-radius: 5px;\n"
+"}\n"
 "\n"
-"                /* Pastilles d'ic\u00f4nes des cartes */\n"
-"                #label_9, #label_12, #label_15, #label_18 {\n"
-"                background-color: #eff6ff;\n"
-"                border: 1px solid #dbeafe;\n"
-"                border-radius: 16px;\n"
-"                padding: 10px;\n"
-"                }\n"
-"                #frame_9 #label_15 { background-color: #fef2f2; border: 1px solid #fee2e2; }\n"
+"QGroupBox {\n"
+"    background-color: #ffffff;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 12px;\n"
+"    margin-top: 12px;\n"
+"    padding-top: 6px;\n"
+"    font-weight: 700;\n"
+"    color: #0f172a;\n"
+"}\n"
+"QGroupBox::title { subcontrol-origin: margin; left: 12px; padding: 0px 6px; }\n"
+"QTabWidget::pane { background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 12px; top: -1px; }\n"
+"QTabBar::tab {\n"
+"    background-color: transparent;\n"
+"    color: #64748b;\n"
+"    padding: 7px 14px;\n"
+"    border: none;\n"
+"    border-bottom: 2px solid transparent;\n"
+"    font-weight: 700;\n"
+"}\n"
+"QTabBar::tab:hover { color: #2563e"
+                        "b; }\n"
+"QTabBar::tab:selected { color: #2563eb; border-bottom: 2px solid #2563eb; }\n"
 "\n"
-"                /* Libell\u00e9s des cartes */\n"
-"                #label_10, #label_13, #label_16, #label_19 {\n"
-""
-                        "                background-color: transparent;\n"
-"                color: #94a3b8;\n"
-"                font-size: 10px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: 1.2px;\n"
-"                }\n"
-"                #label_11, #label_14, #label_17, #label_20 {\n"
-"                background-color: transparent;\n"
-"                color: #0f172a;\n"
-"                font-size: 27px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: -0.5px;\n"
-"                }\n"
-"                #frame_9 #label_17 { color: #dc2626; }\n"
+"/* --------------------------- CARTES --------------------------- */\n"
+"#frame, #frame_6, #frame_12, #frame_13, #frame_14, #frame_15, #frame_16,\n"
+"#frame_17, #frame_18, #frame_20, #frame_21, #frame_22, #frame_11,\n"
+"#frame_blf_header, #frame_blf_table,\n"
+"#frame_blf_stat1, #frame_blf_stat2, #frame_blf_stat3,\n"
+"#frame_7, #frame_8, #frame_9, #frame_10 {\n"
+"    background-color: #ffffff;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 14px;\n"
+"}\n"
 "\n"
-"                /* Hero d'accueil */\n"
-"                #frame_5 {\n"
-"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,\n"
-"                stop:0 #1d4ed8, stop:0.5 #2563eb, stop:1 #4f46e5);\n"
-"                border: 1px solid #1e40af;\n"
-"                border-radius: 24px;\n"
-"                }\n"
-"                #frame_5 QLabel { background-color: transparent; color: #ffffff; }\n"
-"           "
-                        "     #label_5 { background-color: transparent; color: #ffffff; }\n"
+"#frame_17, #frame_14, #frame_6, #frame_blf_stats {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"}\n"
 "\n"
-"                /* Titres de sections / cartes */\n"
-"                #label_4, #label_8, #label_24, #label_37, #label_6, #label_33, #label_34, #label_40\n"
-"                {\n"
-"                background-color: transparent;\n"
-"                color: #0f172a;\n"
-"                font-size: 17px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: -0.2px;\n"
-"                }\n"
-"                #label_6 { font-size: 12px; letter-spacing: 1.6px; color: #475569; }\n"
-"                #lbl_blf_table_title {\n"
-"                background-color: transparent;\n"
-"                color: #0f172a;\n"
-"                font-size: 12px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: 1.4px;\n"
-"                }\n"
+"#frame_7, #frame_8, #frame_9, #frame_10 { border-radius: 16px; }\n"
+"#frame_7:hover, #frame_8:hover, #frame_9:hover, #frame_10:hover {\n"
+"    border: 1px solid #bfdbfe;\n"
+"    background-color: #fdfeff;\n"
+"}\n"
 "\n"
-"                /* Champs de formulaire : libell\u00e9s */\n"
-"                #label_7, #label_21, #label_22, #label_27, #label_31, #label_38, #label_39 {\n"
-"                bac"
-                        "kground-color: transparent;\n"
-"                color: #64748b;\n"
-"                font-size: 11px;\n"
-"                font-weight: 700;\n"
-"                letter-spacing: 0.4px;\n"
-"                padding-bottom: 2px;\n"
-"                }\n"
+"#label_9, #label_12, #label_15, #label_18 {\n"
+"    background-color: #eff6ff;\n"
+"    border: 1px solid #dbe"
+                        "afe;\n"
+"    border-radius: 12px;\n"
+"    padding: 6px;\n"
+"}\n"
+"#frame_9 #label_15 { background-color: #fef2f2; border: 1px solid #fee2e2; }\n"
 "\n"
-"                /* Totaux de la facture */\n"
-"                #label_25, #label_28 { background-color: transparent; color: #0f172a; font-weight:\n"
-"                800; }\n"
-"                #lbl_totale_calc, #lbl_total_nbr_produit {\n"
-"                background-color: transparent;\n"
-"                color: #16a34a;\n"
-"                font-size: 19px;\n"
-"                font-weight: 800;\n"
-"                }\n"
+"#label_10, #label_13, #label_16, #label_19 {\n"
+"    background-color: transparent;\n"
+"    color: #94a3b8;\n"
+"    font-size: 9px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: 1.2px;\n"
+"}\n"
+"#label_11, #label_14, #label_17, #label_20 {\n"
+"    background-color: transparent;\n"
+"    color: #0f172a;\n"
+"    font-size: 22px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: -0.3px;\n"
+"}\n"
+"#frame_9 #label_17 { color: #dc2626; }\n"
 "\n"
-"                /* Num\u00e9ro de facture */\n"
-"                #label_23 { background-color: transparent; color: #0f172a; }\n"
+"#frame_5 {\n"
+"    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,\n"
+"        stop:0 #1d4ed8, stop:0.5 #2563eb, stop:1 #4f46e5);\n"
+"    border: 1px solid #1e40af;\n"
+"    border-radius: 18px;\n"
+"}\n"
+"#frame_5 QLabel { background-color: transparent; color: #ffffff; }\n"
+"#label_5 { background-color: transparent; color: #ffffff; }\n"
 "\n"
-"                /* --------------------------- TABLEAUX --------------------------- */\n"
-"                QTableWidget, QTableView, QTreeWidget, QTreeView, QListWidget, QListView {\n"
-"                backg"
-                        "round-color: #ffffff;\n"
-"                alternate-background-color: #fbfcfe;\n"
-"                border: 1px solid #e6ebf2;\n"
-"                border-radius: 14px;\n"
-"                gridline-color: #f1f5f9;\n"
-"                outline: none;\n"
-"                color: #334155;\n"
-"                }\n"
-"                #frame_17 QTableWidget, #frame_14 QTableWidget,\n"
-"                #frame_blf_table QTableWidget, #frame_20 QTableWidget {\n"
-"                border: none;\n"
-"                border-radius: 0px;\n"
-"                background-color: transparent;\n"
-"                }\n"
+"#label_4, #label_8, #label_24, #label_37, #label_6, #label_"
+                        "33, #label_34, #label_40 {\n"
+"    background-color: transparent;\n"
+"    color: #0f172a;\n"
+"    font-size: 14px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: -0.2px;\n"
+"}\n"
+"#label_6 { font-size: 10px; letter-spacing: 1.6px; color: #475569; }\n"
+"#lbl_blf_table_title {\n"
+"    background-color: transparent;\n"
+"    color: #0f172a;\n"
+"    font-size: 10px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: 1.4px;\n"
+"}\n"
 "\n"
-"                QTableWidget::item, QTableView::item, QTreeWidget::item, QListWidget::item {\n"
-"                padding: 10px 8px;\n"
-"                border: none;\n"
-"                border-bottom: 1px solid #f1f5f9;\n"
-"                color: #334155;\n"
-"                }\n"
-"                QTableWidget::item:hover, QTableView::item:hover,\n"
-"                QTreeWidget::item:hover, QListWidget::item:hover { b"
-                        "ackground-color: #f8fafc; }\n"
-"                QTableWidget::item:selected, QTableView::item:selected,\n"
-"                QTreeWidget::item:selected, QListWidget::item:selected {\n"
-"                background-color: #eff6ff;\n"
-"                color: #1d4ed8;\n"
-"                }\n"
+"#label_7, #label_21, #label_22, #label_27, #label_31, #label_38, #label_39 {\n"
+"    background-color: transparent;\n"
+"    color: #64748b;\n"
+"    font-size: 10px;\n"
+"    font-weight: 700;\n"
+"    letter-spacing: 0.4px;\n"
+"    padding-bottom: 2px;\n"
+"}\n"
 "\n"
-"                QHeaderView { background-color: transparent; border: none; }\n"
-"                QHeaderView::section {\n"
-"                background-color: #f8fafc;\n"
-"                color: #94a3b8;\n"
-"                padding: 12px 10px;\n"
-"                border: none;\n"
-"                border-bottom: 1px solid #e6ebf2;\n"
-"                font-size: 10px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: 1px;\n"
-"                }\n"
-"                QHeaderView::section:first { border-top-left-radius: 14px; }\n"
-"                QHeaderView::section:last { border-top-right-radius: 14px; }\n"
-"                QTableCornerButton::section { background-color: #f8fafc; border: none; }\n"
+"#label_25, #label_28 { background-color: transparent; color: #0f172a; font-weight: 800; }\n"
+"#lbl_totale_calc, #lbl_total_nbr_produit {\n"
+"    background-color: transparent;\n"
+"    color: #16a34a;\n"
+"    font-size: 16px;\n"
+"    font-weight: 800;\n"
+"}\n"
 "\n"
-""
-                        "                /* Liste \u00ab Top M\u00e9dicaments \u00bb */\n"
-"                #listWidget { background-color: transparent; border: none; }\n"
-"                #listWidget::item {\n"
-"                background-color: #f8fafc;\n"
-"                border: 1px solid #eef2f7;\n"
-"                border-radius: 12px;\n"
-"                padding: 12px;\n"
-"                margin: 3px 0px;\n"
-"                color: #334155;\n"
-"                }\n"
-"                #listWidget::item:hover { background-color: #eff6ff; border-color: #dbeafe; color:\n"
-"                #1d4ed8; }\n"
-"                #listWidget::item:selected { background-color: #dbeafe; border-color: #93c5fd;\n"
-"                color: #1e40af; }\n"
+"#label_23 { background-color: transparent; color: #0f1"
+                        "72a; }\n"
 "\n"
-"                /* ------------------------- GRAPHIQUES ------------------------- */\n"
-"                #graphicsView {\n"
-"                background-color: transparent;\n"
-"                border: none;\n"
-"                border-radius: 12px;\n"
-"                }\n"
+"/* --------------------------- TABLEAUX --------------------------- */\n"
+"QTableWidget, QTableView, QTreeWidget, QTreeView, QListWidget, QListView {\n"
+"    background-color: #ffffff;\n"
+"    alternate-background-color: #fbfcfe;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 10px;\n"
+"    gridline-color: #f1f5f9;\n"
+"    outline: none;\n"
+"    color: #334155;\n"
+"}\n"
+"#frame_17 QTableWidget, #frame_14 QTableWidget,\n"
+"#frame_blf_table QTableWidget, #frame_20 QTableWidget {\n"
+"    border: none;\n"
+"    border-radius: 0px;\n"
+"    background-color: transparent;\n"
+"}\n"
 "\n"
-"                /*"
-                        " ------------------------- SCROLLBARS ------------------------- */\n"
-"                QScrollBar:vertical { border: none; background: transparent; width: 10px; margin:\n"
-"                2px; }\n"
-"                QScrollBar::handle:vertical { background: #cbd5e1; min-height: 32px; border-radius:\n"
-"                5px; }\n"
-"                QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
-"                QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px;\n"
-"                background: transparent; border: none; }\n"
-"                QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background:\n"
-"                transparent; }\n"
-"                QScrollBar:horizontal { border: none; background: transparent; height: 10px; margin:\n"
-"                2px; }\n"
-"                QScrollBar::handle:horizontal { background: #cbd5e1; min-width: 32px; border-radius:\n"
-"                5px; }\n"
-"                QScrollBar::handle:horizontal:hover { background"
-                        ": #94a3b8; }\n"
-"                QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0px;\n"
-"                background: transparent; border: none; }\n"
-"                QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal { background:\n"
-"                transparent; }\n"
+"QTableWidget::item, QTableView::item, QTreeWidget::item, QListWidget::item {\n"
+"    padding: 7px 6px;\n"
+"    border: none;\n"
+"    border-bottom: 1px solid #f1f5f9;\n"
+"    color: #334155;\n"
+"}\n"
+"QTableWidget::item:hover, QTableView::item:hover,\n"
+"QTreeWidget::item:hover, QListWidget::item:hover { background-color: #f8fafc; }\n"
+"QTableWidget::item:selected, QTableView::item:selected,\n"
+"QTreeWidget::i"
+                        "tem:selected, QListWidget::item:selected {\n"
+"    background-color: #eff6ff;\n"
+"    color: #1d4ed8;\n"
+"}\n"
 "\n"
-"                /* ------------------------ MENUS / STATUS ------------------------ */\n"
-"                QMenuBar {\n"
-"                background-color: #ffffff;\n"
-"                color: #475569;\n"
-"                border: none;\n"
-"                border-bottom: 1px solid #e6ebf2;\n"
-"                padding: 2px 8px;\n"
-"                font-weight: 600;\n"
-"                }\n"
-"                QMenuBar::item { background-color: transparent; padding: 6px 12px; border-radius:\n"
-"                8px; }\n"
-"                QMenuBar::item:selected { background-color: #eff6ff; color: #1d4ed8; }\n"
-"                QMenu {\n"
-"                background-color: #ffffff;\n"
-"                border:"
-                        " 1px solid #e6ebf2;\n"
-"                border-radius: 12px;\n"
-"                padding: 6px;\n"
-"                }\n"
-"                QMenu::item { padding: 8px 22px; border-radius: 8px; color: #334155; }\n"
-"                QMenu::item:selected { background-color: #eff6ff; color: #1d4ed8; }\n"
-"                QMenu::separator { height: 1px; background-color: #eef2f7; margin: 5px 8px; }\n"
-"                QStatusBar {\n"
-"                background-color: #ffffff;\n"
-"                color: #64748b;\n"
-"                border-top: 1px solid #e6ebf2;\n"
-"                font-size: 11px;\n"
-"                }\n"
-"                QStatusBar::item { border: none; }\n"
+"QHeaderView { background-color: transparent; border: none; }\n"
+"QHeaderView::section {\n"
+"    background-color: #f8fafc;\n"
+"    color: #94a3b8;\n"
+"    padding: 8px 8px;\n"
+"    border: none;\n"
+"    border-bottom: 1px solid #e6ebf2;\n"
+"    font-size: 9px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: 1px;\n"
+"}\n"
+"QHeaderView::section:first { border-top-left-radius: 10px; }\n"
+"QHeaderView::section:last { border-top-right-radius: 10px; }\n"
+"QTableCornerButton::section { background-color: #f8fafc; border: none; }\n"
 "\n"
-"                /* --------------------- PAGE BLF / FOURNISSEURS --------------------- */\n"
-"                #lbl_blf_title { background-color: transparent; color: #0f172a; font-size: 19px;\n"
-"                font-weight: 800; letter-spacing: -0.2px; }\n"
-"                #lbl_blf_subtitle {\n"
-"                background-color: transpar"
-                        "ent;\n"
-"                color: #2563eb;\n"
-"                font-size: 9px;\n"
-"                font-weight: 800;\n"
-"                letter-spacing: 2.4px;\n"
-"                }\n"
-"                #lbl_blf_stat1_label, #lbl_blf_stat2_label, #lbl_blf_stat3_label {\n"
-"                background-color: transparent;\n"
-"                color: #64748b;\n"
-"                font-size: 10px;\n"
-"                font-weight: 700;\n"
-"                letter-spacing: 0.4px;\n"
-"                }\n"
-"                #lbl_blf_stat1_value, #lbl_blf_stat2_value, #lbl_blf_stat3_value {\n"
-"                background-color: transparent;\n"
-"                color: #0f172a;\n"
-"                font-size: 22px;\n"
-"                font-weight: 800;\n"
-"                }\n"
-"                #lbl_blf_stat1_icon { background-color: #dbeafe; color: #1d4ed8; border: 1px solid\n"
-"                #bfdbfe; border-radius: 16px; }\n"
-"                #lbl_blf_stat2_icon { background-color: #dcfce7; color: #15803d; border: 1px solid\n"
-""
-                        "                #bbf7d0; border-radius: 16px; }\n"
-"                #lbl_blf_stat3_icon { background-color: #fee2e2; color: #b91c1c; border: 1px solid\n"
-"                #fecaca; border-radius: 16px; }\n"
+"#listWidget { background-color: transparent; border: none; }\n"
+"#listWidget::item {\n"
+"    background-color: #f8fafc;\n"
+"    border: 1px solid #eef2f7;\n"
+"    border-radius: 10px;\n"
+"    padding: 8px;\n"
+"    margin: 2px 0px;\n"
+"    color: #334155;\n"
+"}\n"
+"#listWidget::item:hover { background-color: #eff6ff; border-color: #dbeafe; color: #1d4ed8; }\n"
+"#listWi"
+                        "dget::item:selected { background-color: #dbeafe; border-color: #93c5fd; color: #1e40af; }\n"
 "\n"
-"                /* Ic\u00f4ne de la page courante (header) */\n"
-"                #lbl_ico_change {\n"
-"                background-color: #eff6ff;\n"
-"                image: url(:/Icon/Icons/home-svgrepo-com3.svg);\n"
-"                border: 1px solid #dbeafe;\n"
-"                border-radius: 13px;\n"
-"                padding: 8px;\n"
-"                }\n"
+"#graphicsView {\n"
+"    background-color: transparent;\n"
+"    border: none;\n"
+"    border-radius: 8px;\n"
+"}\n"
 "\n"
-"                /* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n"
-"                SIDEBAR \u2014 Ic\u00f4nes altern"
-                        "\u00e9es selon l'\u00e9tat\n"
-"                (normal = ic\u00f4ne bleue \u00b7 coch\u00e9/hover = ic\u00f4ne blanche)\n"
-"                \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
+"/* ------------------------- SCROLLBARS ------------------------- */\n"
+"QScrollBar:vertical { border: none; background: transparent; width: 8px; margin: 2px; }\n"
+"QScrollBar::handle:vertical { background: #cbd5e1; min-height: 24px; border-radius: 4px; }\n"
+"QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
+"QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; background: transparent; border: none; }\n"
+"QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }\n"
+"QScrollBar:horizontal { border: none; background: transparent; height: 8px; margin: 2px; }\n"
+"QScrollBar::handle:horizontal { background: #cbd5e1; min-width: 24px; border-radius: 4px; }\n"
+"QScrollBar::handle:horizontal:hover { background: #94a3b8; }\n"
+"QScrollBar::"
+                        "add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0px; background: transparent; border: none; }\n"
+"QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal { background: transparent; }\n"
 "\n"
-"                /* \u2500\u2500 Accueil \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_accueil {\n"
-"                icon: url(:/Icon/Icons/home.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_accueil:hover,\n"
-"                QPushButton#btn_onglet_accueil:checked {\n"
-"                icon: url(:/Icon/Icons/home_white.svg);\n"
-"                }\n"
+"/* ------------------------ MENUS / STATUS ------------------------ */\n"
+"QMenuBar {\n"
+"    background-color: #ffffff;\n"
+"    color: #475569;\n"
+"    border: none;\n"
+"    border-bottom: 1px solid #e6ebf2;\n"
+"    padding: 2px 6px;\n"
+"    font-weight: 600;\n"
+"}\n"
+"QMenuBar::item { background-color: transparent; padding: 4px 10px; border-radius: 6px; }\n"
+"QMenuBar::item:selected { background-color: #eff6ff; color: #1d4ed8; }\n"
+"QMenu {\n"
+"    background-color: #ffffff;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 10px;\n"
+"    padding: 4px;\n"
+"}\n"
+"QMenu::item { padding: 6px 18px; border-radius: 6px; color: #334155; }\n"
+"QMenu::item:selected { background-color: #eff6ff; color: #1d4ed8; }\n"
+"QMenu::separator { height: 1px; background-color: #eef2f7; margin: 4px 6px; }\n"
+"QSt"
+                        "atusBar {\n"
+"    background-color: #ffffff;\n"
+"    color: #64748b;\n"
+"    border-top: 1px solid #e6ebf2;\n"
+"    font-size: 10px;\n"
+"}\n"
+"QStatusBar::item { border: none; }\n"
 "\n"
-"                /* \u2500\u2500 Tableau de bord \u2500\u2500 */\n"
-"                QPushButton#btn_ongle"
-                        "t_tableau_bord {\n"
-"                icon: url(:/Icon/Icons/activity.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_tableau_bord:hover,\n"
-"                QPushButton#btn_onglet_tableau_bord:checked {\n"
-"                icon: url(:/Icon/Icons/activity_white.svg);\n"
-"                }\n"
+"/* --------------------- PAGE BLF / FOURNISSEURS --------------------- */\n"
+"#lbl_blf_title { background-color: transparent; color: #0f172a; font-size: 15px; font-weight: 800; letter-spacing: -0.2px; }\n"
+"#lbl_blf_subtitle {\n"
+"    background-color: transparent;\n"
+"    color: #2563eb;\n"
+"    font-size: 9px;\n"
+"    font-weight: 800;\n"
+"    letter-spacing: 2.4px;\n"
+"}\n"
+"#lbl_blf_stat1_label, #lbl_blf_stat2_label, #lbl_blf_stat3_label {\n"
+"    background-color: transparent;\n"
+"    color: #64748b;\n"
+"    font-size: 10px;\n"
+"    font-weight: 700;\n"
+"    letter-spacing: 0.4px;\n"
+"}\n"
+"#lbl_blf_stat1_value, #lbl_blf_stat2_value, #lbl_blf_stat3_value {\n"
+"    background-color: transparent;\n"
+"    color: #0f172a;\n"
+"    font-size: 18px;\n"
+"    font-weight: 800;\n"
+"}\n"
+"#lbl_blf_stat1_icon { background-color: #dbe"
+                        "afe; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 12px; }\n"
+"#lbl_blf_stat2_icon { background-color: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; border-radius: 12px; }\n"
+"#lbl_blf_stat3_icon { background-color: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 12px; }\n"
 "\n"
-"                /* \u2500\u2500 Articles \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_article {\n"
-"                icon: url(:/Icon/Icons/pill.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_article:hover,\n"
-"                QPushButton#btn_onglet_article:checked {\n"
-"                icon: url(:/Icon/Icons/pill_white.svg);\n"
-"                }\n"
+"#lbl_ico_change {\n"
+"    background-color: #eff6ff;\n"
+"    image: url(:/Icon/Icons/home-svgrepo-com3.svg);\n"
+"    border: 1px solid #dbeafe;\n"
+"    border-radius: 10px;\n"
+"    padding: 6px;\n"
+"}\n"
 "\n"
-"                /* \u2500\u2500 Clients \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_client {\n"
-"                icon: url(:/Icon/Icons/users.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_client:hover,\n"
-"                QPushButton#btn_onglet_client:checked {\n"
-"  "
-                        "              icon: url(:/Icon/Icons/users_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Facturation \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_facturation {\n"
-"                icon: url(:/Icon/Icons/receipt.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_facturation:hover,\n"
-"                QPushButton#btn_onglet_facturation:checked {\n"
-"                icon: url(:/Icon/Icons/receipt_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 BLF \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_blf {\n"
-"                icon: url(:/Icon/Icons/truck.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_blf:hover,\n"
-"                QPushButton#btn_onglet_blf:checked {\n"
-"                icon: url(:/Icon/Icons/truck_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Historique \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_historique {\n"
-"                icon: "
-                        "url(:/Icon/Icons/history.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_historique:hover,\n"
-"                QPushButton#btn_onglet_historique:checked {\n"
-"                icon: url(:/Icon/Icons/history_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Alerte \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_alertes {\n"
-"                icon : url(:/Icon/Icons/alert-triangle.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_alertes:hover,\n"
-"                QPushButton#btn_onglet_alertes:checked {\n"
-"                icon : url(:/Icon/Icons/alert-triangle_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Rapports \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_rapport {\n"
-"                icon: url(:/Icon/Icons/file-text.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_rapport:hover,\n"
-"                QPushButton#btn_onglet_rapport:checked {\n"
-"                icon: u"
-                        "rl(:/Icon/Icons/file-text_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Audit \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_audit {\n"
-"                icon: url(:/Icon/Icons/shield-check.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_audit:hover,\n"
-"                QPushButton#btn_onglet_audit:checked {\n"
-"                icon: url(:/Icon/Icons/shield-check_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Surveillance \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_surveillance {\n"
-"                icon: url(:/Icon/Icons/shield-alert.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_surveillance:hover,\n"
-"                QPushButton#btn_onglet_surveillance:checked {\n"
-"                icon: url(:/Icon/Icons/shield-alert_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Utilisateurs \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_utilisateur {\n"
-""
-                        "                icon: url(:/Icon/Icons/user-check.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_utilisateur:hover,\n"
-"                QPushButton#btn_onglet_utilisateur:checked {\n"
-"                icon: url(:/Icon/Icons/user-check_white.svg);\n"
-"                }\n"
-"\n"
-"                /* \u2500\u2500 Param\u00e8tres \u2500\u2500 */\n"
-"                QPushButton#btn_onglet_parametre {\n"
-"                icon: url(:/Icon/Icons/settings.svg);\n"
-"                }\n"
-"                QPushButton#btn_onglet_parametre:hover,\n"
-"                QPushButton#btn_onglet_parametre:checked {\n"
-"                icon: url(:/Icon/Icons/settings_white.svg);\n"
-"                }")
+"/* \u2500\u2500 Ic\u00f4nes sidebar altern\u00e9es \u2500\u2500 */\n"
+"QPushButton#btn_onglet_accueil { icon: url(:/Icon/Icons/home.svg); }\n"
+"QPushButton#btn_onglet_accueil:hover, QPushButton#btn_onglet_accueil:checked { icon: url(:/Icon/Icons/home_white.svg); }\n"
+"QPushButton#btn_onglet_tableau_bord { icon: url(:/Icon/Icons/activity.svg); }\n"
+"QPushButton#btn_onglet_tableau_bord:hover, QPushButton#btn_onglet_tableau_bord:checked { icon: url(:/Icon/Icons/activity_white.svg); }\n"
+"QPushBu"
+                        "tton#btn_onglet_article { icon: url(:/Icon/Icons/pill.svg); }\n"
+"QPushButton#btn_onglet_article:hover, QPushButton#btn_onglet_article:checked { icon: url(:/Icon/Icons/pill_white.svg); }\n"
+"QPushButton#btn_onglet_client { icon: url(:/Icon/Icons/users.svg); }\n"
+"QPushButton#btn_onglet_client:hover, QPushButton#btn_onglet_client:checked { icon: url(:/Icon/Icons/users_white.svg); }\n"
+"QPushButton#btn_onglet_facturation { icon: url(:/Icon/Icons/receipt.svg); }\n"
+"QPushButton#btn_onglet_facturation:hover, QPushButton#btn_onglet_facturation:checked { icon: url(:/Icon/Icons/receipt_white.svg); }\n"
+"QPushButton#btn_onglet_blf { icon: url(:/Icon/Icons/truck.svg); }\n"
+"QPushButton#btn_onglet_blf:hover, QPushButton#btn_onglet_blf:checked { icon: url(:/Icon/Icons/truck_white.svg); }\n"
+"QPushButton#btn_onglet_historique { icon: url(:/Icon/Icons/history.svg); }\n"
+"QPushButton#btn_onglet_historique:hover, QPushButton#btn_onglet_historique:checked { icon: url(:/Icon/Icons/history_white.svg); }\n"
+"QPushButton#btn_ongl"
+                        "et_alertes { icon: url(:/Icon/Icons/alert-triangle.svg); }\n"
+"QPushButton#btn_onglet_alertes:hover, QPushButton#btn_onglet_alertes:checked { icon: url(:/Icon/Icons/alert-triangle_white.svg); }\n"
+"QPushButton#btn_onglet_rapport { icon: url(:/Icon/Icons/file-text.svg); }\n"
+"QPushButton#btn_onglet_rapport:hover, QPushButton#btn_onglet_rapport:checked { icon: url(:/Icon/Icons/file-text_white.svg); }\n"
+"QPushButton#btn_onglet_audit { icon: url(:/Icon/Icons/shield-check.svg); }\n"
+"QPushButton#btn_onglet_audit:hover, QPushButton#btn_onglet_audit:checked { icon: url(:/Icon/Icons/shield-check_white.svg); }\n"
+"QPushButton#btn_onglet_surveillance { icon: url(:/Icon/Icons/shield-alert.svg); }\n"
+"QPushButton#btn_onglet_surveillance:hover, QPushButton#btn_onglet_surveillance:checked { icon: url(:/Icon/Icons/shield-alert_white.svg); }\n"
+"QPushButton#btn_onglet_utilisateur { icon: url(:/Icon/Icons/user-check.svg); }\n"
+"QPushButton#btn_onglet_utilisateur:hover, QPushButton#btn_onglet_utilisateur:checked { icon: url(:/"
+                        "Icon/Icons/user-check_white.svg); }\n"
+"QPushButton#btn_onglet_parametre { icon: url(:/Icon/Icons/settings.svg); }\n"
+"QPushButton#btn_onglet_parametre:hover, QPushButton#btn_onglet_parametre:checked { icon: url(:/Icon/Icons/settings_white.svg); }")
         MainWindow.setDockOptions(QMainWindow.DockOption.AllowTabbedDocks|QMainWindow.DockOption.AnimatedDocks)
         self.action_new_facture = QAction(MainWindow)
         self.action_new_facture.setObjectName(u"action_new_facture")
@@ -1034,54 +843,50 @@ class Ui_MainWindow(object):
         self.horizontalLayout.setContentsMargins(0, 0, 0, 0)
         self.frm_nav = QFrame(self.centralwidget)
         self.frm_nav.setObjectName(u"frm_nav")
-        self.frm_nav.setMinimumSize(QSize(238, 0))
-        self.frm_nav.setMaximumSize(QSize(238, 16777215))
+        self.frm_nav.setMinimumSize(QSize(200, 0))
+        self.frm_nav.setMaximumSize(QSize(240, 16777215))
         self.frm_nav.setFrameShape(QFrame.Shape.NoFrame)
         self.frm_nav.setFrameShadow(QFrame.Shadow.Raised)
         self.verticalLayout = QVBoxLayout(self.frm_nav)
-        self.verticalLayout.setSpacing(4)
+        self.verticalLayout.setSpacing(2)
         self.verticalLayout.setObjectName(u"verticalLayout")
-        self.verticalLayout.setContentsMargins(14, 16, 14, 14)
+        self.verticalLayout.setContentsMargins(10, 12, 10, 10)
         self.frame_2 = QFrame(self.frm_nav)
         self.frame_2.setObjectName(u"frame_2")
-        self.frame_2.setStyleSheet(u"#frame_2{\n"
-"                                            background-color : transparent;\n"
-"                                            border : none;\n"
-"                                            }")
+        self.frame_2.setStyleSheet(u"#frame_2{ background-color : transparent; border : none; }")
         self.frame_2.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_2.setFrameShadow(QFrame.Shadow.Raised)
         self.horizontalLayout_2 = QHBoxLayout(self.frame_2)
-        self.horizontalLayout_2.setSpacing(12)
+        self.horizontalLayout_2.setSpacing(10)
         self.horizontalLayout_2.setObjectName(u"horizontalLayout_2")
-        self.horizontalLayout_2.setContentsMargins(2, 0, 0, 6)
+        self.horizontalLayout_2.setContentsMargins(2, 0, 0, 4)
         self.label_2 = QLabel(self.frame_2)
         self.label_2.setObjectName(u"label_2")
-        self.label_2.setMinimumSize(QSize(42, 42))
-        self.label_2.setMaximumSize(QSize(42, 42))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.label_2.sizePolicy().hasHeightForWidth())
+        self.label_2.setSizePolicy(sizePolicy)
         self.label_2.setStyleSheet(u"QLabel{\n"
-"                                                        image: url(:/Icon/Icons/1758107223736.png);\n"
-"                                                        background-color:\n"
-"                                                        qlineargradient(spread:pad, x1:0, y1:0,\n"
-"                                                        x2:1, y2:1, stop:0 #3b82f6, stop:1 #2563eb);\n"
-"                                                        border : 1px solid rgba(255,255,255,40);\n"
-"                                                        border-radius : 14px;\n"
-"                                                        padding : 6px;\n"
-"                                                        }")
+"                image: url(:/Icon/Icons/1758107223736.png);\n"
+"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 #3b82f6, stop:1 #2563eb);\n"
+"                border : 1px solid rgba(255,255,255,40);\n"
+"                border-radius : 12px;\n"
+"                padding : 5px;\n"
+"                }")
 
         self.horizontalLayout_2.addWidget(self.label_2)
 
         self.label = QLabel(self.frame_2)
         self.label.setObjectName(u"label")
-        self.label.setStyleSheet(u"QLabel{\n"
-"                                                        background-color : transparent;\n"
-"                                                        }")
+        self.label.setStyleSheet(u"QLabel{ background-color : transparent; }")
 
         self.horizontalLayout_2.addWidget(self.label)
 
 
         self.verticalLayout.addWidget(self.frame_2)
 
-        self.verticalSpacer_7 = QSpacerItem(20, 18, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.verticalSpacer_7 = QSpacerItem(0, 10, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.verticalLayout.addItem(self.verticalSpacer_7)
 
@@ -1095,7 +900,7 @@ class Ui_MainWindow(object):
         icon28 = QIcon()
         icon28.addFile(u":/Icon/Icons/home.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_onglet_accueil.setIcon(icon28)
-        self.btn_onglet_accueil.setIconSize(QSize(20, 20))
+        self.btn_onglet_accueil.setIconSize(QSize(16, 16))
         self.btn_onglet_accueil.setCheckable(True)
         self.btn_onglet_accueil.setChecked(True)
 
@@ -1104,7 +909,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_tableau_bord = QPushButton(self.frm_nav)
         self.btn_onglet_tableau_bord.setObjectName(u"btn_onglet_tableau_bord")
         self.btn_onglet_tableau_bord.setIcon(icon19)
-        self.btn_onglet_tableau_bord.setIconSize(QSize(20, 20))
+        self.btn_onglet_tableau_bord.setIconSize(QSize(16, 16))
         self.btn_onglet_tableau_bord.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_tableau_bord)
@@ -1112,7 +917,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_article = QPushButton(self.frm_nav)
         self.btn_onglet_article.setObjectName(u"btn_onglet_article")
         self.btn_onglet_article.setIcon(icon12)
-        self.btn_onglet_article.setIconSize(QSize(20, 20))
+        self.btn_onglet_article.setIconSize(QSize(16, 16))
         self.btn_onglet_article.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_article)
@@ -1120,7 +925,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_client = QPushButton(self.frm_nav)
         self.btn_onglet_client.setObjectName(u"btn_onglet_client")
         self.btn_onglet_client.setIcon(icon18)
-        self.btn_onglet_client.setIconSize(QSize(20, 20))
+        self.btn_onglet_client.setIconSize(QSize(16, 16))
         self.btn_onglet_client.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_client)
@@ -1128,7 +933,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_facturation = QPushButton(self.frm_nav)
         self.btn_onglet_facturation.setObjectName(u"btn_onglet_facturation")
         self.btn_onglet_facturation.setIcon(icon11)
-        self.btn_onglet_facturation.setIconSize(QSize(20, 20))
+        self.btn_onglet_facturation.setIconSize(QSize(16, 16))
         self.btn_onglet_facturation.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_facturation)
@@ -1136,7 +941,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_blf = QPushButton(self.frm_nav)
         self.btn_onglet_blf.setObjectName(u"btn_onglet_blf")
         self.btn_onglet_blf.setIcon(icon15)
-        self.btn_onglet_blf.setIconSize(QSize(20, 20))
+        self.btn_onglet_blf.setIconSize(QSize(16, 16))
         self.btn_onglet_blf.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_blf)
@@ -1144,7 +949,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_historique = QPushButton(self.frm_nav)
         self.btn_onglet_historique.setObjectName(u"btn_onglet_historique")
         self.btn_onglet_historique.setIcon(icon20)
-        self.btn_onglet_historique.setIconSize(QSize(20, 20))
+        self.btn_onglet_historique.setIconSize(QSize(16, 16))
         self.btn_onglet_historique.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_historique)
@@ -1152,7 +957,7 @@ class Ui_MainWindow(object):
         self.btn_onglet_alertes = QPushButton(self.frm_nav)
         self.btn_onglet_alertes.setObjectName(u"btn_onglet_alertes")
         self.btn_onglet_alertes.setIcon(icon13)
-        self.btn_onglet_alertes.setIconSize(QSize(20, 20))
+        self.btn_onglet_alertes.setIconSize(QSize(16, 16))
         self.btn_onglet_alertes.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_alertes)
@@ -1162,7 +967,7 @@ class Ui_MainWindow(object):
         icon29 = QIcon()
         icon29.addFile(u":/Icon/Icons/file-text.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_onglet_rapport.setIcon(icon29)
-        self.btn_onglet_rapport.setIconSize(QSize(20, 20))
+        self.btn_onglet_rapport.setIconSize(QSize(16, 16))
         self.btn_onglet_rapport.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_rapport)
@@ -1172,7 +977,7 @@ class Ui_MainWindow(object):
         icon30 = QIcon()
         icon30.addFile(u":/Icon/Icons/shield-check.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_onglet_audit.setIcon(icon30)
-        self.btn_onglet_audit.setIconSize(QSize(20, 20))
+        self.btn_onglet_audit.setIconSize(QSize(16, 16))
         self.btn_onglet_audit.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_audit)
@@ -1182,7 +987,7 @@ class Ui_MainWindow(object):
         icon31 = QIcon()
         icon31.addFile(u":/Icon/Icons/shield-alert.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_onglet_surveillance.setIcon(icon31)
-        self.btn_onglet_surveillance.setIconSize(QSize(20, 20))
+        self.btn_onglet_surveillance.setIconSize(QSize(16, 16))
         self.btn_onglet_surveillance.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_surveillance)
@@ -1192,7 +997,7 @@ class Ui_MainWindow(object):
         icon32 = QIcon()
         icon32.addFile(u":/Icon/Icons/user-check.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_onglet_utilisateur.setIcon(icon32)
-        self.btn_onglet_utilisateur.setIconSize(QSize(20, 20))
+        self.btn_onglet_utilisateur.setIconSize(QSize(16, 16))
         self.btn_onglet_utilisateur.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_utilisateur)
@@ -1200,22 +1005,18 @@ class Ui_MainWindow(object):
         self.btn_onglet_parametre = QPushButton(self.frm_nav)
         self.btn_onglet_parametre.setObjectName(u"btn_onglet_parametre")
         self.btn_onglet_parametre.setIcon(icon23)
-        self.btn_onglet_parametre.setIconSize(QSize(20, 20))
+        self.btn_onglet_parametre.setIconSize(QSize(16, 16))
         self.btn_onglet_parametre.setCheckable(True)
 
         self.verticalLayout.addWidget(self.btn_onglet_parametre)
 
-        self.verticalSpacer_6 = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.verticalSpacer_6 = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.verticalLayout.addItem(self.verticalSpacer_6)
 
         self.line = QFrame(self.frm_nav)
         self.line.setObjectName(u"line")
-        self.line.setStyleSheet(u"QFrame{\n"
-"                                            background-color: rgba(255,255,255,25);\n"
-"                                            border : none;\n"
-"                                            max-height : 1px;\n"
-"                                            }")
+        self.line.setStyleSheet(u"QFrame{ background-color: rgba(255,255,255,25); border : none; max-height : 1px; }")
         self.line.setFrameShape(QFrame.Shape.HLine)
         self.line.setFrameShadow(QFrame.Shadow.Sunken)
 
@@ -1226,52 +1027,41 @@ class Ui_MainWindow(object):
         self.frame_3.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_3.setFrameShadow(QFrame.Shadow.Raised)
         self.horizontalLayout_3 = QHBoxLayout(self.frame_3)
-        self.horizontalLayout_3.setSpacing(10)
+        self.horizontalLayout_3.setSpacing(8)
         self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
-        self.horizontalLayout_3.setContentsMargins(10, 10, 10, 10)
+        self.horizontalLayout_3.setContentsMargins(8, 8, 8, 8)
         self.label_3 = QLabel(self.frame_3)
         self.label_3.setObjectName(u"label_3")
-        self.label_3.setMinimumSize(QSize(42, 42))
-        self.label_3.setMaximumSize(QSize(42, 42))
+        sizePolicy.setHeightForWidth(self.label_3.sizePolicy().hasHeightForWidth())
+        self.label_3.setSizePolicy(sizePolicy)
         self.label_3.setStyleSheet(u"QLabel{\n"
-"                                                        background-color:\n"
-"                                                        qlineargradient(spread:pad, x1:0, y1:0,\n"
-"                                                        x2:1, y2:1, stop:0 #60a5fa, stop:1 #2563eb);\n"
-"                                                        color : #ffffff;\n"
-"                                                        border : 1px solid rgba(255,255,255,60);\n"
-"                                                        border-radius : 14px;\n"
-"                                                        font-weight : bold;\n"
-"                                                        font-size : 13px;\n"
-"                                                        }")
+"                background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 #60a5fa, stop:1 #2563eb);\n"
+"                color : #ffffff;\n"
+"                border : 1px solid rgba(255,255,255,60);\n"
+"                border-radius : 12px;\n"
+"                font-weight : bold;\n"
+"                font-size : 12px;\n"
+"                padding: 8px;\n"
+"                }")
         self.label_3.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.horizontalLayout_3.addWidget(self.label_3)
 
         self.label_26 = QLabel(self.frame_3)
         self.label_26.setObjectName(u"label_26")
-        self.label_26.setStyleSheet(u"QLabel{\n"
-"                                                        background-color : transparent;\n"
-"                                                        }\n"
-"                                                    ")
+        self.label_26.setStyleSheet(u"QLabel{ background-color : transparent; }")
 
         self.horizontalLayout_3.addWidget(self.label_26)
 
         self.btn_logout = QToolButton(self.frame_3)
         self.btn_logout.setObjectName(u"btn_logout")
         self.btn_logout.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_logout.setStyleSheet(u"QToolButton {\n"
-"                                                        background: transparent;\n"
-"                                                        border: none;\n"
-"                                                        border-radius: 8px;\n"
-"                                                        padding: 6px;\n"
-"                                                        }\n"
-"                                                        QToolButton:hover {\n"
-"                                                        background: rgba(255,255,255,0.15);\n"
-"                                                        }")
+        self.btn_logout.setStyleSheet(u"QToolButton { background: transparent; border: none; border-radius: 6px; padding: 4px; }\n"
+"QToolButton:hover { background: rgba(255,255,255,0.15); }")
         icon33 = QIcon()
         icon33.addFile(u":/Icon/Icons/log-out_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_logout.setIcon(icon33)
-        self.btn_logout.setIconSize(QSize(18, 18))
+        self.btn_logout.setIconSize(QSize(16, 16))
 
         self.horizontalLayout_3.addWidget(self.btn_logout)
 
@@ -1286,58 +1076,41 @@ class Ui_MainWindow(object):
         self.verticalLayout_2.setObjectName(u"verticalLayout_2")
         self.frame_4 = QFrame(self.centralwidget)
         self.frame_4.setObjectName(u"frame_4")
-        self.frame_4.setMinimumSize(QSize(0, 72))
         self.frame_4.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_4.setFrameShadow(QFrame.Shadow.Raised)
         self.horizontalLayout_5 = QHBoxLayout(self.frame_4)
-        self.horizontalLayout_5.setSpacing(14)
+        self.horizontalLayout_5.setSpacing(10)
         self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
-        self.horizontalLayout_5.setContentsMargins(22, 12, 22, 12)
+        self.horizontalLayout_5.setContentsMargins(16, 8, 16, 8)
         self.lbl_ico_change = QLabel(self.frame_4)
         self.lbl_ico_change.setObjectName(u"lbl_ico_change")
-        self.lbl_ico_change.setMinimumSize(QSize(40, 44))
-        self.lbl_ico_change.setMaximumSize(QSize(40, 44))
-        self.lbl_ico_change.setStyleSheet(u"#lbl_ico_change{\n"
-"                                                    background-color: rgb(239, 246, 255);\n"
-"                                                    image: url(:/Icon/Icons/home-svgrepo-com3.svg);\n"
-"                                                    border : 1px solid rgb(219, 234, 254);\n"
-"                                                    border-radius : 13px;\n"
-"                                                    padding : 8px;\n"
-"\n"
-"                                                    }")
+        sizePolicy.setHeightForWidth(self.lbl_ico_change.sizePolicy().hasHeightForWidth())
+        self.lbl_ico_change.setSizePolicy(sizePolicy)
+        self.lbl_ico_change.setStyleSheet(u"#lbl_ico_change{ background-color: rgb(239, 246, 255); image: url(:/Icon/Icons/home-svgrepo-com3.svg); border : 1px solid rgb(219, 234, 254); border-radius : 10px; padding : 6px; }")
 
         self.horizontalLayout_5.addWidget(self.lbl_ico_change)
 
         self.lbl_titre_change = QLabel(self.frame_4)
         self.lbl_titre_change.setObjectName(u"lbl_titre_change")
-        self.lbl_titre_change.setStyleSheet(u"QLabel{\n"
-"                                                    background-color : transparent;\n"
-"                                                    font-size : 21px;\n"
-"                                                    font-weight : 800;\n"
-"                                                    color : #0f172a;\n"
-"                                                    }\n"
-"                                                ")
+        self.lbl_titre_change.setStyleSheet(u"QLabel{ background-color : transparent; font-size : 17px; font-weight : 800; color : #0f172a; }")
 
         self.horizontalLayout_5.addWidget(self.lbl_titre_change)
 
-        self.horizontalSpacer_3 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.horizontalSpacer_3 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.horizontalLayout_5.addItem(self.horizontalSpacer_3)
 
         self.edit_recheche_rapide = QLineEdit(self.frame_4)
         self.edit_recheche_rapide.setObjectName(u"edit_recheche_rapide")
-        self.edit_recheche_rapide.setMinimumSize(QSize(240, 40))
+        self.edit_recheche_rapide.setMinimumSize(QSize(160, 30))
+        self.edit_recheche_rapide.setMaximumSize(QSize(280, 16777215))
         self.edit_recheche_rapide.setClearButtonEnabled(True)
 
         self.horizontalLayout_5.addWidget(self.edit_recheche_rapide)
 
         self.line_4 = QFrame(self.frame_4)
         self.line_4.setObjectName(u"line_4")
-        self.line_4.setStyleSheet(u"QFrame{\n"
-"                                                    background-color: #e6ebf2;\n"
-"                                                    border : none;\n"
-"                                                    max-width : 1px;\n"
-"                                                    }")
+        self.line_4.setStyleSheet(u"QFrame{ background-color: #e6ebf2; border : none; max-width : 1px; }")
         self.line_4.setFrameShape(QFrame.Shape.VLine)
         self.line_4.setFrameShadow(QFrame.Shadow.Sunken)
 
@@ -1345,9 +1118,7 @@ class Ui_MainWindow(object):
 
         self.lbl_temps = QLabel(self.frame_4)
         self.lbl_temps.setObjectName(u"lbl_temps")
-        self.lbl_temps.setStyleSheet(u"QLabel{\n"
-"                                                    background-color : transparent;\n"
-"                                                    }")
+        self.lbl_temps.setStyleSheet(u"QLabel{ background-color : transparent; }")
 
         self.horizontalLayout_5.addWidget(self.lbl_temps)
 
@@ -1361,27 +1132,23 @@ class Ui_MainWindow(object):
         self.page.setObjectName(u"page")
         self.verticalLayout_4 = QVBoxLayout(self.page)
         self.verticalLayout_4.setObjectName(u"verticalLayout_4")
-        self.verticalLayout_4.setContentsMargins(9, -1, 9, -1)
+        self.verticalLayout_4.setContentsMargins(6, -1, 6, -1)
         self.scrollArea = QScrollArea(self.page)
         self.scrollArea.setObjectName(u"scrollArea")
         self.scrollArea.setWidgetResizable(True)
         self.scrollAreaWidgetContents = QWidget()
         self.scrollAreaWidgetContents.setObjectName(u"scrollAreaWidgetContents")
-        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 982, 773))
+        self.scrollAreaWidgetContents.setGeometry(QRect(0, 0, 576, 576))
         self.verticalLayout_5 = QVBoxLayout(self.scrollAreaWidgetContents)
         self.verticalLayout_5.setObjectName(u"verticalLayout_5")
-        self.verticalLayout_5.setContentsMargins(50, -1, 50, -1)
+        self.verticalLayout_5.setContentsMargins(24, -1, 24, -1)
         self.frame_6 = QFrame(self.scrollAreaWidgetContents)
         self.frame_6.setObjectName(u"frame_6")
-        self.frame_6.setStyleSheet(u"#frame_6{\n"
-"                                                                        background-color:\n"
-"                                                                        transparent;\n"
-"                                                                        border : none;\n"
-"                                                                        }")
+        self.frame_6.setStyleSheet(u"#frame_6{ background-color: transparent; border : none; }")
         self.frame_6.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_6.setFrameShadow(QFrame.Shadow.Raised)
         self.gridLayout = QGridLayout(self.frame_6)
-        self.gridLayout.setSpacing(20)
+        self.gridLayout.setSpacing(14)
         self.gridLayout.setObjectName(u"gridLayout")
         self.gridLayout.setContentsMargins(0, 0, 0, 0)
 
@@ -1395,138 +1162,53 @@ class Ui_MainWindow(object):
         self.stackedWidget.addWidget(self.page)
         self.page_2 = QWidget()
         self.page_2.setObjectName(u"page_2")
-        self.page_2.setStyleSheet(u"\n"
-"\n"
-"                                            #frame_15{\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #e6ebf2;\n"
-"                                            border-radius: 18px;\n"
-"                                            }\n"
-"\n"
-"                                            #frame_16{\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #e6ebf2;\n"
-"                                            border-radius: 18px;\n"
-"                                            }\n"
-"\n"
-"                                            QLabel{\n"
-"                                            background-color : transparent;\n"
-"                                            }")
+        self.page_2.setStyleSheet(u"#frame_15{ background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"#frame_16{ background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"QLabel{ background-color : transparent; }")
         self.horizontalLayout_6 = QHBoxLayout(self.page_2)
-        self.horizontalLayout_6.setSpacing(20)
+        self.horizontalLayout_6.setSpacing(14)
         self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
-        self.horizontalLayout_6.setContentsMargins(20, 20, 20, 20)
+        self.horizontalLayout_6.setContentsMargins(14, 14, 14, 14)
         self.stackedWidget.addWidget(self.page_2)
         self.page_3 = QWidget()
         self.page_3.setObjectName(u"page_3")
         self.verticalLayout_17 = QVBoxLayout(self.page_3)
-        self.verticalLayout_17.setSpacing(20)
+        self.verticalLayout_17.setSpacing(14)
         self.verticalLayout_17.setObjectName(u"verticalLayout_17")
-        self.verticalLayout_17.setContentsMargins(20, 20, 20, 20)
+        self.verticalLayout_17.setContentsMargins(14, 14, 14, 14)
         self.horizontalLayout_7 = QHBoxLayout()
-        self.horizontalLayout_7.setSpacing(10)
+        self.horizontalLayout_7.setSpacing(8)
         self.horizontalLayout_7.setObjectName(u"horizontalLayout_7")
         self.btn_voir_tout_produit = QPushButton(self.page_3)
         self.btn_voir_tout_produit.setObjectName(u"btn_voir_tout_produit")
-        self.btn_voir_tout_produit.setMinimumSize(QSize(0, 42))
 
         self.horizontalLayout_7.addWidget(self.btn_voir_tout_produit)
 
         self.btn_voir_rupture_produit = QPushButton(self.page_3)
         self.btn_voir_rupture_produit.setObjectName(u"btn_voir_rupture_produit")
-        self.btn_voir_rupture_produit.setMinimumSize(QSize(140, 42))
-        self.btn_voir_rupture_produit.setStyleSheet(u"QPushButton{\n"
-"                                                                icon :\n"
-"                                                                url(:/Icon/Icons/exclamation-mark-triangle-f-svgrepo-com.svg);\n"
-"                                                                padding-left : 6px;\n"
-"                                                                text-align : left;\n"
-"                                                                icon-size : 18px 18px;\n"
-"                                                                }")
+        self.btn_voir_rupture_produit.setStyleSheet(u"QPushButton{ icon : url(:/Icon/Icons/exclamation-mark-triangle-f-svgrepo-com.svg); padding-left : 6px; text-align : left; icon-size : 16px 16px; }")
 
         self.horizontalLayout_7.addWidget(self.btn_voir_rupture_produit)
 
-        self.horizontalSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.horizontalSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.horizontalLayout_7.addItem(self.horizontalSpacer)
 
         self.btn_ajouter_produit = QPushButton(self.page_3)
         self.btn_ajouter_produit.setObjectName(u"btn_ajouter_produit")
-        self.btn_ajouter_produit.setMinimumSize(QSize(180, 44))
-        self.btn_ajouter_produit.setStyleSheet(u"QPushButton{\n"
-"                                                                icon :\n"
-"                                                                url(:/Icon/Icons/add-svgrepo-com.svg);\n"
-"                                                                padding-left : 6px;\n"
-"                                                                text-align : left;\n"
-"                                                                icon-size : 18px 18px;\n"
-"                                                                }\n"
-"\n"
-"                                                                QPushButton:pressed{\n"
-"                                                                background-color: rgb(30, 64, 175);\n"
-"                                                                }")
+        self.btn_ajouter_produit.setStyleSheet(u"QPushButton{ icon : url(:/Icon/Icons/add-svgrepo-com.svg); padding-left : 6px; text-align : left; icon-size : 16px 16px; }")
 
         self.horizontalLayout_7.addWidget(self.btn_ajouter_produit)
 
         self.btn_modifier_stock = QPushButton(self.page_3)
         self.btn_modifier_stock.setObjectName(u"btn_modifier_stock")
-        self.btn_modifier_stock.setMinimumSize(QSize(140, 42))
-        self.btn_modifier_stock.setStyleSheet(u"QPushButton{\n"
-"                                                                icon :\n"
-"                                                                url(:/Icon/Icons/edit.svg);\n"
-"                                                                padding-left : 6px;\n"
-"                                                                text-align : left;\n"
-"                                                                icon-size : 18px 18px;\n"
-"                                                                background-color:\n"
-"                                                                qlineargradient(spread:pad, x1:0,\n"
-"                                                                y1:0, x2:0, y2:1, stop:0 #facc15,\n"
-"                                                                stop:1 #eab308);\n"
-"                                                                color: #422006;\n"
-"                                                                border-radius: 12px;\n"
-"                       "
-                        "                                         padding: 10px 24px;\n"
-"                                                                font-weight: bold;\n"
-"                                                                border: 1px solid #ca8a04;\n"
-"                                                                }\n"
-"\n"
-"                                                                QPushButton:hover{\n"
-"                                                                background-color :\n"
-"                                                                qlineargradient(spread:pad, x1:0,\n"
-"                                                                y1:0, x2:0, y2:1, stop:0 #eab308,\n"
-"                                                                stop:1 #ca8a04);\n"
-"                                                                }\n"
-"\n"
-"                                                                QPushButton:pressed{\n"
-"                                                                background-c"
-                        "olor : rgb(161, 98, 7);\n"
-"                                                                }")
+        self.btn_modifier_stock.setStyleSheet(u"QPushButton{ icon : url(:/Icon/Icons/edit.svg); padding-left : 6px; text-align : left; icon-size : 16px 16px; background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 #facc15, stop:1 #eab308); color: #422006; border-radius: 10px; padding: 8px 18px; font-weight: bold; border: 1px solid #ca8a04; }")
 
         self.horizontalLayout_7.addWidget(self.btn_modifier_stock)
 
         self.btn_supprimer_produit = QPushButton(self.page_3)
         self.btn_supprimer_produit.setObjectName(u"btn_supprimer_produit")
-        self.btn_supprimer_produit.setMinimumSize(QSize(140, 42))
-        self.btn_supprimer_produit.setStyleSheet(u"QPushButton{\n"
-"                                                                icon : url(:/Icon/Icons/trash.svg);\n"
-"                                                                padding-left : 6px;\n"
-"                                                                text-align : left;\n"
-"                                                                icon-size : 18px 18px;\n"
-"                                                                background-color : #ffffff;\n"
-"                                                                color : #dc2626;\n"
-"                                                                border : 1px solid #fecaca;\n"
-"                                                                border-radius : 12px;\n"
-"                                                                padding : 10px 24px;\n"
-"                                                                font-weight : bold;\n"
-"                                                                }\n"
-"\n"
-"                   "
-                        "                                             QPushButton:hover{\n"
-"                                                                background-color : #fef2f2;\n"
-"                                                                border-color : #fca5a5;\n"
-"                                                                color : #b91c1c;\n"
-"                                                                }\n"
-"\n"
-"                                                                QPushButton:pressed{\n"
-"                                                                background-color : #fee2e2;\n"
-"                                                                }")
+        self.btn_supprimer_produit.setStyleSheet(u"QPushButton{ icon : url(:/Icon/Icons/trash.svg); padding-left : 6px; text-align : left; icon-size : 16px 16px; background-color : #ffffff; color : #dc2626; border : 1px solid #fecaca; border-radius : 10px; padding : 8px 18px; font-weight : bold; }")
 
         self.horizontalLayout_7.addWidget(self.btn_supprimer_produit)
 
@@ -1535,17 +1217,8 @@ class Ui_MainWindow(object):
 
         self.frame_17 = QFrame(self.page_3)
         self.frame_17.setObjectName(u"frame_17")
-        self.frame_17.setStyleSheet(u"#frame_17{\n"
-"                                                        background-color: #ffffff;\n"
-"                                                        border : 1px solid #e6ebf2;\n"
-"                                                        border-radius : 18px;\n"
-"                                                        }\n"
-"\n"
-"                                                        #frame_17 QTableWidget{\n"
-"                                                        background-color : transparent;\n"
-"                                                        border : none;\n"
-"                                                        border-radius : 0px;\n"
-"                                                        }")
+        self.frame_17.setStyleSheet(u"#frame_17{ background-color: #ffffff; border : 1px solid #e6ebf2; border-radius : 14px; }\n"
+"#frame_17 QTableWidget{ background-color : transparent; border : none; border-radius : 0px; }")
         self.frame_17.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_17.setFrameShadow(QFrame.Shadow.Raised)
         self.verticalLayout_16 = QVBoxLayout(self.frame_17)
@@ -1573,14 +1246,8 @@ class Ui_MainWindow(object):
         __qtablewidgetitem8 = QTableWidgetItem()
         self.tbw_voir_produit.setHorizontalHeaderItem(8, __qtablewidgetitem8)
         self.tbw_voir_produit.setObjectName(u"tbw_voir_produit")
-        self.tbw_voir_produit.setStyleSheet(u"QTableWidget{\n"
-"                                                                    background-color : transparent;\n"
-"                                                                    border : none;\n"
-"                                                                    }\n"
-"\n"
-"                                                                    QHeaderView::section {\n"
-"                                                                    font-size : 8px;\n"
-"                                                                    }")
+        self.tbw_voir_produit.setStyleSheet(u"QTableWidget{ background-color : transparent; border : none; }\n"
+"QHeaderView::section { font-size : 8px; }")
         self.tbw_voir_produit.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
         self.tbw_voir_produit.setAlternatingRowColors(True)
         self.tbw_voir_produit.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
@@ -1589,8 +1256,8 @@ class Ui_MainWindow(object):
         self.tbw_voir_produit.setColumnCount(9)
         self.tbw_voir_produit.horizontalHeader().setVisible(True)
         self.tbw_voir_produit.verticalHeader().setVisible(False)
-        self.tbw_voir_produit.verticalHeader().setMinimumSectionSize(60)
-        self.tbw_voir_produit.verticalHeader().setDefaultSectionSize(60)
+        self.tbw_voir_produit.verticalHeader().setMinimumSectionSize(40)
+        self.tbw_voir_produit.verticalHeader().setDefaultSectionSize(40)
 
         self.verticalLayout_16.addWidget(self.tbw_voir_produit)
 
@@ -1608,260 +1275,57 @@ class Ui_MainWindow(object):
         self.page_5 = QWidget()
         self.page_5.setObjectName(u"page_5")
         self.horizontalLayout_10 = QHBoxLayout(self.page_5)
-        self.horizontalLayout_10.setSpacing(20)
+        self.horizontalLayout_10.setSpacing(14)
         self.horizontalLayout_10.setObjectName(u"horizontalLayout_10")
-        self.horizontalLayout_10.setContentsMargins(20, 20, 20, 20)
+        self.horizontalLayout_10.setContentsMargins(14, 14, 14, 14)
         self.stackedWidget.addWidget(self.page_5)
         self.page_9 = QWidget()
         self.page_9.setObjectName(u"page_9")
-        self.page_9.setStyleSheet(u"/* ===========================\n"
-"                                            PAGE 9 - BLF / FOURNISSEURS\n"
-"                                            =========================== */\n"
-"\n"
-"                                            QWidget#page_9 {\n"
-"                                            background-color: transparent;\n"
-"                                            }\n"
-"\n"
-"                                            QLabel{\n"
-"                                            background-color : transparent;\n"
-"                                            }\n"
-"\n"
-"                                            /* Cartes principales */\n"
-"                                            #frame_blf_header,\n"
-"                                            #frame_blf_table {\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #e6ebf2;\n"
-"                                            border-radius: 18px;\n"
-"              "
-                        "                              }\n"
-"\n"
-"                                            /* Bande des stats : fond transparent, cartes internes\n"
-"                                            arrondies */\n"
-"                                            #frame_blf_stats {\n"
-"                                            background-color: transparent;\n"
-"                                            border: none;\n"
-"                                            }\n"
-"\n"
-"                                            #frame_blf_stat1,\n"
-"                                            #frame_blf_stat2,\n"
-"                                            #frame_blf_stat3 {\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #e6ebf2;\n"
-"                                            border-radius: 18px;\n"
-"                                            }\n"
-"\n"
-"                                            #frame_blf_stat1:hover,\n"
-"            "
-                        "                                #frame_blf_stat2:hover,\n"
-"                                            #frame_blf_stat3:hover {\n"
-"                                            border: 1px solid #bfdbfe;\n"
-"                                            }\n"
-"\n"
-"                                            /* Titres du header */\n"
-"                                            #lbl_blf_title {\n"
-"                                            font-size: 19px;\n"
-"                                            font-weight: 800;\n"
-"                                            color: #0f172a;\n"
-"                                            }\n"
-"\n"
-"                                            #lbl_blf_subtitle {\n"
-"                                            font-size: 9px;\n"
-"                                            font-weight: 800;\n"
-"                                            text-transform: uppercase;\n"
-"                                            letter-spacing: 0.22em;\n"
-"                               "
-                        "             color: #2563eb;\n"
-"                                            }\n"
-"\n"
-"                                            /* Champ de recherche */\n"
-"                                            QLineEdit#edit_blf_search {\n"
-"                                            background-color: #f1f5f9;\n"
-"                                            border-radius: 999px;\n"
-"                                            border: 1px solid transparent;\n"
-"                                            padding: 8px 16px;\n"
-"                                            font-size: 12px;\n"
-"                                            font-weight: 600;\n"
-"                                            color: #334155;\n"
-"                                            }\n"
-"\n"
-"                                            QLineEdit#edit_blf_search:hover {\n"
-"                                            background-color: #e8eef6;\n"
-"                                            }\n"
-"\n"
-"                                   "
-                        "         QLineEdit#edit_blf_search:focus {\n"
-"                                            border: 1px solid #2563eb;\n"
-"                                            background-color: #ffffff;\n"
-"                                            }\n"
-"\n"
-"                                            /* Bouton : nouveau partenaire */\n"
-"                                            QPushButton#btn_blf_new_supplier {\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #dbe3ec;\n"
-"                                            border-radius: 999px;\n"
-"                                            padding: 8px 18px;\n"
-"                                            font-size: 11px;\n"
-"                                            font-weight: 700;\n"
-"                                            color: #334155;\n"
-"                                            }\n"
-"\n"
-"                                            QPushButton#btn_blf_new_sup"
-                        "plier:hover {\n"
-"                                            background-color: #f8fafc;\n"
-"                                            border-color: #c3cedd;\n"
-"                                            color: #0f172a;\n"
-"                                            }\n"
-"\n"
-"                                            /* Bouton : passer une commande */\n"
-"                                            QPushButton#btn_blf_new_order {\n"
-"                                            background-color: qlineargradient(spread:pad, x1:0,\n"
-"                                            y1:0, x2:0, y2:1, stop:0 #3b82f6, stop:1 #2563eb);\n"
-"                                            border-radius: 999px;\n"
-"                                            padding: 8px 18px;\n"
-"                                            font-size: 11px;\n"
-"                                            font-weight: 800;\n"
-"                                            color: #ffffff;\n"
-"                                            bord"
-                        "er: 1px solid #1d4ed8;\n"
-"                                            }\n"
-"\n"
-"                                            QPushButton#btn_blf_new_order:hover {\n"
-"                                            background-color: qlineargradient(spread:pad, x1:0,\n"
-"                                            y1:0, x2:0, y2:1, stop:0 #2f74e8, stop:1 #1d4ed8);\n"
-"                                            }\n"
-"\n"
-"                                            /* Ic\u00f4nes des stats */\n"
-"                                            #lbl_blf_stat1_icon,\n"
-"                                            #lbl_blf_stat2_icon,\n"
-"                                            #lbl_blf_stat3_icon {\n"
-"                                            font-size: 12px;\n"
-"                                            font-weight: 800;\n"
-"                                            }\n"
-"\n"
-"                                            /* Texte des stats */\n"
-"                                            #lbl_blf_stat1_labe"
-                        "l,\n"
-"                                            #lbl_blf_stat2_label,\n"
-"                                            #lbl_blf_stat3_label {\n"
-"                                            font-size: 10px;\n"
-"                                            font-weight: 700;\n"
-"                                            color: #64748b;\n"
-"                                            }\n"
-"\n"
-"                                            /* Valeurs des stats */\n"
-"                                            #lbl_blf_stat1_value,\n"
-"                                            #lbl_blf_stat2_value,\n"
-"                                            #lbl_blf_stat3_value {\n"
-"                                            font-size: 22px;\n"
-"                                            font-weight: 800;\n"
-"                                            color: #0f172a;\n"
-"                                            }\n"
-"\n"
-"                                            /* Titre de la table principale */\n"
-"           "
-                        "                                 #lbl_blf_table_title {\n"
-"                                            font-size: 12px;\n"
-"                                            font-weight: 800;\n"
-"                                            text-transform: uppercase;\n"
-"                                            letter-spacing: 0.14em;\n"
-"                                            color: #0f172a;\n"
-"                                            }\n"
-"\n"
-"                                            /* TABLE BLF */\n"
-"                                            QTableWidget#tbw_blf_lignes {\n"
-"                                            background-color: transparent;\n"
-"                                            border: none;\n"
-"                                            gridline-color: #f1f5f9;\n"
-"                                            outline: none;\n"
-"                                            }\n"
-"\n"
-"                                            QTableWidget#tbw_blf_lignes::item {\n"
-"          "
-                        "                                  padding: 10px;\n"
-"                                            border-bottom: 1px solid #f1f5f9;\n"
-"                                            color: #334155;\n"
-"                                            font-size: 12px;\n"
-"                                            font-weight: 500;\n"
-"                                            }\n"
-"\n"
-"                                            QTableWidget#tbw_blf_lignes::item:hover {\n"
-"                                            background-color: #f8fafc;\n"
-"                                            }\n"
-"\n"
-"                                            QTableWidget#tbw_blf_lignes::item:selected {\n"
-"                                            background-color: #eff6ff;\n"
-"                                            color: #1d4ed8;\n"
-"                                            }\n"
-"\n"
-"                                            /* En-t\u00eate du tableau */\n"
-"                                            QHeaderView"
-                        "::section {\n"
-"                                            background-color: rgba(248, 250, 252, 0.9);\n"
-"                                            color: #94a3b8;\n"
-"                                            padding: 12px;\n"
-"                                            border: 0px solid transparent;\n"
-"                                            border-bottom: 1px solid #e6ebf2;\n"
-"                                            font-weight: 800;\n"
-"                                            text-transform: uppercase;\n"
-"                                            font-size: 10px;\n"
-"                                            letter-spacing: 0.16em;\n"
-"                                            }\n"
-"\n"
-"                                            QTableWidget#tbw_blf_lignes::corner {\n"
-"                                            background-color: #f8fafc;\n"
-"                                            border: none;\n"
-"                                            }\n"
-"\n"
-"                  "
-                        "                          /* Scrollbars */\n"
-"                                            QScrollBar:vertical {\n"
-"                                            border: none;\n"
-"                                            background: transparent;\n"
-"                                            width: 10px;\n"
-"                                            margin: 2px;\n"
-"                                            }\n"
-"\n"
-"                                            QScrollBar::handle:vertical {\n"
-"                                            background: #cbd5e1;\n"
-"                                            min-height: 32px;\n"
-"                                            border-radius: 5px;\n"
-"                                            }\n"
-"\n"
-"                                            QScrollBar::handle:vertical:hover {\n"
-"                                            background: #94a3b8;\n"
-"                                            }\n"
-"\n"
-"                                            QScrollB"
-                        "ar::add-line:vertical,\n"
-"                                            QScrollBar::sub-line:vertical {\n"
-"                                            height: 0px;\n"
-"                                            }\n"
-"\n"
-"                                            QScrollBar:horizontal {\n"
-"                                            border: none;\n"
-"                                            background: transparent;\n"
-"                                            height: 10px;\n"
-"                                            }\n"
-"\n"
-"                                            QScrollBar::handle:horizontal {\n"
-"                                            background: #cbd5e1;\n"
-"                                            min-width: 32px;\n"
-"                                            border-radius: 5px;\n"
-"                                            }")
+        self.page_9.setStyleSheet(u"QWidget#page_9 { background-color: transparent; }\n"
+"QLabel{ background-color : transparent; }\n"
+"#frame_blf_header, #frame_blf_table { background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"#frame_blf_stats { background-color: transparent; border: none; }\n"
+"#frame_blf_stat1, #frame_blf_stat2, #frame_blf_stat3 { background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"#frame_blf_stat1:hover, #frame_blf_stat2:hover, #frame_blf_stat3:hover { border: 1px solid #bfdbfe; }\n"
+"#lbl_blf_title { font-size: 15px; font-weight: 800; color: #0f172a; }\n"
+"#lbl_blf_subtitle { font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.22em; color: #2563eb; }\n"
+"QLineEdit#edit_blf_search { background-color: #f1f5f9; border-radius: 999px; border: 1px solid transparent; padding: 6px 12px; font-size: 12px; font-weight: 600; color: #334155; }\n"
+"QLineEdit#edit_blf_search:hover { background-color: #e8eef6; }\n"
+"QLineEdit#edit_blf_search:focus { border: "
+                        "1px solid #2563eb; background-color: #ffffff; }\n"
+"QPushButton#btn_blf_new_supplier { background-color: #ffffff; border: 1px solid #dbe3ec; border-radius: 999px; padding: 6px 14px; font-size: 11px; font-weight: 700; color: #334155; }\n"
+"QPushButton#btn_blf_new_supplier:hover { background-color: #f8fafc; border-color: #c3cedd; color: #0f172a; }\n"
+"QPushButton#btn_blf_new_order { background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 #3b82f6, stop:1 #2563eb); border-radius: 999px; padding: 6px 14px; font-size: 11px; font-weight: 800; color: #ffffff; border: 1px solid #1d4ed8; }\n"
+"QPushButton#btn_blf_new_order:hover { background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 #2f74e8, stop:1 #1d4ed8); }\n"
+"#lbl_blf_stat1_icon, #lbl_blf_stat2_icon, #lbl_blf_stat3_icon { font-size: 12px; font-weight: 800; }\n"
+"#lbl_blf_stat1_label, #lbl_blf_stat2_label, #lbl_blf_stat3_label { font-size: 10px; font-weight: 700; color: #64748b; }\n"
+"#lbl_blf_stat1_value, #lbl_blf_stat2_"
+                        "value, #lbl_blf_stat3_value { font-size: 18px; font-weight: 800; color: #0f172a; }\n"
+"#lbl_blf_table_title { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: #0f172a; }\n"
+"QTableWidget#tbw_blf_lignes { background-color: transparent; border: none; gridline-color: #f1f5f9; outline: none; }\n"
+"QTableWidget#tbw_blf_lignes::item { padding: 7px 6px; border-bottom: 1px solid #f1f5f9; color: #334155; font-size: 11px; font-weight: 500; }\n"
+"QTableWidget#tbw_blf_lignes::item:hover { background-color: #f8fafc; }\n"
+"QTableWidget#tbw_blf_lignes::item:selected { background-color: #eff6ff; color: #1d4ed8; }\n"
+"QHeaderView::section { background-color: rgba(248, 250, 252, 0.9); color: #94a3b8; padding: 8px; border: 0px solid transparent; border-bottom: 1px solid #e6ebf2; font-weight: 800; text-transform: uppercase; font-size: 9px; letter-spacing: 0.16em; }\n"
+"QTableWidget#tbw_blf_lignes::corner { background-color: #f8fafc; border: none; }\n"
+"QScrollBar:vertical { border: none"
+                        "; background: transparent; width: 8px; margin: 2px; }\n"
+"QScrollBar::handle:vertical { background: #cbd5e1; min-height: 24px; border-radius: 4px; }\n"
+"QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
+"QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }\n"
+"QScrollBar:horizontal { border: none; background: transparent; height: 8px; }\n"
+"QScrollBar::handle:horizontal { background: #cbd5e1; min-width: 24px; border-radius: 4px; }")
         self.verticalLayout_blf = QVBoxLayout(self.page_9)
-        self.verticalLayout_blf.setSpacing(18)
+        self.verticalLayout_blf.setSpacing(12)
         self.verticalLayout_blf.setObjectName(u"verticalLayout_blf")
-        self.verticalLayout_blf.setContentsMargins(20, 20, 20, 20)
+        self.verticalLayout_blf.setContentsMargins(14, 14, 14, 14)
         self.frame_blf_stats = QFrame(self.page_9)
         self.frame_blf_stats.setObjectName(u"frame_blf_stats")
-        self.frame_blf_stats.setStyleSheet(u"#frame_blf_stats{\n"
-"                                                        background-color : transparent;\n"
-"                                                        border : none;\n"
-"                                                        }")
+        self.frame_blf_stats.setStyleSheet(u"#frame_blf_stats{ background-color : transparent; border : none; }")
         self.frame_blf_stats.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_blf_stats.setFrameShadow(QFrame.Shadow.Raised)
         self.horizontalLayout_blf_stats = QHBoxLayout(self.frame_blf_stats)
-        self.horizontalLayout_blf_stats.setSpacing(20)
+        self.horizontalLayout_blf_stats.setSpacing(12)
         self.horizontalLayout_blf_stats.setObjectName(u"horizontalLayout_blf_stats")
         self.horizontalLayout_blf_stats.setContentsMargins(0, 0, 0, 0)
 
@@ -1880,32 +1344,19 @@ class Ui_MainWindow(object):
         self.stackedWidget.addWidget(self.page_9)
         self.page_6 = QWidget()
         self.page_6.setObjectName(u"page_6")
-        self.page_6.setStyleSheet(u"#frame_20{\n"
-"                                            background-color: #ffffff;\n"
-"                                            border: 1px solid #e6ebf2;\n"
-"                                            border-radius: 18px;\n"
-"                                            }\n"
-"\n"
-"                                            #frame_20 QTableWidget{\n"
-"                                            background-color : transparent;\n"
-"                                            border : none;\n"
-"                                            border-top : 1px solid #eef2f7;\n"
-"                                            border-radius : 0px;\n"
-"                                            }\n"
-"\n"
-"                                            QLabel{\n"
-"                                            background-color : transparent;\n"
-"                                            }")
+        self.page_6.setStyleSheet(u"#frame_20{ background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"#frame_20 QTableWidget{ background-color : transparent; border : none; border-top : 1px solid #eef2f7; border-radius : 0px; }\n"
+"QLabel{ background-color : transparent; }")
         self.verticalLayout_22 = QVBoxLayout(self.page_6)
         self.verticalLayout_22.setObjectName(u"verticalLayout_22")
-        self.verticalLayout_22.setContentsMargins(20, 20, 20, 20)
+        self.verticalLayout_22.setContentsMargins(14, 14, 14, 14)
         self.stackedWidget.addWidget(self.page_6)
         self.page_7 = QWidget()
         self.page_7.setObjectName(u"page_7")
         self.horizontalLayout_11 = QHBoxLayout(self.page_7)
-        self.horizontalLayout_11.setSpacing(20)
+        self.horizontalLayout_11.setSpacing(14)
         self.horizontalLayout_11.setObjectName(u"horizontalLayout_11")
-        self.horizontalLayout_11.setContentsMargins(20, 20, 20, 20)
+        self.horizontalLayout_11.setContentsMargins(14, 14, 14, 14)
         self.stackedWidget.addWidget(self.page_7)
         self.page_13 = QWidget()
         self.page_13.setObjectName(u"page_13")
@@ -1922,23 +1373,12 @@ class Ui_MainWindow(object):
         self.page_8.setObjectName(u"page_8")
         self.verticalLayout_26 = QVBoxLayout(self.page_8)
         self.verticalLayout_26.setObjectName(u"verticalLayout_26")
-        self.verticalLayout_26.setContentsMargins(20, 20, 20, 20)
+        self.verticalLayout_26.setContentsMargins(14, 14, 14, 14)
         self.frame_22 = QFrame(self.page_8)
         self.frame_22.setObjectName(u"frame_22")
-        self.frame_22.setStyleSheet(u"#frame_22{\n"
-"                                                        background-color: #ffffff;\n"
-"                                                        border: 1px solid #e6ebf2;\n"
-"                                                        border-radius: 18px;\n"
-"                                                        }\n"
-"\n"
-"                                                        #frame_22 QFrame{\n"
-"                                                        background-color : transparent;\n"
-"                                                        border : none;\n"
-"                                                        }\n"
-"\n"
-"                                                        QLabel{\n"
-"                                                        background-color : transparent;\n"
-"                                                        }")
+        self.frame_22.setStyleSheet(u"#frame_22{ background-color: #ffffff; border: 1px solid #e6ebf2; border-radius: 14px; }\n"
+"#frame_22 QFrame{ background-color : transparent; border : none; }\n"
+"QLabel{ background-color : transparent; }")
         self.frame_22.setFrameShape(QFrame.Shape.NoFrame)
         self.frame_22.setFrameShadow(QFrame.Shadow.Raised)
         self.verticalLayout_25 = QVBoxLayout(self.frame_22)
@@ -1946,21 +1386,17 @@ class Ui_MainWindow(object):
         self.verticalLayout_25.setObjectName(u"verticalLayout_25")
         self.verticalLayout_25.setContentsMargins(0, 0, 0, 0)
         self.horizontalLayout_12 = QHBoxLayout()
-        self.horizontalLayout_12.setSpacing(14)
+        self.horizontalLayout_12.setSpacing(10)
         self.horizontalLayout_12.setObjectName(u"horizontalLayout_12")
-        self.horizontalLayout_12.setContentsMargins(24, 22, 24, 20)
+        self.horizontalLayout_12.setContentsMargins(16, 16, 16, 14)
         self.label_30 = QLabel(self.frame_22)
         self.label_30.setObjectName(u"label_30")
-        self.label_30.setStyleSheet(u"QLabel{\n"
-"                                                                            background-color:\n"
-"                                                                            transparent;\n"
-"                                                                            }")
+        self.label_30.setStyleSheet(u"QLabel{ background-color: transparent; }")
 
         self.horizontalLayout_12.addWidget(self.label_30)
 
         self.btn_ajouter_caissier = QPushButton(self.frame_22)
         self.btn_ajouter_caissier.setObjectName(u"btn_ajouter_caissier")
-        self.btn_ajouter_caissier.setMinimumSize(QSize(0, 44))
 
         self.horizontalLayout_12.addWidget(self.btn_ajouter_caissier, 0, Qt.AlignmentFlag.AlignRight)
 
@@ -1969,24 +1405,20 @@ class Ui_MainWindow(object):
 
         self.line_3 = QFrame(self.frame_22)
         self.line_3.setObjectName(u"line_3")
-        self.line_3.setStyleSheet(u"QFrame{\n"
-"                                                                    background-color : #eef2f7;\n"
-"                                                                    border : none;\n"
-"                                                                    max-height : 1px;\n"
-"                                                                    }")
+        self.line_3.setStyleSheet(u"QFrame{ background-color : #eef2f7; border : none; max-height : 1px; }")
         self.line_3.setFrameShape(QFrame.Shape.HLine)
         self.line_3.setFrameShadow(QFrame.Shadow.Sunken)
 
         self.verticalLayout_25.addWidget(self.line_3)
 
         self.gridLayout_2 = QGridLayout()
-        self.gridLayout_2.setSpacing(18)
+        self.gridLayout_2.setSpacing(12)
         self.gridLayout_2.setObjectName(u"gridLayout_2")
-        self.gridLayout_2.setContentsMargins(24, 20, 24, 20)
+        self.gridLayout_2.setContentsMargins(16, 14, 16, 14)
 
         self.verticalLayout_25.addLayout(self.gridLayout_2)
 
-        self.verticalSpacer_9 = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.verticalSpacer_9 = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.verticalLayout_25.addItem(self.verticalSpacer_9)
 
@@ -2015,7 +1447,7 @@ class Ui_MainWindow(object):
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QMenuBar(MainWindow)
         self.menubar.setObjectName(u"menubar")
-        self.menubar.setGeometry(QRect(0, 0, 1240, 34))
+        self.menubar.setGeometry(QRect(0, 0, 790, 27))
         self.menu_fichier = QMenu(self.menubar)
         self.menu_fichier.setObjectName(u"menu_fichier")
         self.menu_edition = QMenu(self.menubar)
@@ -2187,16 +1619,7 @@ class Ui_MainWindow(object):
         self.icon_search.setToolTip(QCoreApplication.translate("MainWindow", u"Lancer une recherche", None))
 #endif // QT_CONFIG(tooltip)
         self.label_2.setText("")
-        self.label.setText(QCoreApplication.translate("MainWindow", u"\n"
-"                                                        <html><head/><body><p><span\n"
-"                                                        style=\" font-size:14pt;\n"
-"                                                        font-weight:700;\n"
-"                                                        color:#ffffff;\">Nova\n"
-"                                                        Pharma<br/></span><span\n"
-"                                                        style=\" font-size:7pt; font-weight:700;\n"
-"                                                        color:#60a5fa;\n"
-"                                                        letter-spacing:2px;\">LOGICIEL DE\n"
-"                                                        GESTION</span></p></body></html>", None))
+        self.label.setText(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><span style=\" font-size:12pt; font-weight:700; color:#ffffff;\">Nova Pharma<br/></span><span style=\" font-size:7pt; font-weight:700; color:#60a5fa; letter-spacing:2px;\">LOGICIEL DE GESTION</span></p></body></html>", None))
         self.lbl_nav_section.setText(QCoreApplication.translate("MainWindow", u"MENU", None))
         self.btn_onglet_accueil.setText(QCoreApplication.translate("MainWindow", u"Accueil", None))
         self.btn_onglet_tableau_bord.setText(QCoreApplication.translate("MainWindow", u"Tableau de bord", None))
@@ -2219,15 +1642,7 @@ class Ui_MainWindow(object):
         self.lbl_ico_change.setText("")
         self.lbl_titre_change.setText(QCoreApplication.translate("MainWindow", u"Accueil", None))
         self.edit_recheche_rapide.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Recherche rapide\u2026", None))
-        self.lbl_temps.setText(QCoreApplication.translate("MainWindow", u"\n"
-"                                                    <html><head/><body><p\n"
-"                                                    align=\"right\"><span style=\"\n"
-"                                                    font-size:11pt; font-weight:700;\n"
-"                                                    color:#0f172a;\">18:47:22<br/></span><span\n"
-"                                                    style=\" font-size:7pt; font-weight:600;\n"
-"                                                    color:#94a3b8;\n"
-"                                                    letter-spacing:1px;\">DIMANCHE 18\n"
-"                                                    JANVIER</span></p></body></html>", None))
+        self.lbl_temps.setText(QCoreApplication.translate("MainWindow", u"<html><head/><body><p align=\"right\"><span style=\" font-size:10pt; font-weight:700; color:#0f172a;\">18:47:22<br/></span><span style=\" font-size:7pt; font-weight:600; color:#94a3b8; letter-spacing:1px;\">DIMANCHE 18 JANVIER</span></p></body></html>", None))
         self.btn_voir_tout_produit.setText(QCoreApplication.translate("MainWindow", u"Toutes les cat\u00e9gories", None))
         self.btn_voir_rupture_produit.setText(QCoreApplication.translate("MainWindow", u"En rupture", None))
         self.btn_ajouter_produit.setText(QCoreApplication.translate("MainWindow", u"Ajouter un article", None))
@@ -2251,20 +1666,7 @@ class Ui_MainWindow(object):
         ___qtablewidgetitem7.setText(QCoreApplication.translate("MainWindow", u"EXP", None))
         ___qtablewidgetitem8 = self.tbw_voir_produit.horizontalHeaderItem(8)
         ___qtablewidgetitem8.setText(QCoreApplication.translate("MainWindow", u"DATE D'AJOUT", None))
-        self.label_30.setText(QCoreApplication.translate("MainWindow", u"\n"
-"                                                                            <html><head/><body><p><span\n"
-"                                                                            style=\"\n"
-"                                                                            font-size:18pt;\n"
-"                                                                            font-weight:700;\n"
-"                                                                            color:#0f172a;\">GESTION\n"
-"                                                                            D'EQUIPE<br/></span><span\n"
-"                                                                            style=\"\n"
-"                                                                            font-size:10pt;\n"
-"                                                                            color:#94a3b8;\">Contr\u00f4lez\n"
-"                                                                            les acc\u00e8s et les\n"
-"                    "
-                        "                                                        permissions du\n"
-"                                                                            personnel</span></p></body></html>", None))
+        self.label_30.setText(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><span style=\" font-size:14pt; font-weight:700; color:#0f172a;\">GESTION D'EQUIPE<br/></span><span style=\" font-size:10pt; color:#94a3b8;\">Contr\u00f4lez les acc\u00e8s et les permissions du personnel</span></p></body></html>", None))
         self.btn_ajouter_caissier.setText(QCoreApplication.translate("MainWindow", u"+ Nouvel Utilisateur", None))
         self.menu_fichier.setTitle(QCoreApplication.translate("MainWindow", u"Fichier", None))
         self.menu_edition.setTitle(QCoreApplication.translate("MainWindow", u"\u00c9dition", None))

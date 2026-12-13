@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_configuration.ui'
+## Form generated from reading UI file 'Interface_configurationQnqlqu.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.10.3
 ##
@@ -26,161 +26,54 @@ class Ui_Wizard(object):
     def setupUi(self, Wizard):
         if not Wizard.objectName():
             Wizard.setObjectName(u"Wizard")
-        Wizard.resize(874, 766)
+        Wizard.resize(507, 500)
         sizePolicy = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
         sizePolicy.setHorizontalStretch(1)
         sizePolicy.setVerticalStretch(1)
         sizePolicy.setHeightForWidth(Wizard.sizePolicy().hasHeightForWidth())
         Wizard.setSizePolicy(sizePolicy)
-        Wizard.setMinimumSize(QSize(720, 540))
-        Wizard.setStyleSheet(u"/* ============================================================   NOVA PHARMA \u2014 TH\u00c8ME WIZARD PREMIUM (RESPONSIVE / MAXIMIZED)   Palette : #023E8A \u2192 #0077B6 \u2192 #00B4D8 \u2192 #90E0EF \u2192 #CAF0F8   Accent Or : #F4A261 | Succ\u00e8s : #16A34A | Erreur : #DC2626   ============================================================ */\n"
-"\n"
-"QWizard { background-color: #f0f4f8; }\n"
+        Wizard.setStyleSheet(u"QWizard { background-color: #f0f4f8; }\n"
 "QWizardPage { background-color: transparent; }\n"
-"\n"
-"/* ===================== HEADERS GRADIENT ===================== */\n"
-"#header_welcome, #header_identity, #header_contact,\n"
-"#header_pharmacy, #header_settings, #header_summary, #header_type,\n"
-"#header_client_config, #header_client_summary {    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,        stop:0 #023E8A, stop:0.4 #0077B6, stop:1 #00B4D8);    border-top-left-radius: 16px;    border-top-right-radius: 16px;    padding: 0;\n"
-"}\n"
-"\n"
-".header_title {    color: #ffffff; font-size: 20px; font-weight: 800;    letter-spacing: 0.5px; background: transp"
-                        "arent;\n"
-"}\n"
-".header_subtitle {    color: #CAF0F8; font-size: 12px; font-weight: 400;    background: transparent;\n"
-"}\n"
-".header_icon { background: transparent; }\n"
-"\n"
-"/* ===================== CARDS ===================== */\n"
-"#card_welcome, #card_identity, #card_contact,\n"
-"#card_pharmacy, #card_settings, #card_summary,\n"
-"#card_type, #card_client_config, #card_client_summary {    background-color: #ffffff;    border: 1px solid #e2e8f0;    border-top: none;    border-bottom-left-radius: 16px;    border-bottom-right-radius: 16px;\n"
-"}\n"
-"\n"
-"/* ===================== SECTION TITLES ===================== */\n"
-".section_title {    color: #023E8A; font-size: 15px; font-weight: 700;    background: transparent; padding: 0 0 4px 0;\n"
-"}\n"
-".hero_title {    color: #023E8A; font-size: 26px; font-weight: 900;    letter-spacing: 0.5px; background: transparent;\n"
-"}\n"
-".hero_subtitle {    color: #64748b; font-size: 14px; background: transparent;\n"
-"}\n"
-"\n"
-"/* ===================== LABELS ========"
-                        "============= */\n"
-"QLabel { color: #334155; font-weight: 500; font-size: 13px; background: transparent; }\n"
-"\n"
-"/* ===================== INPUTS ===================== */\n"
-"QLineEdit, QComboBox, QDoubleSpinBox, QSpinBox, QDateEdit {    background-color: #f8fafc;    border: 1.5px solid #e2e8f0;    border-radius: 10px;    padding: 10px 14px;    color: #1e293b;    font-size: 13px;    selection-background-color: #0077B6;    selection-color: #ffffff;\n"
-"}\n"
-"QLineEdit:focus, QComboBox:focus, QDoubleSpinBox:focus,\n"
-"QSpinBox:focus, QDateEdit:focus {    background-color: #ffffff;    border: 1.5px solid #00B4D8;\n"
-"}\n"
-"QLineEdit:hover, QComboBox:hover, QDoubleSpinBox:hover,\n"
-"QSpinBox:hover, QDateEdit:hover { border-color: #94A3B8; } QLineEdit[echoMode=\"2\"] { font-family: \"Segoe UI\", sans-serif; letter-spacing: 2px; }\n"
-"\n"
-"/* ===================== COMBOBOX ===================== */\n"
-"QComboBox { padding-right: 30px; }\n"
-"QComboBox::drop-down {    subcontrol-origin: padding; subcontrol-position:"
-                        " top right;    width: 30px; border-left: 1px solid #e2e8f0;    border-top-right-radius: 10px; border-bottom-right-radius: 10px;    background: transparent;\n"
-"}\n"
-"QComboBox::down-arrow { image: url(:/Icon/Icons/chevron-down.svg); width: 14px; height: 14px; }\n"
-"QComboBox QAbstractItemView {    background-color: #ffffff; border: 1px solid #e2e8f0;    border-radius: 10px;    selection-background-color: #e0f7fa;    selection-color: #023E8A;    outline: none; padding: 4px;\n"
-"}\n"
-"\n"
-"/* ===================== SPINBOX ===================== */\n"
-"QDoubleSpinBox::up-button, QSpinBox::up-button {    subcontrol-origin: border; subcontrol-position: top right;    width: 24px; height: 20px; border-top-right-radius: 10px; background: transparent;\n"
-"}\n"
-"QDoubleSpinBox::down-button, QSpinBox::down-button {    subcontrol-origin: border; subcontrol-position: bottom right;    width: 24px; height: 20px; border-bottom-right-radius: 10px; background: transparent;\n"
-"}\n"
-"\n"
-"/* ===================== RADIO / CHECKBOX"
-                        " ===================== */\n"
-"QRadioButton {    spacing: 10px; color: #475569; font-size: 13px;    font-weight: 500; background: transparent; padding: 4px 0;\n"
-"}\n"
-"QRadioButton::indicator { width: 20px; height: 20px; }\n"
-"QRadioButton::indicator:unchecked {    border: 2px solid #cbd5e1; border-radius: 10px; background-color: #ffffff;\n"
-"}\n"
-"QRadioButton::indicator:unchecked:hover { border-color: #00B4D8; }\n"
-"QRadioButton::indicator:checked {    border: 2px solid #0077B6; border-radius: 10px; background-color: #0077B6;    image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI4IiB2aWV3Qm94PSIwIDAgOCA4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==);\n"
-"}\n"
-"QCheckBox {    spacing: 10px; color: #475569; font-size: 13px;    font-weight: 500; background: transparent;\n"
-"}\n"
-"QCheckBox::indicator {    width: 20px; height: 20px; border: 2px solid #cbd5e1;    border-radius: 5px; background-color: #ffffff;\n"
-"}\n"
-"QCheckB"
-                        "ox::indicator:hover { border-color: #00B4D8; }\n"
-"QCheckBox::indicator:checked {    border: 2px solid #0077B6; background-color: #0077B6;    image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iOCIgdmlld0JveD0iMCAwIDEwIDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEgNEwzLjUgNi41TDkgMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=);\n"
-"}\n"
-"\n"
-"/* ===================== PHOTO UPLOAD ===================== */\n"
-"#photo_label {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #e2e8f0);    border: 2px dashed #94A3B8; border-radius: 80px;    color: #64748b; font-size: 12px; font-weight: 500;    qproperty-alignment: 'AlignCenter';\n"
-"}\n"
-"#photo_label:hover {    border: 2px dashed #00B4D8;    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #eff6ff, stop:1 #dbeafe);\n"
-"}\n"
-"#btn_upload_photo, #btn_upload_logo {    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, "
-                        "stop:0 #0077B6, stop:1 #00B4D8);    color: #ffffff; border: none; border-radius: 10px;    padding: 10px 24px; font-size: 13px; font-weight: 600;    letter-spacing: 0.3px;\n"
-"}\n"
-"#btn_upload_photo:hover, #btn_upload_logo:hover {    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6);\n"
-"}\n"
-"#btn_upload_photo:pressed, #btn_upload_logo:pressed { background: #023E8A; }\n"
-"\n"
-"/* ===================== ROLE CARDS ===================== */\n"
-".role_card_selected {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa);    border: 2px solid #00B4D8; border-radius: 14px; padding: 20px;\n"
-"}\n"
-"\n"
-"/* ===================== FEATURE CARDS ===================== */\n"
-".feature_card {    background-color: #f8fafc; border: 1px solid #e2e8f0;    border-radius: 12px; padding: 16px;\n"
-"}\n"
-".feature_title { color: #023E8A; font-size: 13px; font-weight: 700; background: transparent; }\n"
-".feature_desc  { color: #64748b; font-size: 11px; background: tra"
-                        "nsparent; }\n"
-"\n"
-"/* ===================== SUMMARY CARDS ===================== */\n"
-".summary_card {    background-color: #f8fafc; border: 1px solid #e2e8f0;    border-radius: 12px; padding: 16px;\n"
-"}\n"
-".summary_label {    color: #94A3B8; font-size: 11px; font-weight: 500;    background: transparent; letter-spacing: 0.5px;\n"
-"}\n"
-".summary_value { color: #1e293b; font-size: 14px; font-weight: 600; background: transparent; }\n"
-"\n"
-"/* ===================== PASSWORD ERROR ===================== */\n"
-"#label_pwd_error {    color: #dc2626; font-size: 12px; font-weight: 600;    padding: 4px 0 0 4px; background: transparent; } #label_pwd_error[valid=\"true\"] { color: #16a34a; }\n"
-"\n"
-"/* ===================== INFO BOX ===================== */\n"
-"#info_box, #info_box_final {    background-color: #f0f9ff; border: 1px solid #bae6fd;    border-left: 4px solid #00B4D8; border-radius: 10px; padding: 14px 18px;\n"
-"}\n"
-"\n"
-"/* ===================== WIZARD BUTTONS ===================== */\n"
-"QWizard QPush"
-                        "Button {    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0077B6, stop:1 #00B4D8);    color: #ffffff; border: none; border-radius: 10px;    padding: 10px 28px; font-size: 13px; font-weight: 700;    min-width: 110px; letter-spacing: 0.3px;\n"
-"}\n"
-"QWizard QPushButton:hover {    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6);\n"
-"}\n"
-"QWizard QPushButton:pressed { background: #023E8A; }\n"
-"QWizard QPushButton:disabled { background: #e2e8f0; color: #94a3b8; }\n"
-"\n"
-"QWizard QPushButton[text=\"Cancel\"],\n"
-"QWizard QPushButton[text=\"Annuler\"],\n"
-"QWizard QPushButton[text=\"&Annuler\"],\n"
-"QWizard QPushButton[text=\"< &Back\"],\n"
-"QWizard QPushButton[text=\"< Back\"],\n"
-"QWizard QPushButton[text=\"&Pr\u00e9c\u00e9dent\"],\n"
-"QWizard QPushButton[text=\"Pr\u00e9c\u00e9dent\"] {    background: transparent; color: #64748b; border: 1.5px solid #e2e8f0;\n"
-"}\n"
-"QWizard QPushButton[text=\"Cancel\"]:hover,\n"
-"QWizard QPushButton[text=\"Annuler\"]:hover,\n"
+"#header_welcome, #header_identity, #header_contact, #header_pharmacy, #header_settings, #header_summary, #header_type, #header_client_config, #header_client_summary { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:0.4 #0077B6, stop:1 #00B4D8); border-top-left-radius: 12px; border-top-right-radius: 12px; }\n"
+"#card_welcome, #card_identity, #card_contact, #card_pharmacy, #card_settings, #card_summary, #card_type, #card_client_config, #card_client_summary { background-color: #ffffff; border: 1px solid #e2e8f0; border-top: none; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }\n"
+"QLabel { color: #334155; font-weight: 500; font-size: 12px; background: transparent; }\n"
+"QLineEdit, QComboBox, QDoubleSpinBox, QSpinBox, QDateEdit { background-color: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 9px; color: #1e293b; font-size: 12px; }\n"
+"QLineEdit:focus,"
+                        " QComboBox:focus, QDoubleSpinBox:focus, QSpinBox:focus, QDateEdit:focus { background-color: #ffffff; border: 1.5px solid #00B4D8; }\n"
+"QLineEdit:hover, QComboBox:hover, QDoubleSpinBox:hover, QSpinBox:hover, QDateEdit:hover { border-color: #94A3B8; }\n"
+"QLineEdit[echoMode=\"2\"] { font-family: \"Segoe UI\", sans-serif; letter-spacing: 2px; }\n"
+"QComboBox { padding-right: 22px; }\n"
+"QComboBox::drop-down { width: 22px; border-left: 1px solid #e2e8f0; background: transparent; }\n"
+"QComboBox::down-arrow { image: url(:/Icon/Icons/chevron-down.svg); width: 11px; height: 11px; }\n"
+"QRadioButton { spacing: 8px; color: #475569; font-size: 12px; font-weight: 500; background: transparent; }\n"
+"QRadioButton::indicator { width: 15px; height: 15px; }\n"
+"QRadioButton::indicator:unchecked { border: 2px solid #cbd5e1; border-radius: 8px; background-color: #ffffff; }\n"
+"QRadioButton::indicator:checked { border: 2px solid #0077B6; border-radius: 8px; background-color: #0077B6; image: url(data:image/svg+xml;base64,PHN2ZyB"
+                        "3aWR0aD0iOCIgaGVpZ2h0PSI4IiB2aWV3Qm94PSIwIDAgOCA4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==); }\n"
+"QCheckBox { spacing: 8px; color: #475569; font-size: 12px; font-weight: 500; background: transparent; }\n"
+"QCheckBox::indicator { width: 15px; height: 15px; border: 2px solid #cbd5e1; border-radius: 4px; background-color: #ffffff; }\n"
+"QCheckBox::indicator:checked { border: 2px solid #0077B6; background-color: #0077B6; image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iOCIgdmlld0JveD0iMCAwIDEwIDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEgNEwzLjUgNi41TDkgMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=); }\n"
+"#photo_label { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #e2e8f0); border: 2px dashed #94A3B8; border-radius: 60px; color: #64748b; font-size: 11px; font-weight: 500; min-width: 90px; min-h"
+                        "eight: 90px; max-width: 90px; max-height: 90px; }\n"
+"#photo_label:hover { border: 2px dashed #00B4D8; }\n"
+"#logo_label { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #e2e8f0); border: 2px dashed #94A3B8; border-radius: 10px; color: #64748b; font-size: 11px; font-weight: 500; min-width: 90px; min-height: 90px; max-width: 90px; max-height: 90px; }\n"
+"#logo_label:hover { border: 2px dashed #00B4D8; }\n"
+"#btn_upload_photo, #btn_upload_logo { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0077B6, stop:1 #00B4D8); color: #ffffff; border: none; border-radius: 8px; padding: 6px 16px; font-size: 12px; font-weight: 600; }\n"
+"#btn_upload_photo:hover, #btn_upload_logo:hover { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); }\n"
+"QWizard QPushButton { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #0077B6, stop:1 #00B4D8); color: #ffffff; border: none; border-radius: 8px; padding: 6px 18px; font-size: 12px; font-weight: 700; }\n"
 ""
-                        "QWizard QPushButton[text=\"&Annuler\"]:hover,\n"
-"QWizard QPushButton[text=\"< &Back\"]:hover,\n"
-"QWizard QPushButton[text=\"< Back\"]:hover,\n"
-"QWizard QPushButton[text=\"&Pr\u00e9c\u00e9dent\"]:hover,\n"
-"QWizard QPushButton[text=\"Pr\u00e9c\u00e9dent\"]:hover {    background: #fef2f2; color: #dc2626; border-color: #fecaca;\n"
-"}\n"
-"\n"
-"/* ===================== CLIENT TEST STATUS ===================== */\n"
-"#label_client_test_result {    color: #64748b; font-size: 13px; font-weight: 600;    background: transparent; } #label_client_test_result[status=\"info\"]    { color: #64748b; } #label_client_test_result[status=\"pending\"] { color: #0077B6; } #label_client_test_result[status=\"success\"] { color: #16A34A; } #label_client_test_result[status=\"error\"]   { color: #DC2626; }\n"
-"\n"
-"#client_summary_details {    color: #1e293b; font-size: 15px; font-weight: 700;    background: transparent;\n"
-"}")
+                        "QWizard QPushButton:hover { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); }\n"
+"QWizard QPushButton:disabled { background: #e2e8f0; color: #94a3b8; }\n"
+"QWizard QPushButton[text=\"Cancel\"], QWizard QPushButton[text=\"Annuler\"], QWizard QPushButton[text=\"&Annuler\"], QWizard QPushButton[text=\"< &Back\"], QWizard QPushButton[text=\"< Back\"], QWizard QPushButton[text=\"&Pr\u00e9c\u00e9dent\"], QWizard QPushButton[text=\"Pr\u00e9c\u00e9dent\"] { background: transparent; color: #64748b; border: 1.5px solid #e2e8f0; }\n"
+"QWizard QPushButton[text=\"Cancel\"]:hover, QWizard QPushButton[text=\"< &Back\"]:hover, QWizard QPushButton[text=\"&Pr\u00e9c\u00e9dent\"]:hover { background: #fef2f2; color: #dc2626; border-color: #fecaca; }\n"
+"#label_pwd_error { color: #dc2626; font-size: 11px; font-weight: 600; background: transparent; }\n"
+"#label_pwd_error[valid=\"true\"] { color: #16a34a; }\n"
+"#label_client_test_result { color: #64748b; font-size: 12px; font-weight: 600; backgro"
+                        "und: transparent; }\n"
+"#label_client_test_result[status=\"pending\"] { color: #0077B6; }\n"
+"#label_client_test_result[status=\"success\"] { color: #16A34A; }\n"
+"#label_client_test_result[status=\"error\"] { color: #DC2626; }\n"
+"#client_summary_details { color: #1e293b; font-size: 14px; font-weight: 700; background: transparent; }")
         Wizard.setWizardStyle(QWizard.WizardStyle.ClassicStyle)
         Wizard.setOptions(QWizard.WizardOption.NoBackButtonOnStartPage|QWizard.WizardOption.NoCancelButton)
         Wizard.setCurrentId(0)
@@ -192,15 +85,16 @@ class Ui_Wizard(object):
         self.layout_type.setContentsMargins(0, 0, 0, 0)
         self.header_type = QFrame(self.page_type)
         self.header_type.setObjectName(u"header_type")
-        self.header_type.setMinimumSize(QSize(0, 130))
-        self.header_type.setMaximumSize(QSize(16777215, 130))
         self.header_type_layout = QHBoxLayout(self.header_type)
         self.header_type_layout.setObjectName(u"header_type_layout")
-        self.header_type_layout.setContentsMargins(48, 26, 48, 26)
+        self.header_type_layout.setContentsMargins(22, 12, 22, 12)
         self.type_icon = QLabel(self.header_type)
         self.type_icon.setObjectName(u"type_icon")
-        self.type_icon.setMinimumSize(QSize(56, 56))
-        self.type_icon.setMaximumSize(QSize(56, 56))
+        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.type_icon.sizePolicy().hasHeightForWidth())
+        self.type_icon.setSizePolicy(sizePolicy1)
         self.type_icon.setStyleSheet(u"background: transparent;")
         self.type_icon.setPixmap(QPixmap(u":/Icon/Icons/settings_white.svg"))
         self.type_icon.setScaledContents(True)
@@ -208,17 +102,17 @@ class Ui_Wizard(object):
         self.header_type_layout.addWidget(self.type_icon)
 
         self.type_text_layout = QVBoxLayout()
-        self.type_text_layout.setSpacing(4)
+        self.type_text_layout.setSpacing(2)
         self.type_text_layout.setObjectName(u"type_text_layout")
         self.type_title = QLabel(self.header_type)
         self.type_title.setObjectName(u"type_title")
-        self.type_title.setStyleSheet(u"color: #ffffff; font-size: 26px; font-weight: 900; letter-spacing: 0.5px; background: transparent;")
+        self.type_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 900; letter-spacing: 0.5px; background: transparent;")
 
         self.type_text_layout.addWidget(self.type_title)
 
         self.type_subtitle = QLabel(self.header_type)
         self.type_subtitle.setObjectName(u"type_subtitle")
-        self.type_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 14px; background: transparent;")
+        self.type_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.type_text_layout.addWidget(self.type_subtitle)
 
@@ -238,45 +132,43 @@ class Ui_Wizard(object):
         self.card_type.setSizePolicy(sizePolicy)
         self.card_type.setFrameShape(QFrame.Shape.NoFrame)
         self.type_content = QVBoxLayout(self.card_type)
-        self.type_content.setSpacing(24)
+        self.type_content.setSpacing(14)
         self.type_content.setObjectName(u"type_content")
-        self.type_content.setContentsMargins(48, 32, 48, 32)
+        self.type_content.setContentsMargins(24, 18, 24, 18)
         self.type_question = QLabel(self.card_type)
         self.type_question.setObjectName(u"type_question")
-        self.type_question.setStyleSheet(u"color: #023E8A; font-size: 24px; font-weight: 900; background: transparent;")
+        self.type_question.setStyleSheet(u"color: #023E8A; font-size: 16px; font-weight: 900; background: transparent;")
         self.type_question.setAlignment(Qt.AlignmentFlag.AlignHCenter)
 
         self.type_content.addWidget(self.type_question)
 
         self.type_subquestion = QLabel(self.card_type)
         self.type_subquestion.setObjectName(u"type_subquestion")
-        self.type_subquestion.setStyleSheet(u"color: #64748b; font-size: 14px; background: transparent;")
+        self.type_subquestion.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
         self.type_subquestion.setAlignment(Qt.AlignmentFlag.AlignHCenter)
 
         self.type_content.addWidget(self.type_subquestion)
 
         self.type_cards_row = QHBoxLayout()
-        self.type_cards_row.setSpacing(24)
+        self.type_cards_row.setSpacing(14)
         self.type_cards_row.setObjectName(u"type_cards_row")
         self.type_card_server = QFrame(self.card_type)
         self.type_card_server.setObjectName(u"type_card_server")
         sizePolicy.setHeightForWidth(self.type_card_server.sizePolicy().hasHeightForWidth())
         self.type_card_server.setSizePolicy(sizePolicy)
-        self.type_card_server.setMinimumSize(QSize(0, 300))
         self.type_card_server.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.type_card_server.setStyleSheet(u"#type_card_server {    background-color: #ffffff;    border: 2px solid #e2e8f0;    border-radius: 18px;\n"
-"}\n"
-"#type_card_server:hover { border-color: #00B4D8; background-color: #f8fafc; } #type_card_server[selected=\"true\"] {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa);    border: 2px solid #00B4D8;\n"
-"}")
+        self.type_card_server.setStyleSheet(u"#type_card_server { background-color: #ffffff; border: 2px solid #e2e8f0; border-radius: 14px; }\n"
+"#type_card_server:hover { border-color: #00B4D8; background-color: #f8fafc; }\n"
+"#type_card_server[selected=\"true\"] { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa); border: 2px solid #00B4D8; }")
         self.type_card_server_layout = QVBoxLayout(self.type_card_server)
-        self.type_card_server_layout.setSpacing(16)
+        self.type_card_server_layout.setSpacing(10)
         self.type_card_server_layout.setObjectName(u"type_card_server_layout")
-        self.type_card_server_layout.setContentsMargins(32, 32, 32, 32)
+        self.type_card_server_layout.setContentsMargins(18, 18, 18, 18)
         self.type_server_icon = QLabel(self.type_card_server)
         self.type_server_icon.setObjectName(u"type_server_icon")
-        self.type_server_icon.setMinimumSize(QSize(88, 88))
-        self.type_server_icon.setMaximumSize(QSize(88, 88))
-        self.type_server_icon.setStyleSheet(u"background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 22px; padding: 16px;")
+        sizePolicy1.setHeightForWidth(self.type_server_icon.sizePolicy().hasHeightForWidth())
+        self.type_server_icon.setSizePolicy(sizePolicy1)
+        self.type_server_icon.setStyleSheet(u"background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 6px;")
         self.type_server_icon.setPixmap(QPixmap(u":/Icon/Icons/server.svg"))
         self.type_server_icon.setScaledContents(True)
 
@@ -284,14 +176,14 @@ class Ui_Wizard(object):
 
         self.type_server_title = QLabel(self.type_card_server)
         self.type_server_title.setObjectName(u"type_server_title")
-        self.type_server_title.setStyleSheet(u"color: #0f172a; font-size: 22px; font-weight: 900; background: transparent;")
+        self.type_server_title.setStyleSheet(u"color: #0f172a; font-size: 16px; font-weight: 900; background: transparent;")
         self.type_server_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.type_card_server_layout.addWidget(self.type_server_title)
 
         self.type_server_desc = QLabel(self.type_card_server)
         self.type_server_desc.setObjectName(u"type_server_desc")
-        self.type_server_desc.setStyleSheet(u"color: #475569; font-size: 13px; background: transparent;")
+        self.type_server_desc.setStyleSheet(u"color: #475569; font-size: 11px; background: transparent;")
         self.type_server_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.type_server_desc.setWordWrap(True)
 
@@ -313,21 +205,19 @@ class Ui_Wizard(object):
         self.type_card_client.setObjectName(u"type_card_client")
         sizePolicy.setHeightForWidth(self.type_card_client.sizePolicy().hasHeightForWidth())
         self.type_card_client.setSizePolicy(sizePolicy)
-        self.type_card_client.setMinimumSize(QSize(0, 300))
         self.type_card_client.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.type_card_client.setStyleSheet(u"#type_card_client {    background-color: #ffffff;    border: 2px solid #e2e8f0;    border-radius: 18px;\n"
-"}\n"
-"#type_card_client:hover { border-color: #16A34A; background-color: #f8fafc; } #type_card_client[selected=\"true\"] {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0fdf4, stop:1 #dcfce7);    border: 2px solid #16A34A;\n"
-"}")
+        self.type_card_client.setStyleSheet(u"#type_card_client { background-color: #ffffff; border: 2px solid #e2e8f0; border-radius: 14px; }\n"
+"#type_card_client:hover { border-color: #16A34A; background-color: #f8fafc; }\n"
+"#type_card_client[selected=\"true\"] { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0fdf4, stop:1 #dcfce7); border: 2px solid #16A34A; }")
         self.type_card_client_layout = QVBoxLayout(self.type_card_client)
-        self.type_card_client_layout.setSpacing(16)
+        self.type_card_client_layout.setSpacing(10)
         self.type_card_client_layout.setObjectName(u"type_card_client_layout")
-        self.type_card_client_layout.setContentsMargins(32, 32, 32, 32)
+        self.type_card_client_layout.setContentsMargins(18, 18, 18, 18)
         self.type_client_icon = QLabel(self.type_card_client)
         self.type_client_icon.setObjectName(u"type_client_icon")
-        self.type_client_icon.setMinimumSize(QSize(88, 88))
-        self.type_client_icon.setMaximumSize(QSize(88, 88))
-        self.type_client_icon.setStyleSheet(u"background-color: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 22px; padding: 16px;")
+        sizePolicy1.setHeightForWidth(self.type_client_icon.sizePolicy().hasHeightForWidth())
+        self.type_client_icon.setSizePolicy(sizePolicy1)
+        self.type_client_icon.setStyleSheet(u"background-color: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 6px;")
         self.type_client_icon.setPixmap(QPixmap(u":/Icon/Icons/monitor.svg"))
         self.type_client_icon.setScaledContents(True)
 
@@ -335,14 +225,14 @@ class Ui_Wizard(object):
 
         self.type_client_title = QLabel(self.type_card_client)
         self.type_client_title.setObjectName(u"type_client_title")
-        self.type_client_title.setStyleSheet(u"color: #0f172a; font-size: 22px; font-weight: 900; background: transparent;")
+        self.type_client_title.setStyleSheet(u"color: #0f172a; font-size: 16px; font-weight: 900; background: transparent;")
         self.type_client_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.type_card_client_layout.addWidget(self.type_client_title)
 
         self.type_client_desc = QLabel(self.type_card_client)
         self.type_client_desc.setObjectName(u"type_client_desc")
-        self.type_client_desc.setStyleSheet(u"color: #475569; font-size: 13px; background: transparent;")
+        self.type_client_desc.setStyleSheet(u"color: #475569; font-size: 11px; background: transparent;")
         self.type_client_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.type_client_desc.setWordWrap(True)
 
@@ -379,32 +269,31 @@ class Ui_Wizard(object):
         self.layout_welcome.setContentsMargins(0, 0, 0, 0)
         self.header_welcome = QFrame(self.page_welcome)
         self.header_welcome.setObjectName(u"header_welcome")
-        self.header_welcome.setMinimumSize(QSize(0, 130))
-        self.header_welcome.setMaximumSize(QSize(16777215, 130))
         self.header_welcome_layout = QHBoxLayout(self.header_welcome)
         self.header_welcome_layout.setObjectName(u"header_welcome_layout")
-        self.header_welcome_layout.setContentsMargins(48, 26, 48, 26)
+        self.header_welcome_layout.setContentsMargins(24, 14, 24, 14)
         self.welcome_logo = QLabel(self.header_welcome)
         self.welcome_logo.setObjectName(u"welcome_logo")
-        self.welcome_logo.setMinimumSize(QSize(76, 76))
-        self.welcome_logo.setMaximumSize(QSize(76, 76))
+        sizePolicy1.setHeightForWidth(self.welcome_logo.sizePolicy().hasHeightForWidth())
+        self.welcome_logo.setSizePolicy(sizePolicy1)
+        self.welcome_logo.setMaximumSize(QSize(32, 32))
         self.welcome_logo.setPixmap(QPixmap(u":/Icon/Icons/1758107223736.png"))
         self.welcome_logo.setScaledContents(True)
 
         self.header_welcome_layout.addWidget(self.welcome_logo)
 
         self.welcome_text_layout = QVBoxLayout()
-        self.welcome_text_layout.setSpacing(4)
+        self.welcome_text_layout.setSpacing(0)
         self.welcome_text_layout.setObjectName(u"welcome_text_layout")
         self.welcome_title = QLabel(self.header_welcome)
         self.welcome_title.setObjectName(u"welcome_title")
-        self.welcome_title.setStyleSheet(u"color: #ffffff; font-size: 30px; font-weight: 900; background: transparent; letter-spacing: 3px;")
+        self.welcome_title.setStyleSheet(u"color: #ffffff; font-size: 18px; font-weight: 900; background: transparent; letter-spacing: 3px;")
 
         self.welcome_text_layout.addWidget(self.welcome_title)
 
         self.welcome_subtitle = QLabel(self.header_welcome)
         self.welcome_subtitle.setObjectName(u"welcome_subtitle")
-        self.welcome_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent; letter-spacing: 0.5px;")
+        self.welcome_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent; letter-spacing: 0.5px;")
 
         self.welcome_text_layout.addWidget(self.welcome_subtitle)
 
@@ -424,19 +313,19 @@ class Ui_Wizard(object):
         self.card_welcome.setSizePolicy(sizePolicy)
         self.card_welcome.setFrameShape(QFrame.Shape.NoFrame)
         self.welcome_content = QVBoxLayout(self.card_welcome)
-        self.welcome_content.setSpacing(22)
+        self.welcome_content.setSpacing(14)
         self.welcome_content.setObjectName(u"welcome_content")
-        self.welcome_content.setContentsMargins(60, 40, 60, 40)
+        self.welcome_content.setContentsMargins(28, 20, 28, 20)
         self.welcome_main_title = QLabel(self.card_welcome)
         self.welcome_main_title.setObjectName(u"welcome_main_title")
-        self.welcome_main_title.setStyleSheet(u"color: #023E8A; font-size: 34px; font-weight: 900; letter-spacing: 1px; background: transparent;")
+        self.welcome_main_title.setStyleSheet(u"color: #023E8A; font-size: 24px; font-weight: 900; letter-spacing: 1px; background: transparent;")
         self.welcome_main_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.welcome_content.addWidget(self.welcome_main_title)
 
         self.welcome_main_subtitle = QLabel(self.card_welcome)
         self.welcome_main_subtitle.setObjectName(u"welcome_main_subtitle")
-        self.welcome_main_subtitle.setStyleSheet(u"color: #64748b; font-size: 15px; background: transparent;")
+        self.welcome_main_subtitle.setStyleSheet(u"color: #64748b; font-size: 13px; background: transparent;")
         self.welcome_main_subtitle.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.welcome_main_subtitle.setWordWrap(True)
 
@@ -449,12 +338,12 @@ class Ui_Wizard(object):
         self.welcome_content.addWidget(self.divider_welcome)
 
         self.role_section_header = QHBoxLayout()
-        self.role_section_header.setSpacing(10)
+        self.role_section_header.setSpacing(8)
         self.role_section_header.setObjectName(u"role_section_header")
         self.role_section_icon = QLabel(self.card_welcome)
         self.role_section_icon.setObjectName(u"role_section_icon")
-        self.role_section_icon.setMinimumSize(QSize(24, 24))
-        self.role_section_icon.setMaximumSize(QSize(24, 24))
+        sizePolicy1.setHeightForWidth(self.role_section_icon.sizePolicy().hasHeightForWidth())
+        self.role_section_icon.setSizePolicy(sizePolicy1)
         self.role_section_icon.setPixmap(QPixmap(u":/Icon/Icons/user-check.svg"))
         self.role_section_icon.setScaledContents(True)
 
@@ -462,7 +351,7 @@ class Ui_Wizard(object):
 
         self.role_section_title = QLabel(self.card_welcome)
         self.role_section_title.setObjectName(u"role_section_title")
-        self.role_section_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.role_section_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.role_section_header.addWidget(self.role_section_title)
 
@@ -474,7 +363,7 @@ class Ui_Wizard(object):
         self.welcome_content.addLayout(self.role_section_header)
 
         self.role_cards_layout = QHBoxLayout()
-        self.role_cards_layout.setSpacing(20)
+        self.role_cards_layout.setSpacing(14)
         self.role_cards_layout.setObjectName(u"role_cards_layout")
         self.role_left_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
@@ -482,19 +371,20 @@ class Ui_Wizard(object):
 
         self.role_card_pharmacien = QFrame(self.card_welcome)
         self.role_card_pharmacien.setObjectName(u"role_card_pharmacien")
-        sizePolicy.setHeightForWidth(self.role_card_pharmacien.sizePolicy().hasHeightForWidth())
-        self.role_card_pharmacien.setSizePolicy(sizePolicy)
-        self.role_card_pharmacien.setMinimumSize(QSize(560, 240))
-        self.role_card_pharmacien.setMaximumSize(QSize(760, 320))
-        self.role_card_pharmacien.setStyleSheet(u"#role_card_pharmacien {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa);    border: 2px solid #00B4D8;    border-radius: 18px;    padding: 24px;\n"
-"}")
+        sizePolicy2 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
+        sizePolicy2.setHorizontalStretch(1)
+        sizePolicy2.setVerticalStretch(0)
+        sizePolicy2.setHeightForWidth(self.role_card_pharmacien.sizePolicy().hasHeightForWidth())
+        self.role_card_pharmacien.setSizePolicy(sizePolicy2)
+        self.role_card_pharmacien.setStyleSheet(u"#role_card_pharmacien { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa); border: 2px solid #00B4D8; border-radius: 14px; }")
         self.pharmacien_card_layout = QVBoxLayout(self.role_card_pharmacien)
-        self.pharmacien_card_layout.setSpacing(14)
+        self.pharmacien_card_layout.setSpacing(10)
         self.pharmacien_card_layout.setObjectName(u"pharmacien_card_layout")
+        self.pharmacien_card_layout.setContentsMargins(20, 14, 20, 14)
         self.pharmacien_icon = QLabel(self.role_card_pharmacien)
         self.pharmacien_icon.setObjectName(u"pharmacien_icon")
-        self.pharmacien_icon.setMinimumSize(QSize(68, 68))
-        self.pharmacien_icon.setMaximumSize(QSize(68, 68))
+        sizePolicy1.setHeightForWidth(self.pharmacien_icon.sizePolicy().hasHeightForWidth())
+        self.pharmacien_icon.setSizePolicy(sizePolicy1)
         self.pharmacien_icon.setPixmap(QPixmap(u":/Icon/Icons/pharmacy.svg"))
         self.pharmacien_icon.setScaledContents(True)
 
@@ -502,13 +392,13 @@ class Ui_Wizard(object):
 
         self.pharmacien_label = QLabel(self.role_card_pharmacien)
         self.pharmacien_label.setObjectName(u"pharmacien_label")
-        self.pharmacien_label.setStyleSheet(u"color: #023E8A; font-size: 26px; font-weight: 900; background: transparent;")
+        self.pharmacien_label.setStyleSheet(u"color: #023E8A; font-size: 20px; font-weight: 900; background: transparent;")
 
         self.pharmacien_card_layout.addWidget(self.pharmacien_label, 0, Qt.AlignmentFlag.AlignHCenter)
 
         self.pharmacien_desc = QLabel(self.role_card_pharmacien)
         self.pharmacien_desc.setObjectName(u"pharmacien_desc")
-        self.pharmacien_desc.setStyleSheet(u"color: #475569; font-size: 13px; background: transparent;")
+        self.pharmacien_desc.setStyleSheet(u"color: #475569; font-size: 12px; background: transparent;")
         self.pharmacien_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.pharmacien_desc.setWordWrap(True)
 
@@ -525,24 +415,21 @@ class Ui_Wizard(object):
         self.welcome_content.addLayout(self.role_cards_layout)
 
         self.features_layout = QHBoxLayout()
-        self.features_layout.setSpacing(18)
+        self.features_layout.setSpacing(12)
         self.features_layout.setObjectName(u"features_layout")
         self.feature_1 = QFrame(self.card_welcome)
         self.feature_1.setObjectName(u"feature_1")
-        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
-        sizePolicy1.setHorizontalStretch(1)
-        sizePolicy1.setVerticalStretch(0)
-        sizePolicy1.setHeightForWidth(self.feature_1.sizePolicy().hasHeightForWidth())
-        self.feature_1.setSizePolicy(sizePolicy1)
-        self.feature_1.setMinimumSize(QSize(0, 130))
-        self.feature_1.setStyleSheet(u"#feature_1 { background-color: #f0f9ff; border: 1px solid #bae6fd; border-radius: 14px; padding: 18px; }")
+        sizePolicy2.setHeightForWidth(self.feature_1.sizePolicy().hasHeightForWidth())
+        self.feature_1.setSizePolicy(sizePolicy2)
+        self.feature_1.setStyleSheet(u"#feature_1 { background-color: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; }")
         self.f1_layout = QVBoxLayout(self.feature_1)
-        self.f1_layout.setSpacing(8)
+        self.f1_layout.setSpacing(6)
         self.f1_layout.setObjectName(u"f1_layout")
+        self.f1_layout.setContentsMargins(10, 10, 10, 10)
         self.f1_icon = QLabel(self.feature_1)
         self.f1_icon.setObjectName(u"f1_icon")
-        self.f1_icon.setMinimumSize(QSize(36, 36))
-        self.f1_icon.setMaximumSize(QSize(36, 36))
+        sizePolicy1.setHeightForWidth(self.f1_icon.sizePolicy().hasHeightForWidth())
+        self.f1_icon.setSizePolicy(sizePolicy1)
         self.f1_icon.setPixmap(QPixmap(u":/Icon/Icons/search.svg"))
         self.f1_icon.setScaledContents(True)
 
@@ -550,14 +437,14 @@ class Ui_Wizard(object):
 
         self.f1_title = QLabel(self.feature_1)
         self.f1_title.setObjectName(u"f1_title")
-        self.f1_title.setStyleSheet(u"color: #023E8A; font-size: 14px; font-weight: 800; background: transparent;")
+        self.f1_title.setStyleSheet(u"color: #023E8A; font-size: 12px; font-weight: 800; background: transparent;")
         self.f1_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.f1_layout.addWidget(self.f1_title)
 
         self.f1_desc = QLabel(self.feature_1)
         self.f1_desc.setObjectName(u"f1_desc")
-        self.f1_desc.setStyleSheet(u"color: #64748b; font-size: 12px; background: transparent;")
+        self.f1_desc.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
         self.f1_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.f1_desc.setWordWrap(True)
 
@@ -568,17 +455,17 @@ class Ui_Wizard(object):
 
         self.feature_2 = QFrame(self.card_welcome)
         self.feature_2.setObjectName(u"feature_2")
-        sizePolicy1.setHeightForWidth(self.feature_2.sizePolicy().hasHeightForWidth())
-        self.feature_2.setSizePolicy(sizePolicy1)
-        self.feature_2.setMinimumSize(QSize(0, 130))
-        self.feature_2.setStyleSheet(u"#feature_2 { background-color: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 14px; padding: 18px; }")
+        sizePolicy2.setHeightForWidth(self.feature_2.sizePolicy().hasHeightForWidth())
+        self.feature_2.setSizePolicy(sizePolicy2)
+        self.feature_2.setStyleSheet(u"#feature_2 { background-color: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; }")
         self.f2_layout = QVBoxLayout(self.feature_2)
-        self.f2_layout.setSpacing(8)
+        self.f2_layout.setSpacing(6)
         self.f2_layout.setObjectName(u"f2_layout")
+        self.f2_layout.setContentsMargins(10, 10, 10, 10)
         self.f2_icon = QLabel(self.feature_2)
         self.f2_icon.setObjectName(u"f2_icon")
-        self.f2_icon.setMinimumSize(QSize(36, 36))
-        self.f2_icon.setMaximumSize(QSize(36, 36))
+        sizePolicy1.setHeightForWidth(self.f2_icon.sizePolicy().hasHeightForWidth())
+        self.f2_icon.setSizePolicy(sizePolicy1)
         self.f2_icon.setPixmap(QPixmap(u":/Icon/Icons/clock.svg"))
         self.f2_icon.setScaledContents(True)
 
@@ -586,14 +473,14 @@ class Ui_Wizard(object):
 
         self.f2_title = QLabel(self.feature_2)
         self.f2_title.setObjectName(u"f2_title")
-        self.f2_title.setStyleSheet(u"color: #166534; font-size: 14px; font-weight: 800; background: transparent;")
+        self.f2_title.setStyleSheet(u"color: #166534; font-size: 12px; font-weight: 800; background: transparent;")
         self.f2_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.f2_layout.addWidget(self.f2_title)
 
         self.f2_desc = QLabel(self.feature_2)
         self.f2_desc.setObjectName(u"f2_desc")
-        self.f2_desc.setStyleSheet(u"color: #64748b; font-size: 12px; background: transparent;")
+        self.f2_desc.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
         self.f2_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.f2_desc.setWordWrap(True)
 
@@ -604,17 +491,17 @@ class Ui_Wizard(object):
 
         self.feature_3 = QFrame(self.card_welcome)
         self.feature_3.setObjectName(u"feature_3")
-        sizePolicy1.setHeightForWidth(self.feature_3.sizePolicy().hasHeightForWidth())
-        self.feature_3.setSizePolicy(sizePolicy1)
-        self.feature_3.setMinimumSize(QSize(0, 130))
-        self.feature_3.setStyleSheet(u"#feature_3 { background-color: #fefce8; border: 1px solid #fef08a; border-radius: 14px; padding: 18px; }")
+        sizePolicy2.setHeightForWidth(self.feature_3.sizePolicy().hasHeightForWidth())
+        self.feature_3.setSizePolicy(sizePolicy2)
+        self.feature_3.setStyleSheet(u"#feature_3 { background-color: #fefce8; border: 1px solid #fef08a; border-radius: 10px; }")
         self.f3_layout = QVBoxLayout(self.feature_3)
-        self.f3_layout.setSpacing(8)
+        self.f3_layout.setSpacing(6)
         self.f3_layout.setObjectName(u"f3_layout")
+        self.f3_layout.setContentsMargins(10, 10, 10, 10)
         self.f3_icon = QLabel(self.feature_3)
         self.f3_icon.setObjectName(u"f3_icon")
-        self.f3_icon.setMinimumSize(QSize(36, 36))
-        self.f3_icon.setMaximumSize(QSize(36, 36))
+        sizePolicy1.setHeightForWidth(self.f3_icon.sizePolicy().hasHeightForWidth())
+        self.f3_icon.setSizePolicy(sizePolicy1)
         self.f3_icon.setPixmap(QPixmap(u":/Icon/Icons/archive.svg"))
         self.f3_icon.setScaledContents(True)
 
@@ -622,14 +509,14 @@ class Ui_Wizard(object):
 
         self.f3_title = QLabel(self.feature_3)
         self.f3_title.setObjectName(u"f3_title")
-        self.f3_title.setStyleSheet(u"color: #854d0e; font-size: 14px; font-weight: 800; background: transparent;")
+        self.f3_title.setStyleSheet(u"color: #854d0e; font-size: 12px; font-weight: 800; background: transparent;")
         self.f3_title.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.f3_layout.addWidget(self.f3_title)
 
         self.f3_desc = QLabel(self.feature_3)
         self.f3_desc.setObjectName(u"f3_desc")
-        self.f3_desc.setStyleSheet(u"color: #64748b; font-size: 12px; background: transparent;")
+        self.f3_desc.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
         self.f3_desc.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.f3_desc.setWordWrap(True)
 
@@ -657,15 +544,13 @@ class Ui_Wizard(object):
         self.layout_identity.setContentsMargins(0, 0, 0, 0)
         self.header_identity = QFrame(self.page_identity)
         self.header_identity.setObjectName(u"header_identity")
-        self.header_identity.setMinimumSize(QSize(0, 100))
-        self.header_identity.setMaximumSize(QSize(16777215, 100))
         self.header_identity_layout = QHBoxLayout(self.header_identity)
         self.header_identity_layout.setObjectName(u"header_identity_layout")
-        self.header_identity_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_identity_layout.setContentsMargins(22, 12, 22, 12)
         self.identity_icon = QLabel(self.header_identity)
         self.identity_icon.setObjectName(u"identity_icon")
-        self.identity_icon.setMinimumSize(QSize(42, 42))
-        self.identity_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.identity_icon.sizePolicy().hasHeightForWidth())
+        self.identity_icon.setSizePolicy(sizePolicy1)
         self.identity_icon.setStyleSheet(u"background: transparent;")
         self.identity_icon.setPixmap(QPixmap(u":/Icon/Icons/identity_white.svg"))
         self.identity_icon.setScaledContents(True)
@@ -677,13 +562,13 @@ class Ui_Wizard(object):
         self.identity_text_layout.setObjectName(u"identity_text_layout")
         self.identity_title = QLabel(self.header_identity)
         self.identity_title.setObjectName(u"identity_title")
-        self.identity_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.identity_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.identity_text_layout.addWidget(self.identity_title)
 
         self.identity_subtitle = QLabel(self.header_identity)
         self.identity_subtitle.setObjectName(u"identity_subtitle")
-        self.identity_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.identity_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.identity_text_layout.addWidget(self.identity_subtitle)
 
@@ -703,16 +588,14 @@ class Ui_Wizard(object):
         self.card_identity.setSizePolicy(sizePolicy)
         self.card_identity.setFrameShape(QFrame.Shape.NoFrame)
         self.identity_content = QVBoxLayout(self.card_identity)
-        self.identity_content.setSpacing(18)
+        self.identity_content.setSpacing(10)
         self.identity_content.setObjectName(u"identity_content")
-        self.identity_content.setContentsMargins(40, 30, 40, 30)
+        self.identity_content.setContentsMargins(26, 18, 26, 18)
         self.photo_layout = QVBoxLayout()
-        self.photo_layout.setSpacing(10)
+        self.photo_layout.setSpacing(6)
         self.photo_layout.setObjectName(u"photo_layout")
         self.photo_label = QLabel(self.card_identity)
         self.photo_label.setObjectName(u"photo_label")
-        self.photo_label.setMinimumSize(QSize(140, 140))
-        self.photo_label.setMaximumSize(QSize(140, 140))
         self.photo_label.setScaledContents(True)
         self.photo_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
@@ -720,17 +603,16 @@ class Ui_Wizard(object):
 
         self.btn_upload_photo = QPushButton(self.card_identity)
         self.btn_upload_photo.setObjectName(u"btn_upload_photo")
-        self.btn_upload_photo.setMinimumSize(QSize(158, 42))
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/camera_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_upload_photo.setIcon(icon)
-        self.btn_upload_photo.setIconSize(QSize(16, 16))
+        self.btn_upload_photo.setIconSize(QSize(14, 14))
 
         self.photo_layout.addWidget(self.btn_upload_photo, 0, Qt.AlignmentFlag.AlignHCenter)
 
         self.photo_hint = QLabel(self.card_identity)
         self.photo_hint.setObjectName(u"photo_hint")
-        self.photo_hint.setStyleSheet(u"color: #94A3B8; font-size: 11px; background: transparent;")
+        self.photo_hint.setStyleSheet(u"color: #94A3B8; font-size: 10px; background: transparent;")
 
         self.photo_layout.addWidget(self.photo_hint, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -744,12 +626,12 @@ class Ui_Wizard(object):
         self.identity_content.addWidget(self.divider_identity_1)
 
         self.section_identity_header_layout = QHBoxLayout()
-        self.section_identity_header_layout.setSpacing(10)
+        self.section_identity_header_layout.setSpacing(8)
         self.section_identity_header_layout.setObjectName(u"section_identity_header_layout")
         self.section_identity_icon = QLabel(self.card_identity)
         self.section_identity_icon.setObjectName(u"section_identity_icon")
-        self.section_identity_icon.setMinimumSize(QSize(22, 22))
-        self.section_identity_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_identity_icon.sizePolicy().hasHeightForWidth())
+        self.section_identity_icon.setSizePolicy(sizePolicy1)
         self.section_identity_icon.setPixmap(QPixmap(u":/Icon/Icons/identity.svg"))
         self.section_identity_icon.setScaledContents(True)
 
@@ -757,7 +639,7 @@ class Ui_Wizard(object):
 
         self.section_identity_title = QLabel(self.card_identity)
         self.section_identity_title.setObjectName(u"section_identity_title")
-        self.section_identity_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_identity_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_identity_header_layout.addWidget(self.section_identity_title)
 
@@ -771,8 +653,8 @@ class Ui_Wizard(object):
         self.form_identity = QFormLayout()
         self.form_identity.setObjectName(u"form_identity")
         self.form_identity.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_identity.setHorizontalSpacing(20)
-        self.form_identity.setVerticalSpacing(12)
+        self.form_identity.setHorizontalSpacing(14)
+        self.form_identity.setVerticalSpacing(8)
         self.label_first_name = QLabel(self.card_identity)
         self.label_first_name.setObjectName(u"label_first_name")
 
@@ -780,7 +662,6 @@ class Ui_Wizard(object):
 
         self.input_first_name = QLineEdit(self.card_identity)
         self.input_first_name.setObjectName(u"input_first_name")
-        self.input_first_name.setMinimumSize(QSize(0, 44))
 
         self.form_identity.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_first_name)
 
@@ -791,7 +672,6 @@ class Ui_Wizard(object):
 
         self.input_name = QLineEdit(self.card_identity)
         self.input_name.setObjectName(u"input_name")
-        self.input_name.setMinimumSize(QSize(0, 44))
 
         self.form_identity.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_name)
 
@@ -802,7 +682,6 @@ class Ui_Wizard(object):
 
         self.input_last_name = QLineEdit(self.card_identity)
         self.input_last_name.setObjectName(u"input_last_name")
-        self.input_last_name.setMinimumSize(QSize(0, 44))
 
         self.form_identity.setWidget(2, QFormLayout.ItemRole.FieldRole, self.input_last_name)
 
@@ -816,12 +695,12 @@ class Ui_Wizard(object):
         self.identity_content.addWidget(self.divider_identity_2)
 
         self.section_demo_header_layout = QHBoxLayout()
-        self.section_demo_header_layout.setSpacing(10)
+        self.section_demo_header_layout.setSpacing(8)
         self.section_demo_header_layout.setObjectName(u"section_demo_header_layout")
         self.section_demo_icon = QLabel(self.card_identity)
         self.section_demo_icon.setObjectName(u"section_demo_icon")
-        self.section_demo_icon.setMinimumSize(QSize(22, 22))
-        self.section_demo_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_demo_icon.sizePolicy().hasHeightForWidth())
+        self.section_demo_icon.setSizePolicy(sizePolicy1)
         self.section_demo_icon.setPixmap(QPixmap(u":/Icon/Icons/globe.svg"))
         self.section_demo_icon.setScaledContents(True)
 
@@ -829,7 +708,7 @@ class Ui_Wizard(object):
 
         self.section_demo_title = QLabel(self.card_identity)
         self.section_demo_title.setObjectName(u"section_demo_title")
-        self.section_demo_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_demo_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_demo_header_layout.addWidget(self.section_demo_title)
 
@@ -843,8 +722,8 @@ class Ui_Wizard(object):
         self.form_demo = QFormLayout()
         self.form_demo.setObjectName(u"form_demo")
         self.form_demo.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_demo.setHorizontalSpacing(20)
-        self.form_demo.setVerticalSpacing(12)
+        self.form_demo.setHorizontalSpacing(14)
+        self.form_demo.setVerticalSpacing(8)
         self.label_sexe = QLabel(self.card_identity)
         self.label_sexe.setObjectName(u"label_sexe")
 
@@ -854,19 +733,17 @@ class Ui_Wizard(object):
         self.frame_sexe.setObjectName(u"frame_sexe")
         self.frame_sexe.setStyleSheet(u"#frame_sexe { background: transparent; }")
         self.sexe_layout = QHBoxLayout(self.frame_sexe)
-        self.sexe_layout.setSpacing(24)
+        self.sexe_layout.setSpacing(16)
         self.sexe_layout.setObjectName(u"sexe_layout")
         self.sexe_layout.setContentsMargins(0, 0, 0, 0)
         self.radio_homme = QRadioButton(self.frame_sexe)
         self.radio_homme.setObjectName(u"radio_homme")
-        self.radio_homme.setMinimumSize(QSize(0, 44))
         self.radio_homme.setChecked(True)
 
         self.sexe_layout.addWidget(self.radio_homme)
 
         self.radio_femme = QRadioButton(self.frame_sexe)
         self.radio_femme.setObjectName(u"radio_femme")
-        self.radio_femme.setMinimumSize(QSize(0, 44))
 
         self.sexe_layout.addWidget(self.radio_femme)
 
@@ -884,7 +761,6 @@ class Ui_Wizard(object):
 
         self.input_date_of_birth = QDateEdit(self.card_identity)
         self.input_date_of_birth.setObjectName(u"input_date_of_birth")
-        self.input_date_of_birth.setMinimumSize(QSize(0, 44))
         self.input_date_of_birth.setCalendarPopup(True)
 
         self.form_demo.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_date_of_birth)
@@ -896,7 +772,6 @@ class Ui_Wizard(object):
 
         self.input_age = QSpinBox(self.card_identity)
         self.input_age.setObjectName(u"input_age")
-        self.input_age.setMinimumSize(QSize(0, 44))
         self.input_age.setReadOnly(True)
         self.input_age.setMaximum(120)
 
@@ -909,7 +784,6 @@ class Ui_Wizard(object):
 
         self.input_nationality = QComboBox(self.card_identity)
         self.input_nationality.setObjectName(u"input_nationality")
-        self.input_nationality.setMinimumSize(QSize(0, 44))
 
         self.form_demo.setWidget(3, QFormLayout.ItemRole.FieldRole, self.input_nationality)
 
@@ -932,15 +806,13 @@ class Ui_Wizard(object):
         self.layout_contact.setContentsMargins(0, 0, 0, 0)
         self.header_contact = QFrame(self.page_contact)
         self.header_contact.setObjectName(u"header_contact")
-        self.header_contact.setMinimumSize(QSize(0, 100))
-        self.header_contact.setMaximumSize(QSize(16777215, 100))
         self.header_contact_layout = QHBoxLayout(self.header_contact)
         self.header_contact_layout.setObjectName(u"header_contact_layout")
-        self.header_contact_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_contact_layout.setContentsMargins(22, 12, 22, 12)
         self.contact_icon = QLabel(self.header_contact)
         self.contact_icon.setObjectName(u"contact_icon")
-        self.contact_icon.setMinimumSize(QSize(42, 42))
-        self.contact_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.contact_icon.sizePolicy().hasHeightForWidth())
+        self.contact_icon.setSizePolicy(sizePolicy1)
         self.contact_icon.setStyleSheet(u"background: transparent;")
         self.contact_icon.setPixmap(QPixmap(u":/Icon/Icons/lock_white.svg"))
         self.contact_icon.setScaledContents(True)
@@ -952,13 +824,13 @@ class Ui_Wizard(object):
         self.contact_text_layout.setObjectName(u"contact_text_layout")
         self.contact_title = QLabel(self.header_contact)
         self.contact_title.setObjectName(u"contact_title")
-        self.contact_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.contact_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.contact_text_layout.addWidget(self.contact_title)
 
         self.contact_subtitle = QLabel(self.header_contact)
         self.contact_subtitle.setObjectName(u"contact_subtitle")
-        self.contact_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.contact_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.contact_text_layout.addWidget(self.contact_subtitle)
 
@@ -978,16 +850,16 @@ class Ui_Wizard(object):
         self.card_contact.setSizePolicy(sizePolicy)
         self.card_contact.setFrameShape(QFrame.Shape.NoFrame)
         self.contact_content = QVBoxLayout(self.card_contact)
-        self.contact_content.setSpacing(18)
+        self.contact_content.setSpacing(10)
         self.contact_content.setObjectName(u"contact_content")
-        self.contact_content.setContentsMargins(40, 30, 40, 30)
+        self.contact_content.setContentsMargins(26, 18, 26, 18)
         self.section_contact_header_layout = QHBoxLayout()
-        self.section_contact_header_layout.setSpacing(10)
+        self.section_contact_header_layout.setSpacing(8)
         self.section_contact_header_layout.setObjectName(u"section_contact_header_layout")
         self.section_contact_icon = QLabel(self.card_contact)
         self.section_contact_icon.setObjectName(u"section_contact_icon")
-        self.section_contact_icon.setMinimumSize(QSize(22, 22))
-        self.section_contact_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_contact_icon.sizePolicy().hasHeightForWidth())
+        self.section_contact_icon.setSizePolicy(sizePolicy1)
         self.section_contact_icon.setPixmap(QPixmap(u":/Icon/Icons/phone.svg"))
         self.section_contact_icon.setScaledContents(True)
 
@@ -995,7 +867,7 @@ class Ui_Wizard(object):
 
         self.section_contact_title = QLabel(self.card_contact)
         self.section_contact_title.setObjectName(u"section_contact_title")
-        self.section_contact_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_contact_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_contact_header_layout.addWidget(self.section_contact_title)
 
@@ -1009,8 +881,8 @@ class Ui_Wizard(object):
         self.form_contact = QFormLayout()
         self.form_contact.setObjectName(u"form_contact")
         self.form_contact.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_contact.setHorizontalSpacing(20)
-        self.form_contact.setVerticalSpacing(12)
+        self.form_contact.setHorizontalSpacing(14)
+        self.form_contact.setVerticalSpacing(8)
         self.label_email = QLabel(self.card_contact)
         self.label_email.setObjectName(u"label_email")
 
@@ -1018,7 +890,6 @@ class Ui_Wizard(object):
 
         self.input_email = QLineEdit(self.card_contact)
         self.input_email.setObjectName(u"input_email")
-        self.input_email.setMinimumSize(QSize(0, 44))
 
         self.form_contact.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_email)
 
@@ -1029,7 +900,6 @@ class Ui_Wizard(object):
 
         self.input_phone = QLineEdit(self.card_contact)
         self.input_phone.setObjectName(u"input_phone")
-        self.input_phone.setMinimumSize(QSize(0, 44))
 
         self.form_contact.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_phone)
 
@@ -1043,12 +913,12 @@ class Ui_Wizard(object):
         self.contact_content.addWidget(self.divider_contact)
 
         self.section_security_header_layout = QHBoxLayout()
-        self.section_security_header_layout.setSpacing(10)
+        self.section_security_header_layout.setSpacing(8)
         self.section_security_header_layout.setObjectName(u"section_security_header_layout")
         self.section_security_icon = QLabel(self.card_contact)
         self.section_security_icon.setObjectName(u"section_security_icon")
-        self.section_security_icon.setMinimumSize(QSize(22, 22))
-        self.section_security_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_security_icon.sizePolicy().hasHeightForWidth())
+        self.section_security_icon.setSizePolicy(sizePolicy1)
         self.section_security_icon.setPixmap(QPixmap(u":/Icon/Icons/lock.svg"))
         self.section_security_icon.setScaledContents(True)
 
@@ -1056,7 +926,7 @@ class Ui_Wizard(object):
 
         self.section_security_title = QLabel(self.card_contact)
         self.section_security_title.setObjectName(u"section_security_title")
-        self.section_security_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_security_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_security_header_layout.addWidget(self.section_security_title)
 
@@ -1070,8 +940,8 @@ class Ui_Wizard(object):
         self.form_security = QFormLayout()
         self.form_security.setObjectName(u"form_security")
         self.form_security.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_security.setHorizontalSpacing(20)
-        self.form_security.setVerticalSpacing(12)
+        self.form_security.setHorizontalSpacing(14)
+        self.form_security.setVerticalSpacing(8)
         self.label_password = QLabel(self.card_contact)
         self.label_password.setObjectName(u"label_password")
 
@@ -1079,7 +949,6 @@ class Ui_Wizard(object):
 
         self.input_password = QLineEdit(self.card_contact)
         self.input_password.setObjectName(u"input_password")
-        self.input_password.setMinimumSize(QSize(0, 44))
         self.input_password.setEchoMode(QLineEdit.EchoMode.Password)
 
         self.form_security.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_password)
@@ -1091,7 +960,6 @@ class Ui_Wizard(object):
 
         self.input_password_confirm = QLineEdit(self.card_contact)
         self.input_password_confirm.setObjectName(u"input_password_confirm")
-        self.input_password_confirm.setMinimumSize(QSize(0, 44))
         self.input_password_confirm.setEchoMode(QLineEdit.EchoMode.Password)
 
         self.form_security.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_password_confirm)
@@ -1121,15 +989,13 @@ class Ui_Wizard(object):
         self.layout_pharmacy.setContentsMargins(0, 0, 0, 0)
         self.header_pharmacy = QFrame(self.page_pharmacy)
         self.header_pharmacy.setObjectName(u"header_pharmacy")
-        self.header_pharmacy.setMinimumSize(QSize(0, 100))
-        self.header_pharmacy.setMaximumSize(QSize(16777215, 100))
         self.header_pharmacy_layout = QHBoxLayout(self.header_pharmacy)
         self.header_pharmacy_layout.setObjectName(u"header_pharmacy_layout")
-        self.header_pharmacy_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_pharmacy_layout.setContentsMargins(22, 12, 22, 12)
         self.pharmacy_icon = QLabel(self.header_pharmacy)
         self.pharmacy_icon.setObjectName(u"pharmacy_icon")
-        self.pharmacy_icon.setMinimumSize(QSize(42, 42))
-        self.pharmacy_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.pharmacy_icon.sizePolicy().hasHeightForWidth())
+        self.pharmacy_icon.setSizePolicy(sizePolicy1)
         self.pharmacy_icon.setStyleSheet(u"background: transparent;")
         self.pharmacy_icon.setPixmap(QPixmap(u":/Icon/Icons/pharmacy_white.svg"))
         self.pharmacy_icon.setScaledContents(True)
@@ -1141,13 +1007,13 @@ class Ui_Wizard(object):
         self.pharmacy_text_layout.setObjectName(u"pharmacy_text_layout")
         self.pharmacy_title = QLabel(self.header_pharmacy)
         self.pharmacy_title.setObjectName(u"pharmacy_title")
-        self.pharmacy_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.pharmacy_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.pharmacy_text_layout.addWidget(self.pharmacy_title)
 
         self.pharmacy_subtitle = QLabel(self.header_pharmacy)
         self.pharmacy_subtitle.setObjectName(u"pharmacy_subtitle")
-        self.pharmacy_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.pharmacy_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.pharmacy_text_layout.addWidget(self.pharmacy_subtitle)
 
@@ -1167,19 +1033,14 @@ class Ui_Wizard(object):
         self.card_pharmacy.setSizePolicy(sizePolicy)
         self.card_pharmacy.setFrameShape(QFrame.Shape.NoFrame)
         self.pharmacy_content = QVBoxLayout(self.card_pharmacy)
-        self.pharmacy_content.setSpacing(18)
+        self.pharmacy_content.setSpacing(10)
         self.pharmacy_content.setObjectName(u"pharmacy_content")
-        self.pharmacy_content.setContentsMargins(40, 30, 40, 30)
+        self.pharmacy_content.setContentsMargins(26, 18, 26, 18)
         self.logo_layout = QVBoxLayout()
-        self.logo_layout.setSpacing(10)
+        self.logo_layout.setSpacing(6)
         self.logo_layout.setObjectName(u"logo_layout")
         self.logo_label = QLabel(self.card_pharmacy)
         self.logo_label.setObjectName(u"logo_label")
-        self.logo_label.setMinimumSize(QSize(130, 130))
-        self.logo_label.setMaximumSize(QSize(130, 130))
-        self.logo_label.setStyleSheet(u"#logo_label {    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f8fafc, stop:1 #e2e8f0);    border: 2px dashed #94A3B8;    border-radius: 16px;    color: #64748b;    font-size: 11px;    font-weight: 500;    qproperty-alignment: 'AlignCenter';\n"
-"}\n"
-"#logo_label:hover { border: 2px dashed #00B4D8; }")
         self.logo_label.setScaledContents(True)
         self.logo_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
@@ -1187,17 +1048,16 @@ class Ui_Wizard(object):
 
         self.btn_upload_logo = QPushButton(self.card_pharmacy)
         self.btn_upload_logo.setObjectName(u"btn_upload_logo")
-        self.btn_upload_logo.setMinimumSize(QSize(158, 42))
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/upload_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_upload_logo.setIcon(icon1)
-        self.btn_upload_logo.setIconSize(QSize(16, 16))
+        self.btn_upload_logo.setIconSize(QSize(14, 14))
 
         self.logo_layout.addWidget(self.btn_upload_logo, 0, Qt.AlignmentFlag.AlignHCenter)
 
         self.logo_hint = QLabel(self.card_pharmacy)
         self.logo_hint.setObjectName(u"logo_hint")
-        self.logo_hint.setStyleSheet(u"color: #94A3B8; font-size: 11px; background: transparent;")
+        self.logo_hint.setStyleSheet(u"color: #94A3B8; font-size: 10px; background: transparent;")
 
         self.logo_layout.addWidget(self.logo_hint, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -1211,12 +1071,12 @@ class Ui_Wizard(object):
         self.pharmacy_content.addWidget(self.divider_pharmacy_1)
 
         self.section_pharmacy_id_header_layout = QHBoxLayout()
-        self.section_pharmacy_id_header_layout.setSpacing(10)
+        self.section_pharmacy_id_header_layout.setSpacing(8)
         self.section_pharmacy_id_header_layout.setObjectName(u"section_pharmacy_id_header_layout")
         self.section_pharmacy_id_icon = QLabel(self.card_pharmacy)
         self.section_pharmacy_id_icon.setObjectName(u"section_pharmacy_id_icon")
-        self.section_pharmacy_id_icon.setMinimumSize(QSize(22, 22))
-        self.section_pharmacy_id_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_pharmacy_id_icon.sizePolicy().hasHeightForWidth())
+        self.section_pharmacy_id_icon.setSizePolicy(sizePolicy1)
         self.section_pharmacy_id_icon.setPixmap(QPixmap(u":/Icon/Icons/pharmacy.svg"))
         self.section_pharmacy_id_icon.setScaledContents(True)
 
@@ -1224,7 +1084,7 @@ class Ui_Wizard(object):
 
         self.section_pharmacy_id_title = QLabel(self.card_pharmacy)
         self.section_pharmacy_id_title.setObjectName(u"section_pharmacy_id_title")
-        self.section_pharmacy_id_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_pharmacy_id_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_pharmacy_id_header_layout.addWidget(self.section_pharmacy_id_title)
 
@@ -1238,8 +1098,8 @@ class Ui_Wizard(object):
         self.form_pharmacy_id = QFormLayout()
         self.form_pharmacy_id.setObjectName(u"form_pharmacy_id")
         self.form_pharmacy_id.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_pharmacy_id.setHorizontalSpacing(20)
-        self.form_pharmacy_id.setVerticalSpacing(12)
+        self.form_pharmacy_id.setHorizontalSpacing(14)
+        self.form_pharmacy_id.setVerticalSpacing(8)
         self.label_name_pharmacy = QLabel(self.card_pharmacy)
         self.label_name_pharmacy.setObjectName(u"label_name_pharmacy")
 
@@ -1247,7 +1107,6 @@ class Ui_Wizard(object):
 
         self.input_name_pharmacy = QLineEdit(self.card_pharmacy)
         self.input_name_pharmacy.setObjectName(u"input_name_pharmacy")
-        self.input_name_pharmacy.setMinimumSize(QSize(0, 44))
 
         self.form_pharmacy_id.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_name_pharmacy)
 
@@ -1261,7 +1120,6 @@ class Ui_Wizard(object):
         self.input_type_pharmacy.addItem("")
         self.input_type_pharmacy.addItem("")
         self.input_type_pharmacy.setObjectName(u"input_type_pharmacy")
-        self.input_type_pharmacy.setMinimumSize(QSize(0, 44))
 
         self.form_pharmacy_id.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_type_pharmacy)
 
@@ -1275,12 +1133,12 @@ class Ui_Wizard(object):
         self.pharmacy_content.addWidget(self.divider_pharmacy_2)
 
         self.section_pharmacy_contact_header_layout = QHBoxLayout()
-        self.section_pharmacy_contact_header_layout.setSpacing(10)
+        self.section_pharmacy_contact_header_layout.setSpacing(8)
         self.section_pharmacy_contact_header_layout.setObjectName(u"section_pharmacy_contact_header_layout")
         self.section_pharmacy_contact_icon = QLabel(self.card_pharmacy)
         self.section_pharmacy_contact_icon.setObjectName(u"section_pharmacy_contact_icon")
-        self.section_pharmacy_contact_icon.setMinimumSize(QSize(22, 22))
-        self.section_pharmacy_contact_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_pharmacy_contact_icon.sizePolicy().hasHeightForWidth())
+        self.section_pharmacy_contact_icon.setSizePolicy(sizePolicy1)
         self.section_pharmacy_contact_icon.setPixmap(QPixmap(u":/Icon/Icons/map-pin.svg"))
         self.section_pharmacy_contact_icon.setScaledContents(True)
 
@@ -1288,7 +1146,7 @@ class Ui_Wizard(object):
 
         self.section_pharmacy_contact_title = QLabel(self.card_pharmacy)
         self.section_pharmacy_contact_title.setObjectName(u"section_pharmacy_contact_title")
-        self.section_pharmacy_contact_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_pharmacy_contact_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_pharmacy_contact_header_layout.addWidget(self.section_pharmacy_contact_title)
 
@@ -1302,8 +1160,8 @@ class Ui_Wizard(object):
         self.form_pharmacy_contact = QFormLayout()
         self.form_pharmacy_contact.setObjectName(u"form_pharmacy_contact")
         self.form_pharmacy_contact.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_pharmacy_contact.setHorizontalSpacing(20)
-        self.form_pharmacy_contact.setVerticalSpacing(12)
+        self.form_pharmacy_contact.setHorizontalSpacing(14)
+        self.form_pharmacy_contact.setVerticalSpacing(8)
         self.label_email_pharmacy = QLabel(self.card_pharmacy)
         self.label_email_pharmacy.setObjectName(u"label_email_pharmacy")
 
@@ -1311,7 +1169,6 @@ class Ui_Wizard(object):
 
         self.input_email_pharmacy = QLineEdit(self.card_pharmacy)
         self.input_email_pharmacy.setObjectName(u"input_email_pharmacy")
-        self.input_email_pharmacy.setMinimumSize(QSize(0, 44))
 
         self.form_pharmacy_contact.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_email_pharmacy)
 
@@ -1322,7 +1179,6 @@ class Ui_Wizard(object):
 
         self.input_phone_pharmacy = QLineEdit(self.card_pharmacy)
         self.input_phone_pharmacy.setObjectName(u"input_phone_pharmacy")
-        self.input_phone_pharmacy.setMinimumSize(QSize(0, 44))
 
         self.form_pharmacy_contact.setWidget(1, QFormLayout.ItemRole.FieldRole, self.input_phone_pharmacy)
 
@@ -1333,7 +1189,6 @@ class Ui_Wizard(object):
 
         self.input_adress = QLineEdit(self.card_pharmacy)
         self.input_adress.setObjectName(u"input_adress")
-        self.input_adress.setMinimumSize(QSize(0, 44))
 
         self.form_pharmacy_contact.setWidget(2, QFormLayout.ItemRole.FieldRole, self.input_adress)
 
@@ -1356,15 +1211,13 @@ class Ui_Wizard(object):
         self.layout_settings.setContentsMargins(0, 0, 0, 0)
         self.header_settings = QFrame(self.page_settings)
         self.header_settings.setObjectName(u"header_settings")
-        self.header_settings.setMinimumSize(QSize(0, 100))
-        self.header_settings.setMaximumSize(QSize(16777215, 100))
         self.header_settings_layout = QHBoxLayout(self.header_settings)
         self.header_settings_layout.setObjectName(u"header_settings_layout")
-        self.header_settings_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_settings_layout.setContentsMargins(22, 12, 22, 12)
         self.settings_icon = QLabel(self.header_settings)
         self.settings_icon.setObjectName(u"settings_icon")
-        self.settings_icon.setMinimumSize(QSize(42, 42))
-        self.settings_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.settings_icon.sizePolicy().hasHeightForWidth())
+        self.settings_icon.setSizePolicy(sizePolicy1)
         self.settings_icon.setStyleSheet(u"background: transparent;")
         self.settings_icon.setPixmap(QPixmap(u":/Icon/Icons/settings_white.svg"))
         self.settings_icon.setScaledContents(True)
@@ -1376,13 +1229,13 @@ class Ui_Wizard(object):
         self.settings_text_layout.setObjectName(u"settings_text_layout")
         self.settings_title = QLabel(self.header_settings)
         self.settings_title.setObjectName(u"settings_title")
-        self.settings_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.settings_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.settings_text_layout.addWidget(self.settings_title)
 
         self.settings_subtitle = QLabel(self.header_settings)
         self.settings_subtitle.setObjectName(u"settings_subtitle")
-        self.settings_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.settings_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.settings_text_layout.addWidget(self.settings_subtitle)
 
@@ -1402,16 +1255,16 @@ class Ui_Wizard(object):
         self.card_settings.setSizePolicy(sizePolicy)
         self.card_settings.setFrameShape(QFrame.Shape.NoFrame)
         self.settings_content = QVBoxLayout(self.card_settings)
-        self.settings_content.setSpacing(20)
+        self.settings_content.setSpacing(12)
         self.settings_content.setObjectName(u"settings_content")
-        self.settings_content.setContentsMargins(40, 30, 40, 30)
+        self.settings_content.setContentsMargins(26, 18, 26, 18)
         self.section_stock_header_layout = QHBoxLayout()
-        self.section_stock_header_layout.setSpacing(10)
+        self.section_stock_header_layout.setSpacing(8)
         self.section_stock_header_layout.setObjectName(u"section_stock_header_layout")
         self.section_stock_icon = QLabel(self.card_settings)
         self.section_stock_icon.setObjectName(u"section_stock_icon")
-        self.section_stock_icon.setMinimumSize(QSize(22, 22))
-        self.section_stock_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_stock_icon.sizePolicy().hasHeightForWidth())
+        self.section_stock_icon.setSizePolicy(sizePolicy1)
         self.section_stock_icon.setPixmap(QPixmap(u":/Icon/Icons/archive.svg"))
         self.section_stock_icon.setScaledContents(True)
 
@@ -1419,7 +1272,7 @@ class Ui_Wizard(object):
 
         self.section_stock_title = QLabel(self.card_settings)
         self.section_stock_title.setObjectName(u"section_stock_title")
-        self.section_stock_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_stock_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_stock_header_layout.addWidget(self.section_stock_title)
 
@@ -1433,8 +1286,8 @@ class Ui_Wizard(object):
         self.form_stock = QFormLayout()
         self.form_stock.setObjectName(u"form_stock")
         self.form_stock.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_stock.setHorizontalSpacing(20)
-        self.form_stock.setVerticalSpacing(12)
+        self.form_stock.setHorizontalSpacing(14)
+        self.form_stock.setVerticalSpacing(8)
         self.label_low_stock = QLabel(self.card_settings)
         self.label_low_stock.setObjectName(u"label_low_stock")
 
@@ -1444,7 +1297,6 @@ class Ui_Wizard(object):
         self.low_stock_layout.setObjectName(u"low_stock_layout")
         self.input_low_stock_threshold = QSpinBox(self.card_settings)
         self.input_low_stock_threshold.setObjectName(u"input_low_stock_threshold")
-        self.input_low_stock_threshold.setMinimumSize(QSize(0, 44))
         self.input_low_stock_threshold.setMinimum(1)
         self.input_low_stock_threshold.setMaximum(1000)
         self.input_low_stock_threshold.setValue(25)
@@ -1459,18 +1311,18 @@ class Ui_Wizard(object):
 
         self.stock_help_box = QFrame(self.card_settings)
         self.stock_help_box.setObjectName(u"stock_help_box")
-        self.stock_help_box.setStyleSheet(u"#stock_help_box {    background-color: #fefce8;    border: 1px solid #fef08a;    border-left: 4px solid #F4A261;    border-radius: 10px;    padding: 12px 16px;\n"
-"}")
+        self.stock_help_box.setStyleSheet(u"#stock_help_box { background-color: #fefce8; border: 1px solid #fef08a; border-left: 4px solid #F4A261; border-radius: 8px; padding: 8px 12px; }")
         self.stock_help_layout = QVBoxLayout(self.stock_help_box)
-        self.stock_help_layout.setSpacing(6)
+        self.stock_help_layout.setSpacing(4)
         self.stock_help_layout.setObjectName(u"stock_help_layout")
+        self.stock_help_layout.setContentsMargins(10, 8, 10, 8)
         self.stock_help_title_layout = QHBoxLayout()
-        self.stock_help_title_layout.setSpacing(8)
+        self.stock_help_title_layout.setSpacing(6)
         self.stock_help_title_layout.setObjectName(u"stock_help_title_layout")
         self.stock_help_icon = QLabel(self.stock_help_box)
         self.stock_help_icon.setObjectName(u"stock_help_icon")
-        self.stock_help_icon.setMinimumSize(QSize(16, 16))
-        self.stock_help_icon.setMaximumSize(QSize(16, 16))
+        sizePolicy1.setHeightForWidth(self.stock_help_icon.sizePolicy().hasHeightForWidth())
+        self.stock_help_icon.setSizePolicy(sizePolicy1)
         self.stock_help_icon.setPixmap(QPixmap(u":/Icon/Icons/star.svg"))
         self.stock_help_icon.setScaledContents(True)
 
@@ -1478,7 +1330,7 @@ class Ui_Wizard(object):
 
         self.stock_help_title = QLabel(self.stock_help_box)
         self.stock_help_title.setObjectName(u"stock_help_title")
-        self.stock_help_title.setStyleSheet(u"color: #854d0e; font-size: 12px; font-weight: 600; background: transparent;")
+        self.stock_help_title.setStyleSheet(u"color: #854d0e; font-size: 11px; font-weight: 600; background: transparent;")
 
         self.stock_help_title_layout.addWidget(self.stock_help_title)
 
@@ -1491,7 +1343,8 @@ class Ui_Wizard(object):
 
         self.stock_help_text = QLabel(self.stock_help_box)
         self.stock_help_text.setObjectName(u"stock_help_text")
-        self.stock_help_text.setStyleSheet(u"color: #a16207; font-size: 11px; background: transparent;")
+        self.stock_help_text.setStyleSheet(u"color: #a16207; font-size: 10px; background: transparent;")
+        self.stock_help_text.setWordWrap(True)
 
         self.stock_help_layout.addWidget(self.stock_help_text)
 
@@ -1505,12 +1358,12 @@ class Ui_Wizard(object):
         self.settings_content.addWidget(self.divider_settings)
 
         self.section_pricing_header_layout = QHBoxLayout()
-        self.section_pricing_header_layout.setSpacing(10)
+        self.section_pricing_header_layout.setSpacing(8)
         self.section_pricing_header_layout.setObjectName(u"section_pricing_header_layout")
         self.section_pricing_icon = QLabel(self.card_settings)
         self.section_pricing_icon.setObjectName(u"section_pricing_icon")
-        self.section_pricing_icon.setMinimumSize(QSize(22, 22))
-        self.section_pricing_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_pricing_icon.sizePolicy().hasHeightForWidth())
+        self.section_pricing_icon.setSizePolicy(sizePolicy1)
         self.section_pricing_icon.setPixmap(QPixmap(u":/Icon/Icons/percent.svg"))
         self.section_pricing_icon.setScaledContents(True)
 
@@ -1518,7 +1371,7 @@ class Ui_Wizard(object):
 
         self.section_pricing_title = QLabel(self.card_settings)
         self.section_pricing_title.setObjectName(u"section_pricing_title")
-        self.section_pricing_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_pricing_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_pricing_header_layout.addWidget(self.section_pricing_title)
 
@@ -1532,8 +1385,8 @@ class Ui_Wizard(object):
         self.form_pricing = QFormLayout()
         self.form_pricing.setObjectName(u"form_pricing")
         self.form_pricing.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_pricing.setHorizontalSpacing(20)
-        self.form_pricing.setVerticalSpacing(12)
+        self.form_pricing.setHorizontalSpacing(14)
+        self.form_pricing.setVerticalSpacing(8)
         self.label_profit_margin = QLabel(self.card_settings)
         self.label_profit_margin.setObjectName(u"label_profit_margin")
 
@@ -1543,7 +1396,6 @@ class Ui_Wizard(object):
         self.profit_margin_layout.setObjectName(u"profit_margin_layout")
         self.input_profit_margin = QDoubleSpinBox(self.card_settings)
         self.input_profit_margin.setObjectName(u"input_profit_margin")
-        self.input_profit_margin.setMinimumSize(QSize(0, 44))
         self.input_profit_margin.setDecimals(1)
         self.input_profit_margin.setMinimum(0.000000000000000)
         self.input_profit_margin.setMaximum(100.000000000000000)
@@ -1559,18 +1411,18 @@ class Ui_Wizard(object):
 
         self.pricing_help_box = QFrame(self.card_settings)
         self.pricing_help_box.setObjectName(u"pricing_help_box")
-        self.pricing_help_box.setStyleSheet(u"#pricing_help_box {    background-color: #f0fdf4;    border: 1px solid #bbf7d0;    border-left: 4px solid #16A34A;    border-radius: 10px;    padding: 12px 16px;\n"
-"}")
+        self.pricing_help_box.setStyleSheet(u"#pricing_help_box { background-color: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #16A34A; border-radius: 8px; padding: 8px 12px; }")
         self.pricing_help_layout = QVBoxLayout(self.pricing_help_box)
-        self.pricing_help_layout.setSpacing(6)
+        self.pricing_help_layout.setSpacing(4)
         self.pricing_help_layout.setObjectName(u"pricing_help_layout")
+        self.pricing_help_layout.setContentsMargins(10, 8, 10, 8)
         self.pricing_help_title_layout = QHBoxLayout()
-        self.pricing_help_title_layout.setSpacing(8)
+        self.pricing_help_title_layout.setSpacing(6)
         self.pricing_help_title_layout.setObjectName(u"pricing_help_title_layout")
         self.pricing_help_icon = QLabel(self.pricing_help_box)
         self.pricing_help_icon.setObjectName(u"pricing_help_icon")
-        self.pricing_help_icon.setMinimumSize(QSize(16, 16))
-        self.pricing_help_icon.setMaximumSize(QSize(16, 16))
+        sizePolicy1.setHeightForWidth(self.pricing_help_icon.sizePolicy().hasHeightForWidth())
+        self.pricing_help_icon.setSizePolicy(sizePolicy1)
         self.pricing_help_icon.setPixmap(QPixmap(u":/Icon/Icons/calculator.svg"))
         self.pricing_help_icon.setScaledContents(True)
 
@@ -1578,7 +1430,7 @@ class Ui_Wizard(object):
 
         self.pricing_help_title = QLabel(self.pricing_help_box)
         self.pricing_help_title.setObjectName(u"pricing_help_title")
-        self.pricing_help_title.setStyleSheet(u"color: #166534; font-size: 12px; font-weight: 600; background: transparent;")
+        self.pricing_help_title.setStyleSheet(u"color: #166534; font-size: 11px; font-weight: 600; background: transparent;")
 
         self.pricing_help_title_layout.addWidget(self.pricing_help_title)
 
@@ -1591,7 +1443,8 @@ class Ui_Wizard(object):
 
         self.pricing_help_text = QLabel(self.pricing_help_box)
         self.pricing_help_text.setObjectName(u"pricing_help_text")
-        self.pricing_help_text.setStyleSheet(u"color: #15803d; font-size: 11px; background: transparent;")
+        self.pricing_help_text.setStyleSheet(u"color: #15803d; font-size: 10px; background: transparent;")
+        self.pricing_help_text.setWordWrap(True)
 
         self.pricing_help_layout.addWidget(self.pricing_help_text)
 
@@ -1614,15 +1467,13 @@ class Ui_Wizard(object):
         self.layout_summary.setContentsMargins(0, 0, 0, 0)
         self.header_summary = QFrame(self.page_summary)
         self.header_summary.setObjectName(u"header_summary")
-        self.header_summary.setMinimumSize(QSize(0, 100))
-        self.header_summary.setMaximumSize(QSize(16777215, 100))
         self.header_summary_layout = QHBoxLayout(self.header_summary)
         self.header_summary_layout.setObjectName(u"header_summary_layout")
-        self.header_summary_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_summary_layout.setContentsMargins(22, 12, 22, 12)
         self.summary_icon = QLabel(self.header_summary)
         self.summary_icon.setObjectName(u"summary_icon")
-        self.summary_icon.setMinimumSize(QSize(42, 42))
-        self.summary_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.summary_icon.sizePolicy().hasHeightForWidth())
+        self.summary_icon.setSizePolicy(sizePolicy1)
         self.summary_icon.setStyleSheet(u"background: transparent;")
         self.summary_icon.setPixmap(QPixmap(u":/Icon/Icons/check-circle_white.svg"))
         self.summary_icon.setScaledContents(True)
@@ -1634,13 +1485,13 @@ class Ui_Wizard(object):
         self.summary_text_layout.setObjectName(u"summary_text_layout")
         self.summary_title = QLabel(self.header_summary)
         self.summary_title.setObjectName(u"summary_title")
-        self.summary_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.summary_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.summary_text_layout.addWidget(self.summary_title)
 
         self.summary_subtitle = QLabel(self.header_summary)
         self.summary_subtitle.setObjectName(u"summary_subtitle")
-        self.summary_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.summary_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.summary_text_layout.addWidget(self.summary_subtitle)
 
@@ -1660,16 +1511,16 @@ class Ui_Wizard(object):
         self.card_summary.setSizePolicy(sizePolicy)
         self.card_summary.setFrameShape(QFrame.Shape.NoFrame)
         self.summary_content = QVBoxLayout(self.card_summary)
-        self.summary_content.setSpacing(16)
+        self.summary_content.setSpacing(10)
         self.summary_content.setObjectName(u"summary_content")
-        self.summary_content.setContentsMargins(40, 30, 40, 30)
+        self.summary_content.setContentsMargins(26, 18, 26, 18)
         self.summary_section_1_header_layout = QHBoxLayout()
-        self.summary_section_1_header_layout.setSpacing(10)
+        self.summary_section_1_header_layout.setSpacing(8)
         self.summary_section_1_header_layout.setObjectName(u"summary_section_1_header_layout")
         self.summary_section_1_icon = QLabel(self.card_summary)
         self.summary_section_1_icon.setObjectName(u"summary_section_1_icon")
-        self.summary_section_1_icon.setMinimumSize(QSize(22, 22))
-        self.summary_section_1_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.summary_section_1_icon.sizePolicy().hasHeightForWidth())
+        self.summary_section_1_icon.setSizePolicy(sizePolicy1)
         self.summary_section_1_icon.setPixmap(QPixmap(u":/Icon/Icons/identity.svg"))
         self.summary_section_1_icon.setScaledContents(True)
 
@@ -1677,7 +1528,7 @@ class Ui_Wizard(object):
 
         self.summary_section_1_title = QLabel(self.card_summary)
         self.summary_section_1_title.setObjectName(u"summary_section_1_title")
-        self.summary_section_1_title.setStyleSheet(u"color: #023E8A; font-size: 16px; font-weight: 800; background: transparent;")
+        self.summary_section_1_title.setStyleSheet(u"color: #023E8A; font-size: 14px; font-weight: 800; background: transparent;")
 
         self.summary_section_1_header_layout.addWidget(self.summary_section_1_title)
 
@@ -1690,23 +1541,24 @@ class Ui_Wizard(object):
 
         self.summary_grid_1 = QGridLayout()
         self.summary_grid_1.setObjectName(u"summary_grid_1")
-        self.summary_grid_1.setHorizontalSpacing(16)
-        self.summary_grid_1.setVerticalSpacing(10)
+        self.summary_grid_1.setHorizontalSpacing(10)
+        self.summary_grid_1.setVerticalSpacing(8)
         self.summary_card_name = QFrame(self.card_summary)
         self.summary_card_name.setObjectName(u"summary_card_name")
-        self.summary_card_name.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_name.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_name_layout = QVBoxLayout(self.summary_card_name)
         self.sc_name_layout.setSpacing(2)
         self.sc_name_layout.setObjectName(u"sc_name_layout")
+        self.sc_name_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_name_label = QLabel(self.summary_card_name)
         self.sc_name_label.setObjectName(u"sc_name_label")
-        self.sc_name_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_name_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_name_layout.addWidget(self.sc_name_label)
 
         self.sc_name_value = QLabel(self.summary_card_name)
         self.sc_name_value.setObjectName(u"sc_name_value")
-        self.sc_name_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_name_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_name_layout.addWidget(self.sc_name_value)
 
@@ -1715,19 +1567,20 @@ class Ui_Wizard(object):
 
         self.summary_card_email = QFrame(self.card_summary)
         self.summary_card_email.setObjectName(u"summary_card_email")
-        self.summary_card_email.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_email.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_email_layout = QVBoxLayout(self.summary_card_email)
         self.sc_email_layout.setSpacing(2)
         self.sc_email_layout.setObjectName(u"sc_email_layout")
+        self.sc_email_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_email_label = QLabel(self.summary_card_email)
         self.sc_email_label.setObjectName(u"sc_email_label")
-        self.sc_email_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_email_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_email_layout.addWidget(self.sc_email_label)
 
         self.sc_email_value = QLabel(self.summary_card_email)
         self.sc_email_value.setObjectName(u"sc_email_value")
-        self.sc_email_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_email_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_email_layout.addWidget(self.sc_email_value)
 
@@ -1736,19 +1589,20 @@ class Ui_Wizard(object):
 
         self.summary_card_phone = QFrame(self.card_summary)
         self.summary_card_phone.setObjectName(u"summary_card_phone")
-        self.summary_card_phone.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_phone.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_phone_layout = QVBoxLayout(self.summary_card_phone)
         self.sc_phone_layout.setSpacing(2)
         self.sc_phone_layout.setObjectName(u"sc_phone_layout")
+        self.sc_phone_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_phone_label = QLabel(self.summary_card_phone)
         self.sc_phone_label.setObjectName(u"sc_phone_label")
-        self.sc_phone_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_phone_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_phone_layout.addWidget(self.sc_phone_label)
 
         self.sc_phone_value = QLabel(self.summary_card_phone)
         self.sc_phone_value.setObjectName(u"sc_phone_value")
-        self.sc_phone_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_phone_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_phone_layout.addWidget(self.sc_phone_value)
 
@@ -1757,19 +1611,20 @@ class Ui_Wizard(object):
 
         self.summary_card_role = QFrame(self.card_summary)
         self.summary_card_role.setObjectName(u"summary_card_role")
-        self.summary_card_role.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_role.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_role_layout = QVBoxLayout(self.summary_card_role)
         self.sc_role_layout.setSpacing(2)
         self.sc_role_layout.setObjectName(u"sc_role_layout")
+        self.sc_role_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_role_label = QLabel(self.summary_card_role)
         self.sc_role_label.setObjectName(u"sc_role_label")
-        self.sc_role_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_role_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_role_layout.addWidget(self.sc_role_label)
 
         self.sc_role_value = QLabel(self.summary_card_role)
         self.sc_role_value.setObjectName(u"sc_role_value")
-        self.sc_role_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_role_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_role_layout.addWidget(self.sc_role_value)
 
@@ -1780,12 +1635,12 @@ class Ui_Wizard(object):
         self.summary_content.addLayout(self.summary_grid_1)
 
         self.summary_section_2_header_layout = QHBoxLayout()
-        self.summary_section_2_header_layout.setSpacing(10)
+        self.summary_section_2_header_layout.setSpacing(8)
         self.summary_section_2_header_layout.setObjectName(u"summary_section_2_header_layout")
         self.summary_section_2_icon = QLabel(self.card_summary)
         self.summary_section_2_icon.setObjectName(u"summary_section_2_icon")
-        self.summary_section_2_icon.setMinimumSize(QSize(22, 22))
-        self.summary_section_2_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.summary_section_2_icon.sizePolicy().hasHeightForWidth())
+        self.summary_section_2_icon.setSizePolicy(sizePolicy1)
         self.summary_section_2_icon.setPixmap(QPixmap(u":/Icon/Icons/pharmacy.svg"))
         self.summary_section_2_icon.setScaledContents(True)
 
@@ -1793,7 +1648,7 @@ class Ui_Wizard(object):
 
         self.summary_section_2_title = QLabel(self.card_summary)
         self.summary_section_2_title.setObjectName(u"summary_section_2_title")
-        self.summary_section_2_title.setStyleSheet(u"color: #023E8A; font-size: 16px; font-weight: 800; background: transparent;")
+        self.summary_section_2_title.setStyleSheet(u"color: #023E8A; font-size: 14px; font-weight: 800; background: transparent;")
 
         self.summary_section_2_header_layout.addWidget(self.summary_section_2_title)
 
@@ -1806,23 +1661,24 @@ class Ui_Wizard(object):
 
         self.summary_grid_2 = QGridLayout()
         self.summary_grid_2.setObjectName(u"summary_grid_2")
-        self.summary_grid_2.setHorizontalSpacing(16)
-        self.summary_grid_2.setVerticalSpacing(10)
+        self.summary_grid_2.setHorizontalSpacing(10)
+        self.summary_grid_2.setVerticalSpacing(8)
         self.summary_card_pharmacy_name = QFrame(self.card_summary)
         self.summary_card_pharmacy_name.setObjectName(u"summary_card_pharmacy_name")
-        self.summary_card_pharmacy_name.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_pharmacy_name.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_pname_layout = QVBoxLayout(self.summary_card_pharmacy_name)
         self.sc_pname_layout.setSpacing(2)
         self.sc_pname_layout.setObjectName(u"sc_pname_layout")
+        self.sc_pname_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_pname_label = QLabel(self.summary_card_pharmacy_name)
         self.sc_pname_label.setObjectName(u"sc_pname_label")
-        self.sc_pname_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_pname_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_pname_layout.addWidget(self.sc_pname_label)
 
         self.sc_pname_value = QLabel(self.summary_card_pharmacy_name)
         self.sc_pname_value.setObjectName(u"sc_pname_value")
-        self.sc_pname_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_pname_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_pname_layout.addWidget(self.sc_pname_value)
 
@@ -1831,19 +1687,20 @@ class Ui_Wizard(object):
 
         self.summary_card_pharmacy_type = QFrame(self.card_summary)
         self.summary_card_pharmacy_type.setObjectName(u"summary_card_pharmacy_type")
-        self.summary_card_pharmacy_type.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_pharmacy_type.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_ptype_layout = QVBoxLayout(self.summary_card_pharmacy_type)
         self.sc_ptype_layout.setSpacing(2)
         self.sc_ptype_layout.setObjectName(u"sc_ptype_layout")
+        self.sc_ptype_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_ptype_label = QLabel(self.summary_card_pharmacy_type)
         self.sc_ptype_label.setObjectName(u"sc_ptype_label")
-        self.sc_ptype_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_ptype_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_ptype_layout.addWidget(self.sc_ptype_label)
 
         self.sc_ptype_value = QLabel(self.summary_card_pharmacy_type)
         self.sc_ptype_value.setObjectName(u"sc_ptype_value")
-        self.sc_ptype_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_ptype_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_ptype_layout.addWidget(self.sc_ptype_value)
 
@@ -1852,19 +1709,20 @@ class Ui_Wizard(object):
 
         self.summary_card_address = QFrame(self.card_summary)
         self.summary_card_address.setObjectName(u"summary_card_address")
-        self.summary_card_address.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_address.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_addr_layout = QVBoxLayout(self.summary_card_address)
         self.sc_addr_layout.setSpacing(2)
         self.sc_addr_layout.setObjectName(u"sc_addr_layout")
+        self.sc_addr_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_addr_label = QLabel(self.summary_card_address)
         self.sc_addr_label.setObjectName(u"sc_addr_label")
-        self.sc_addr_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_addr_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_addr_layout.addWidget(self.sc_addr_label)
 
         self.sc_addr_value = QLabel(self.summary_card_address)
         self.sc_addr_value.setObjectName(u"sc_addr_value")
-        self.sc_addr_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_addr_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_addr_layout.addWidget(self.sc_addr_value)
 
@@ -1873,19 +1731,20 @@ class Ui_Wizard(object):
 
         self.summary_card_margin = QFrame(self.card_summary)
         self.summary_card_margin.setObjectName(u"summary_card_margin")
-        self.summary_card_margin.setStyleSheet(u".summary_card { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 16px; }")
+        self.summary_card_margin.setStyleSheet(u"QFrame { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }")
         self.sc_margin_layout = QVBoxLayout(self.summary_card_margin)
         self.sc_margin_layout.setSpacing(2)
         self.sc_margin_layout.setObjectName(u"sc_margin_layout")
+        self.sc_margin_layout.setContentsMargins(12, 8, 12, 8)
         self.sc_margin_label = QLabel(self.summary_card_margin)
         self.sc_margin_label.setObjectName(u"sc_margin_label")
-        self.sc_margin_label.setStyleSheet(u".summary_label { color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent; letter-spacing: 0.5px; }")
+        self.sc_margin_label.setStyleSheet(u"color: #94A3B8; font-size: 10px; font-weight: 600; background: transparent;")
 
         self.sc_margin_layout.addWidget(self.sc_margin_label)
 
         self.sc_margin_value = QLabel(self.summary_card_margin)
         self.sc_margin_value.setObjectName(u"sc_margin_value")
-        self.sc_margin_value.setStyleSheet(u".summary_value { color: #1e293b; font-size: 13px; font-weight: 600; background: transparent; }")
+        self.sc_margin_value.setStyleSheet(u"color: #1e293b; font-size: 12px; font-weight: 600; background: transparent;")
 
         self.sc_margin_layout.addWidget(self.sc_margin_value)
 
@@ -1917,15 +1776,13 @@ class Ui_Wizard(object):
         self.layout_client_config.setContentsMargins(0, 0, 0, 0)
         self.header_client_config = QFrame(self.page_client_config)
         self.header_client_config.setObjectName(u"header_client_config")
-        self.header_client_config.setMinimumSize(QSize(0, 100))
-        self.header_client_config.setMaximumSize(QSize(16777215, 100))
         self.header_client_config_layout = QHBoxLayout(self.header_client_config)
         self.header_client_config_layout.setObjectName(u"header_client_config_layout")
-        self.header_client_config_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_client_config_layout.setContentsMargins(22, 12, 22, 12)
         self.client_config_icon = QLabel(self.header_client_config)
         self.client_config_icon.setObjectName(u"client_config_icon")
-        self.client_config_icon.setMinimumSize(QSize(42, 42))
-        self.client_config_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.client_config_icon.sizePolicy().hasHeightForWidth())
+        self.client_config_icon.setSizePolicy(sizePolicy1)
         self.client_config_icon.setStyleSheet(u"background: transparent;")
         self.client_config_icon.setPixmap(QPixmap(u":/Icon/Icons/wifi_white.svg"))
         self.client_config_icon.setScaledContents(True)
@@ -1937,13 +1794,13 @@ class Ui_Wizard(object):
         self.client_config_text_layout.setObjectName(u"client_config_text_layout")
         self.client_config_title = QLabel(self.header_client_config)
         self.client_config_title.setObjectName(u"client_config_title")
-        self.client_config_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.client_config_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.client_config_text_layout.addWidget(self.client_config_title)
 
         self.client_config_subtitle = QLabel(self.header_client_config)
         self.client_config_subtitle.setObjectName(u"client_config_subtitle")
-        self.client_config_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.client_config_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.client_config_text_layout.addWidget(self.client_config_subtitle)
 
@@ -1959,32 +1816,27 @@ class Ui_Wizard(object):
 
         self.card_client_config = QFrame(self.page_client_config)
         self.card_client_config.setObjectName(u"card_client_config")
-        self.card_client_config.setFrameShape(QFrame.Shape.NoFrame)
         sizePolicy.setHeightForWidth(self.card_client_config.sizePolicy().hasHeightForWidth())
         self.card_client_config.setSizePolicy(sizePolicy)
+        self.card_client_config.setFrameShape(QFrame.Shape.NoFrame)
         self.client_config_content = QVBoxLayout(self.card_client_config)
-        self.client_config_content.setSpacing(18)
+        self.client_config_content.setSpacing(12)
         self.client_config_content.setObjectName(u"client_config_content")
-        self.client_config_content.setContentsMargins(40, 30, 40, 30)
+        self.client_config_content.setContentsMargins(26, 18, 26, 18)
         self.client_info_box = QFrame(self.card_client_config)
         self.client_info_box.setObjectName(u"client_info_box")
-        self.client_info_box.setStyleSheet(u"#client_info_box {\n"
-"    background-color: #eff6ff;\n"
-"    border: 1px solid #bfdbfe;\n"
-"    border-left: 4px solid #00B4D8;\n"
-"    border-radius: 10px;\n"
-"    padding: 14px 18px;\n"
-"}")
+        self.client_info_box.setStyleSheet(u"#client_info_box { background-color: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #00B4D8; border-radius: 8px; padding: 8px 12px; }")
         self.client_info_layout = QVBoxLayout(self.client_info_box)
-        self.client_info_layout.setSpacing(6)
+        self.client_info_layout.setSpacing(4)
         self.client_info_layout.setObjectName(u"client_info_layout")
+        self.client_info_layout.setContentsMargins(10, 8, 10, 8)
         self.client_info_title_layout = QHBoxLayout()
-        self.client_info_title_layout.setSpacing(8)
+        self.client_info_title_layout.setSpacing(6)
         self.client_info_title_layout.setObjectName(u"client_info_title_layout")
         self.client_info_icon = QLabel(self.client_info_box)
         self.client_info_icon.setObjectName(u"client_info_icon")
-        self.client_info_icon.setMinimumSize(QSize(18, 18))
-        self.client_info_icon.setMaximumSize(QSize(18, 18))
+        sizePolicy1.setHeightForWidth(self.client_info_icon.sizePolicy().hasHeightForWidth())
+        self.client_info_icon.setSizePolicy(sizePolicy1)
         self.client_info_icon.setPixmap(QPixmap(u":/Icon/Icons/info.svg"))
         self.client_info_icon.setScaledContents(True)
 
@@ -2005,7 +1857,7 @@ class Ui_Wizard(object):
 
         self.client_info_text = QLabel(self.client_info_box)
         self.client_info_text.setObjectName(u"client_info_text")
-        self.client_info_text.setStyleSheet(u"color: #1e40af; font-size: 12px; background: transparent;")
+        self.client_info_text.setStyleSheet(u"color: #1e40af; font-size: 11px; background: transparent;")
         self.client_info_text.setWordWrap(True)
 
         self.client_info_layout.addWidget(self.client_info_text)
@@ -2020,12 +1872,12 @@ class Ui_Wizard(object):
         self.client_config_content.addWidget(self.divider_client_config_1)
 
         self.section_client_network_header_layout = QHBoxLayout()
-        self.section_client_network_header_layout.setSpacing(10)
+        self.section_client_network_header_layout.setSpacing(8)
         self.section_client_network_header_layout.setObjectName(u"section_client_network_header_layout")
         self.section_client_network_icon = QLabel(self.card_client_config)
         self.section_client_network_icon.setObjectName(u"section_client_network_icon")
-        self.section_client_network_icon.setMinimumSize(QSize(22, 22))
-        self.section_client_network_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.section_client_network_icon.sizePolicy().hasHeightForWidth())
+        self.section_client_network_icon.setSizePolicy(sizePolicy1)
         self.section_client_network_icon.setPixmap(QPixmap(u":/Icon/Icons/wifi.svg"))
         self.section_client_network_icon.setScaledContents(True)
 
@@ -2033,7 +1885,7 @@ class Ui_Wizard(object):
 
         self.section_client_network_title = QLabel(self.card_client_config)
         self.section_client_network_title.setObjectName(u"section_client_network_title")
-        self.section_client_network_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.section_client_network_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.section_client_network_header_layout.addWidget(self.section_client_network_title)
 
@@ -2047,8 +1899,8 @@ class Ui_Wizard(object):
         self.form_client_network = QFormLayout()
         self.form_client_network.setObjectName(u"form_client_network")
         self.form_client_network.setLabelAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignTrailing|Qt.AlignmentFlag.AlignVCenter)
-        self.form_client_network.setHorizontalSpacing(20)
-        self.form_client_network.setVerticalSpacing(12)
+        self.form_client_network.setHorizontalSpacing(14)
+        self.form_client_network.setVerticalSpacing(8)
         self.label_client_host = QLabel(self.card_client_config)
         self.label_client_host.setObjectName(u"label_client_host")
 
@@ -2056,7 +1908,6 @@ class Ui_Wizard(object):
 
         self.input_client_host = QLineEdit(self.card_client_config)
         self.input_client_host.setObjectName(u"input_client_host")
-        self.input_client_host.setMinimumSize(QSize(0, 44))
 
         self.form_client_network.setWidget(0, QFormLayout.ItemRole.FieldRole, self.input_client_host)
 
@@ -2067,7 +1918,6 @@ class Ui_Wizard(object):
 
         self.input_client_port = QSpinBox(self.card_client_config)
         self.input_client_port.setObjectName(u"input_client_port")
-        self.input_client_port.setMinimumSize(QSize(0, 44))
         self.input_client_port.setMinimum(1)
         self.input_client_port.setMaximum(65535)
         self.input_client_port.setValue(5001)
@@ -2078,23 +1928,21 @@ class Ui_Wizard(object):
         self.client_config_content.addLayout(self.form_client_network)
 
         self.client_test_layout = QHBoxLayout()
-        self.client_test_layout.setSpacing(14)
+        self.client_test_layout.setSpacing(12)
         self.client_test_layout.setObjectName(u"client_test_layout")
         self.btn_client_test = QPushButton(self.card_client_config)
         self.btn_client_test.setObjectName(u"btn_client_test")
-        self.btn_client_test.setMinimumSize(QSize(180, 44))
         icon2 = QIcon()
         icon2.addFile(u":/Icon/Icons/wifi_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_client_test.setIcon(icon2)
-        self.btn_client_test.setIconSize(QSize(16, 16))
+        self.btn_client_test.setIconSize(QSize(14, 14))
 
         self.client_test_layout.addWidget(self.btn_client_test)
 
         self.label_client_test_result = QLabel(self.card_client_config)
         self.label_client_test_result.setObjectName(u"label_client_test_result")
-        self.label_client_test_result.setMinimumSize(QSize(0, 44))
-        self.label_client_test_result.setWordWrap(True)
         self.label_client_test_result.setAlignment(Qt.AlignmentFlag.AlignLeading|Qt.AlignmentFlag.AlignLeft|Qt.AlignmentFlag.AlignVCenter)
+        self.label_client_test_result.setWordWrap(True)
 
         self.client_test_layout.addWidget(self.label_client_test_result)
 
@@ -2121,15 +1969,13 @@ class Ui_Wizard(object):
         self.layout_client_summary.setContentsMargins(0, 0, 0, 0)
         self.header_client_summary = QFrame(self.page_client_summary)
         self.header_client_summary.setObjectName(u"header_client_summary")
-        self.header_client_summary.setMinimumSize(QSize(0, 100))
-        self.header_client_summary.setMaximumSize(QSize(16777215, 100))
         self.header_client_summary_layout = QHBoxLayout(self.header_client_summary)
         self.header_client_summary_layout.setObjectName(u"header_client_summary_layout")
-        self.header_client_summary_layout.setContentsMargins(40, 20, 40, 20)
+        self.header_client_summary_layout.setContentsMargins(22, 12, 22, 12)
         self.client_summary_icon = QLabel(self.header_client_summary)
         self.client_summary_icon.setObjectName(u"client_summary_icon")
-        self.client_summary_icon.setMinimumSize(QSize(42, 42))
-        self.client_summary_icon.setMaximumSize(QSize(42, 42))
+        sizePolicy1.setHeightForWidth(self.client_summary_icon.sizePolicy().hasHeightForWidth())
+        self.client_summary_icon.setSizePolicy(sizePolicy1)
         self.client_summary_icon.setStyleSheet(u"background: transparent;")
         self.client_summary_icon.setPixmap(QPixmap(u":/Icon/Icons/check-circle_white.svg"))
         self.client_summary_icon.setScaledContents(True)
@@ -2141,13 +1987,13 @@ class Ui_Wizard(object):
         self.client_summary_text_layout.setObjectName(u"client_summary_text_layout")
         self.client_summary_title = QLabel(self.header_client_summary)
         self.client_summary_title.setObjectName(u"client_summary_title")
-        self.client_summary_title.setStyleSheet(u"color: #ffffff; font-size: 20px; font-weight: 800; background: transparent;")
+        self.client_summary_title.setStyleSheet(u"color: #ffffff; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.client_summary_text_layout.addWidget(self.client_summary_title)
 
         self.client_summary_subtitle = QLabel(self.header_client_summary)
         self.client_summary_subtitle.setObjectName(u"client_summary_subtitle")
-        self.client_summary_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 13px; background: transparent;")
+        self.client_summary_subtitle.setStyleSheet(u"color: #CAF0F8; font-size: 11px; background: transparent;")
 
         self.client_summary_text_layout.addWidget(self.client_summary_subtitle)
 
@@ -2163,20 +2009,20 @@ class Ui_Wizard(object):
 
         self.card_client_summary = QFrame(self.page_client_summary)
         self.card_client_summary.setObjectName(u"card_client_summary")
-        self.card_client_summary.setFrameShape(QFrame.Shape.NoFrame)
         sizePolicy.setHeightForWidth(self.card_client_summary.sizePolicy().hasHeightForWidth())
         self.card_client_summary.setSizePolicy(sizePolicy)
+        self.card_client_summary.setFrameShape(QFrame.Shape.NoFrame)
         self.client_summary_content = QVBoxLayout(self.card_client_summary)
-        self.client_summary_content.setSpacing(18)
+        self.client_summary_content.setSpacing(12)
         self.client_summary_content.setObjectName(u"client_summary_content")
-        self.client_summary_content.setContentsMargins(40, 30, 40, 30)
+        self.client_summary_content.setContentsMargins(26, 18, 26, 18)
         self.client_summary_section_header_layout = QHBoxLayout()
-        self.client_summary_section_header_layout.setSpacing(10)
+        self.client_summary_section_header_layout.setSpacing(8)
         self.client_summary_section_header_layout.setObjectName(u"client_summary_section_header_layout")
         self.client_summary_section_icon = QLabel(self.card_client_summary)
         self.client_summary_section_icon.setObjectName(u"client_summary_section_icon")
-        self.client_summary_section_icon.setMinimumSize(QSize(22, 22))
-        self.client_summary_section_icon.setMaximumSize(QSize(22, 22))
+        sizePolicy1.setHeightForWidth(self.client_summary_section_icon.sizePolicy().hasHeightForWidth())
+        self.client_summary_section_icon.setSizePolicy(sizePolicy1)
         self.client_summary_section_icon.setPixmap(QPixmap(u":/Icon/Icons/wifi.svg"))
         self.client_summary_section_icon.setScaledContents(True)
 
@@ -2184,7 +2030,7 @@ class Ui_Wizard(object):
 
         self.client_summary_section_title = QLabel(self.card_client_summary)
         self.client_summary_section_title.setObjectName(u"client_summary_section_title")
-        self.client_summary_section_title.setStyleSheet(u"color: #023E8A; font-size: 17px; font-weight: 800; background: transparent;")
+        self.client_summary_section_title.setStyleSheet(u"color: #023E8A; font-size: 15px; font-weight: 800; background: transparent;")
 
         self.client_summary_section_header_layout.addWidget(self.client_summary_section_title)
 
@@ -2197,19 +2043,15 @@ class Ui_Wizard(object):
 
         self.client_summary_details_card = QFrame(self.card_client_summary)
         self.client_summary_details_card.setObjectName(u"client_summary_details_card")
-        self.client_summary_details_card.setStyleSheet(u"#client_summary_details_card {\n"
-"    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa);\n"
-"    border: 2px solid #00B4D8;\n"
-"    border-radius: 14px;\n"
-"    padding: 20px;\n"
-"}")
+        self.client_summary_details_card.setStyleSheet(u"#client_summary_details_card { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #f0f9ff, stop:1 #e0f7fa); border: 2px solid #00B4D8; border-radius: 12px; }")
         self.client_summary_details_layout = QVBoxLayout(self.client_summary_details_card)
-        self.client_summary_details_layout.setSpacing(10)
+        self.client_summary_details_layout.setSpacing(8)
         self.client_summary_details_layout.setObjectName(u"client_summary_details_layout")
+        self.client_summary_details_layout.setContentsMargins(16, 14, 16, 14)
         self.client_summary_details_icon = QLabel(self.client_summary_details_card)
         self.client_summary_details_icon.setObjectName(u"client_summary_details_icon")
-        self.client_summary_details_icon.setMinimumSize(QSize(56, 56))
-        self.client_summary_details_icon.setMaximumSize(QSize(56, 56))
+        sizePolicy1.setHeightForWidth(self.client_summary_details_icon.sizePolicy().hasHeightForWidth())
+        self.client_summary_details_icon.setSizePolicy(sizePolicy1)
         self.client_summary_details_icon.setPixmap(QPixmap(u":/Icon/Icons/server.svg"))
         self.client_summary_details_icon.setScaledContents(True)
 
@@ -2217,17 +2059,17 @@ class Ui_Wizard(object):
 
         self.client_summary_details = QLabel(self.client_summary_details_card)
         self.client_summary_details.setObjectName(u"client_summary_details")
-        self.client_summary_details.setStyleSheet(u"color: #1e293b; font-size: 18px; font-weight: 800; background: transparent;")
-        self.client_summary_details.setWordWrap(True)
+        self.client_summary_details.setStyleSheet(u"color: #1e293b; font-size: 16px; font-weight: 800; background: transparent;")
         self.client_summary_details.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.client_summary_details.setWordWrap(True)
 
         self.client_summary_details_layout.addWidget(self.client_summary_details, 0, Qt.AlignmentFlag.AlignHCenter)
 
         self.client_summary_details_hint = QLabel(self.client_summary_details_card)
         self.client_summary_details_hint.setObjectName(u"client_summary_details_hint")
-        self.client_summary_details_hint.setStyleSheet(u"color: #64748b; font-size: 12px; background: transparent;")
-        self.client_summary_details_hint.setWordWrap(True)
+        self.client_summary_details_hint.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
         self.client_summary_details_hint.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.client_summary_details_hint.setWordWrap(True)
 
         self.client_summary_details_layout.addWidget(self.client_summary_details_hint, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -2236,25 +2078,20 @@ class Ui_Wizard(object):
 
         self.info_box_final = QFrame(self.card_client_summary)
         self.info_box_final.setObjectName(u"info_box_final")
-        self.info_box_final.setStyleSheet(u"#info_box_final {\n"
-"    background-color: #f0fdf4;\n"
-"    border: 1px solid #bbf7d0;\n"
-"    border-left: 4px solid #16A34A;\n"
-"    border-radius: 10px;\n"
-"    padding: 14px 18px;\n"
-"}")
+        self.info_box_final.setStyleSheet(u"#info_box_final { background-color: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #16A34A; border-radius: 8px; padding: 10px 14px; }")
         self.info_box_final_layout = QVBoxLayout(self.info_box_final)
-        self.info_box_final_layout.setSpacing(6)
+        self.info_box_final_layout.setSpacing(4)
         self.info_box_final_layout.setObjectName(u"info_box_final_layout")
+        self.info_box_final_layout.setContentsMargins(10, 8, 10, 8)
         self.info_box_final_title = QLabel(self.info_box_final)
         self.info_box_final_title.setObjectName(u"info_box_final_title")
-        self.info_box_final_title.setStyleSheet(u"color: #166534; font-size: 14px; font-weight: 800; background: transparent;")
+        self.info_box_final_title.setStyleSheet(u"color: #166534; font-size: 13px; font-weight: 800; background: transparent;")
 
         self.info_box_final_layout.addWidget(self.info_box_final_title)
 
         self.info_box_final_text = QLabel(self.info_box_final)
         self.info_box_final_text.setObjectName(u"info_box_final_text")
-        self.info_box_final_text.setStyleSheet(u"color: #15803d; font-size: 12px; background: transparent;")
+        self.info_box_final_text.setStyleSheet(u"color: #15803d; font-size: 11px; background: transparent;")
         self.info_box_final_text.setWordWrap(True)
 
         self.info_box_final_layout.addWidget(self.info_box_final_text)
@@ -2404,24 +2241,18 @@ class Ui_Wizard(object):
         self.sc_margin_value.setText(QCoreApplication.translate("Wizard", u"\u2014", None))
         self.page_client_config.setTitle("")
         self.page_client_config.setSubTitle("")
-        self.client_config_title.setText(QCoreApplication.translate("Wizard", u"Connexion au serveur", None))
-        self.client_config_subtitle.setText(QCoreApplication.translate("Wizard", u"Saisissez l'adresse du serveur Nova Pharma", None))
-        self.client_info_title.setText(QCoreApplication.translate("Wizard", u"Comment obtenir l'adresse ?", None))
-        self.client_info_text.setText(QCoreApplication.translate("Wizard", u"Sur le poste serveur, ouvrez Nova Pharma et rendez-vous dans Param\u00e8tres \u2192 R\u00e9seau. L'adresse IP et le port y sont affich\u00e9s (ex: 192.168.1.10 et 5001).", None))
+        self.client_config_title.setText(QCoreApplication.translate("Wizard", u"Configuration Client", None))
+        self.client_config_subtitle.setText(QCoreApplication.translate("Wizard", u"Connectez ce poste au serveur Nova Pharma", None))
+        self.client_info_title.setText(QCoreApplication.translate("Wizard", u"\u00c0 propos de la configuration", None))
         self.section_client_network_title.setText(QCoreApplication.translate("Wizard", u"Param\u00e8tres r\u00e9seau", None))
-        self.label_client_host.setText(QCoreApplication.translate("Wizard", u"Adresse serveur *", None))
-        self.input_client_host.setPlaceholderText(QCoreApplication.translate("Wizard", u"192.168.1.10", None))
+        self.label_client_host.setText(QCoreApplication.translate("Wizard", u"Adresse du serveur *", None))
+        self.input_client_host.setPlaceholderText(QCoreApplication.translate("Wizard", u"Ex: 192.168.1.100", None))
         self.label_client_port.setText(QCoreApplication.translate("Wizard", u"Port *", None))
         self.btn_client_test.setText(QCoreApplication.translate("Wizard", u"  Tester la connexion", None))
-        self.label_client_test_result.setText(QCoreApplication.translate("Wizard", u"Saisissez l'adresse IP puis cliquez sur \u00ab Tester la connexion \u00bb.", None))
         self.page_client_summary.setTitle("")
         self.page_client_summary.setSubTitle("")
         self.client_summary_title.setText(QCoreApplication.translate("Wizard", u"Configuration termin\u00e9e", None))
         self.client_summary_subtitle.setText(QCoreApplication.translate("Wizard", u"V\u00e9rifiez la configuration r\u00e9seau avant de finaliser", None))
-        self.client_summary_section_title.setText(QCoreApplication.translate("Wizard", u"Configuration r\u00e9seau enregistr\u00e9e", None))
-        self.client_summary_details.setText(QCoreApplication.translate("Wizard", u"Serveur : \u2014", None))
-        self.client_summary_details_hint.setText(QCoreApplication.translate("Wizard", u"Ce poste est configur\u00e9 comme client. Connectez-vous avec vos identifiants.", None))
-        self.info_box_final_title.setText(QCoreApplication.translate("Wizard", u"Pr\u00eat \u00e0 finaliser", None))
-        self.info_box_final_text.setText(QCoreApplication.translate("Wizard", u"Cliquez sur \u00ab Terminer \u00bb pour enregistrer la configuration. Vous pourrez modifier ces param\u00e8tres plus tard dans Param\u00e8tres \u2192 R\u00e9seau.", None))
+        self.client_summary_section_title.setText(QCoreApplication.translate("Wizard", u"D\u00e9tails de la connexion", None))
     # retranslateUi
 

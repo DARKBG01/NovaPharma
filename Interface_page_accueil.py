@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_page_accueilOqMnVR.ui'
+## Form generated from reading UI file 'Interface_page_accueilezjFld.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.1
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -23,162 +23,115 @@ class Ui_PageAccueil(object):
     def setupUi(self, PageAccueil):
         if not PageAccueil.objectName():
             PageAccueil.setObjectName(u"PageAccueil")
-        PageAccueil.resize(1200, 800)
-        PageAccueil.setStyleSheet(u"\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n"
-"   PAGE ACCUEIL \u2014 Nova Pharma\n"
-"   \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
-"QWidget#PageAccueil { background: #f0f4f8; }\n"
+        PageAccueil.resize(585, 595)
+        PageAccueil.setStyleSheet(u"QWidget#PageAccueil { background: #f0f4f8; }\n"
 "QWidget#PageAccueil QLabel { background: transparent; }\n"
 "\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 HERO \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550"
-                        "\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QFrame#header_frame {\n"
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,\n"
 "        stop:0 #023E8A, stop:0.5 #0077B6, stop:1 #00B4D8);\n"
-"    border-radius: 20px;\n"
+"    border-radius: 14px;\n"
 "    border: none;\n"
 "}\n"
 "QFrame#header_frame QLabel { color: #ffffff; }\n"
 "\n"
-"QLabel#lbl_salutation {\n"
-"    font-size: 14px; font-weight: 600;\n"
-"    color: rgba(255,255,255,0.85);\n"
-"}\n"
-"QLabel#lbl_date {\n"
-"    font-size: 11px; font-weight: 600;\n"
-"    color: rgba(255,255,255,0.65); letter-spacing: 0.5px;\n"
-"}\n"
-"QLabel#lbl_ca_title {\n"
-"    font-size: 10px; font-weight: 800;\n"
-"    color: rgba(255,255,255,0.75); letter-spacing: 2px;\n"
-"}\n"
-"QLabel#lbl_ca_value {\n"
-"    font-size: 42px; font-weight: 800;\n"
-"    color: #ffffff; letter-spacing: -1px;\n"
-"}\n"
-"QLabel#lbl_ca_trend {\n"
-"    font-size: 12px; font-weight: 700;\n"
-"    color: rgba(255,255,255,0.9);\n"
-"}\n"
-"QLabel#lbl_periode_title {\n"
-"    font-size: 10px; font-weight: 800;\n"
-"    color: rgba(255,255,255"
-                        ",0.75); letter-spacing: 2px;\n"
-"}\n"
+"QLabel#lbl_salutation { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.85); }\n"
+"QLabel#lbl_date { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.65); letter-spacing: 0.5px; }\n"
+"QLabel#lbl_ca_title { font-size: 10px; font-weight: 800; color: rgba(255,255,255,0.75); letter-spacing: 2px; }\n"
+"QLabel#lbl_ca_value { font-size: 32px; font-weight: 800; color: #ffffff; letter-spacing: -1px; }\n"
+"QLabel#lbl_ca_trend { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.9); }\n"
+"QLabel#lbl_periode_title { font-size: 10px; font-weight: 800; color: rgba(255,255,255,0.75); letter-spacing: 2px; }\n"
 "\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 PILLS p\u00e9riode \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
-"QPushButton[pill=\"true\"] {\n"
+"QPushB"
+                        "utton[pill=\"true\"] {\n"
 "    background: rgba(255,255,255,0.15);\n"
 "    color: rgba(255,255,255,0.8);\n"
 "    border: 1px solid rgba(255,255,255,0.2);\n"
-"    border-radius: 17px;\n"
-"    padding: 0 20px;\n"
+"    border-radius: 14px;\n"
+"    padding: 4px 14px;\n"
 "    font-size: 11px;\n"
 "    font-weight: 700;\n"
-"    min-height: 34px;\n"
 "    letter-spacing: 0.3px;\n"
 "}\n"
-"QPushButton[pill=\"true\"]:hover {\n"
-"    background: rgba(255,255,255,0.25);\n"
-"    color: #ffffff;\n"
-"}\n"
-"QPushButton[pill=\"true\"]:checked {\n"
-"    background: #ffffff;\n"
-"    color: #023E8A;\n"
-"    border-color: #ffffff;\n"
-"}\n"
+"QPushButton[pill=\"true\"]:hover { background: rgba(255,255,255,0.25); color: #ffffff; }\n"
+"QPushButton[pill=\"true\"]:checked { background: #ffffff; color: #023E8A; border-color: #ffffff; }\n"
 "\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 KPI CARDS \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550"
-                        " */\n"
-"QFrame#kpi_ventes, QFrame#kpi_panier,\n"
-"QFrame#kpi_clients, QFrame#kpi_ruptures {\n"
+"QFrame#kpi_ventes, QFrame#kpi_panier, QFrame#kpi_clients, QFrame#kpi_ruptures {\n"
 "    background: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 14px;\n"
+"    border-radius: 12px;\n"
 "}\n"
-"QFrame#kpi_ventes:hover    { border-color: #0077B6; }\n"
-"QFrame#kpi_panier:hover    { border-color: #00B4D8; }\n"
-"QFrame#kpi_clients:hover   { border-color: #16A34A; }\n"
-"QFrame#kpi_ruptures:hover  { border-color: #DC2626; }\n"
+"QFrame#kpi_ventes:hover { border-color: #0077B6; }\n"
+"QFrame#kpi_panier:hover { border-color: #00B4D8; }\n"
+"QFrame#kpi_clients:hover { border-color: #16A34A; }\n"
+"QFrame#kpi_ruptures:hover { border-color: #DC2626; }\n"
 "\n"
-"QLabel#kpi_ventes_icon    { background: #0077B620; border-radius: 10px; }\n"
-"QLabel#kpi_panier_icon    { background: #00B4D820; border-radius: 10px; }\n"
-"QLabel#kpi_clients_icon   { background: #16A34A20; border-radius: 10px; }\n"
-"QLabel#kpi_ruptures_icon  { background: #DC262620; border-radius: 10px; }\n"
+"QLabel#kpi_ventes_icon { background: #0077B620; border-radius: 8px; }\n"
+"QLabel#kpi_panier_icon { background: "
+                        "#00B4D820; border-radius: 8px; }\n"
+"QLabel#kpi_clients_icon { background: #16A34A20; border-radius: 8px; }\n"
+"QLabel#kpi_ruptures_icon { background: #DC262620; border-radius: 8px; }\n"
 "\n"
-"QLabel#kpi_ventes_title   { font-size: 10px; font-weight: 800; color: #0077B6; letter-spacing: 1.2px; }\n"
-"QLabel#kpi_panier_title   { font-size: 10px; font-weight: 800; color: #00B4D8; letter-spacing: 1.2px; }\n"
-"QLabel#kpi_clients_title  { font-size: 10px; font-weight: 80"
-                        "0; color: #16A34A; letter-spacing: 1.2px; }\n"
+"QLabel#kpi_ventes_title { font-size: 10px; font-weight: 800; color: #0077B6; letter-spacing: 1.2px; }\n"
+"QLabel#kpi_panier_title { font-size: 10px; font-weight: 800; color: #00B4D8; letter-spacing: 1.2px; }\n"
+"QLabel#kpi_clients_title { font-size: 10px; font-weight: 800; color: #16A34A; letter-spacing: 1.2px; }\n"
 "QLabel#kpi_ruptures_title { font-size: 10px; font-weight: 800; color: #DC2626; letter-spacing: 1.2px; }\n"
 "\n"
 "QLabel#kpi_ventes_value, QLabel#kpi_panier_value,\n"
 "QLabel#kpi_clients_value, QLabel#kpi_ruptures_value {\n"
-"    font-size: 26px; font-weight: 800;\n"
+"    font-size: 22px; font-weight: 800;\n"
 "    color: #0f172a; letter-spacing: -0.5px;\n"
 "}\n"
 "QLabel#kpi_ventes_trend, QLabel#kpi_panier_trend,\n"
 "QLabel#kpi_clients_trend, QLabel#kpi_ruptures_trend {\n"
 "    font-size: 11px; font-weight: 700; color: #16A34A;\n"
 "}\n"
-"QLabel#kpi_ventes_sub, QLabel#kpi_panier_sub,\n"
+"QLabel#kpi_ven"
+                        "tes_sub, QLabel#kpi_panier_sub,\n"
 "QLabel#kpi_clients_sub, QLabel#kpi_ruptures_sub {\n"
 "    font-size: 10px; font-weight: 600; color: #94a3b8;\n"
 "}\n"
 "\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 CARTES TOP5 / ALERTES \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
 "QFrame#card_top5, QFrame#card_alertes {\n"
-"    background: #ffffff;\n"
-"    border: 1px s"
-                        "olid #e6ebf2;\n"
-"    border-radius: 14px;\n"
-"}\n"
-"QLabel#lbl_top5_title, QLabel#lbl_alertes_title {\n"
-"    font-size: 14px; font-weight: 800; color: #0f172a;\n"
-"}\n"
-"QLabel#lbl_alertes_count {\n"
-"    background: #fef2f2;\n"
-"    color: #b91c1c;\n"
-"    border-radius: 10px;\n"
-"    padding: 3px 10px;\n"
-"    font-size: 10px; font-weight: 800;\n"
-"}\n"
-"\n"
-"/* \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 BANDEAU SECONDAIRE \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550 */\n"
-"QFrame#secondary_bar {\n"
 "    background: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
 "    border-radius: 12px;\n"
+"    min-height: 220px;\n"
 "}\n"
-"QLabel#blk_stock_title,\n"
-"QLabel#blk_marge_title,\n"
-"QLabel#blk_annul_title {\n"
+"QLabel#lbl_top5_title, QLabel#lbl_alertes_title { font-size: 14px; font-weight: 800; color: #0f172a; }\n"
+"QLabel#lbl_alertes_count {\n"
+"    background: #fef2f2; color: #b91c1c;\n"
+"    border-radius: 8px; padding: 2px 8px;\n"
+"    font-size: 10px; font-weight: 800;\n"
+"}\n"
+"\n"
+"QFrame#secondary_bar {\n"
+"    background: #ffffff;\n"
+"    border: 1px solid #e6ebf2;\n"
+"    border-radius: 10px;\n"
+"}\n"
+"QLabel#blk_stock_title, QLabel#blk_marge_title, QLabel#blk_annul_title {\n"
 "    font-size: 9px; font-weight: 800;\n"
 "    color: #94a3b8; letter-spacing: 1.2px;\n"
 "}\n"
-"QLabel#blk_stock_value,\n"
-"QLabel#blk_marge_value,\n"
-"QLabel#blk_annul_value {\n"
-"    font-size: 16px; font-weight: 800;\n"
-"    color: #0f"
-                        "172a;\n"
-"}\n"
-"")
+"QLabel#blk_stock_value, QLabel#blk_marge_value, QLabel#blk_annul_value {\n"
+"    font-size: 14px; font-weight: 800"
+                        ";\n"
+"    color: #0f172a;\n"
+"}")
         self.root_layout = QVBoxLayout(PageAccueil)
-        self.root_layout.setSpacing(18)
+        self.root_layout.setSpacing(12)
         self.root_layout.setObjectName(u"root_layout")
-        self.root_layout.setContentsMargins(24, 24, 24, 24)
+        self.root_layout.setContentsMargins(16, 16, 16, 16)
         self.header_frame = QFrame(PageAccueil)
         self.header_frame.setObjectName(u"header_frame")
-        self.header_frame.setMinimumSize(QSize(0, 160))
         self.header_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.hero_layout = QHBoxLayout(self.header_frame)
-        self.hero_layout.setSpacing(24)
+        self.hero_layout.setSpacing(14)
         self.hero_layout.setObjectName(u"hero_layout")
-        self.hero_layout.setContentsMargins(32, 24, 32, 24)
+        self.hero_layout.setContentsMargins(20, 16, 20, 16)
         self.hero_left = QVBoxLayout()
-        self.hero_left.setSpacing(4)
+        self.hero_left.setSpacing(3)
         self.hero_left.setObjectName(u"hero_left")
         self.lbl_salutation = QLabel(self.header_frame)
         self.lbl_salutation.setObjectName(u"lbl_salutation")
@@ -190,7 +143,7 @@ class Ui_PageAccueil(object):
 
         self.hero_left.addWidget(self.lbl_date)
 
-        self.hero_spacer_1 = QSpacerItem(20, 8, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.hero_spacer_1 = QSpacerItem(0, 6, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.hero_left.addItem(self.hero_spacer_1)
 
@@ -212,12 +165,12 @@ class Ui_PageAccueil(object):
 
         self.hero_layout.addLayout(self.hero_left)
 
-        self.hero_spacer_2 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.hero_spacer_2 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.hero_layout.addItem(self.hero_spacer_2)
 
         self.hero_right = QVBoxLayout()
-        self.hero_right.setSpacing(10)
+        self.hero_right.setSpacing(8)
         self.hero_right.setObjectName(u"hero_right")
         self.lbl_periode_title = QLabel(self.header_frame)
         self.lbl_periode_title.setObjectName(u"lbl_periode_title")
@@ -263,23 +216,25 @@ class Ui_PageAccueil(object):
         self.root_layout.addWidget(self.header_frame)
 
         self.kpis_row = QHBoxLayout()
-        self.kpis_row.setSpacing(14)
+        self.kpis_row.setSpacing(10)
         self.kpis_row.setObjectName(u"kpis_row")
         self.kpi_ventes = QFrame(PageAccueil)
         self.kpi_ventes.setObjectName(u"kpi_ventes")
-        self.kpi_ventes.setMinimumSize(QSize(0, 128))
         self.kpi_ventes.setFrameShape(QFrame.Shape.NoFrame)
         self.kpi_ventes_layout = QVBoxLayout(self.kpi_ventes)
-        self.kpi_ventes_layout.setSpacing(8)
+        self.kpi_ventes_layout.setSpacing(6)
         self.kpi_ventes_layout.setObjectName(u"kpi_ventes_layout")
-        self.kpi_ventes_layout.setContentsMargins(20, 18, 20, 18)
+        self.kpi_ventes_layout.setContentsMargins(14, 12, 14, 12)
         self.kpi_ventes_header = QHBoxLayout()
-        self.kpi_ventes_header.setSpacing(10)
+        self.kpi_ventes_header.setSpacing(8)
         self.kpi_ventes_header.setObjectName(u"kpi_ventes_header")
         self.kpi_ventes_icon = QLabel(self.kpi_ventes)
         self.kpi_ventes_icon.setObjectName(u"kpi_ventes_icon")
-        self.kpi_ventes_icon.setMinimumSize(QSize(34, 34))
-        self.kpi_ventes_icon.setMaximumSize(QSize(34, 34))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.kpi_ventes_icon.sizePolicy().hasHeightForWidth())
+        self.kpi_ventes_icon.setSizePolicy(sizePolicy)
         self.kpi_ventes_icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.kpi_ventes_header.addWidget(self.kpi_ventes_icon)
@@ -289,7 +244,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_ventes_header.addWidget(self.kpi_ventes_title)
 
-        self.kpi_ventes_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_ventes_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_ventes_header.addItem(self.kpi_ventes_spacer)
 
@@ -314,7 +269,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_ventes_footer.addWidget(self.kpi_ventes_sub)
 
-        self.kpi_ventes_spacer_2 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_ventes_spacer_2 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_ventes_footer.addItem(self.kpi_ventes_spacer_2)
 
@@ -326,19 +281,18 @@ class Ui_PageAccueil(object):
 
         self.kpi_panier = QFrame(PageAccueil)
         self.kpi_panier.setObjectName(u"kpi_panier")
-        self.kpi_panier.setMinimumSize(QSize(0, 128))
         self.kpi_panier.setFrameShape(QFrame.Shape.NoFrame)
         self.kpi_panier_layout = QVBoxLayout(self.kpi_panier)
-        self.kpi_panier_layout.setSpacing(8)
+        self.kpi_panier_layout.setSpacing(6)
         self.kpi_panier_layout.setObjectName(u"kpi_panier_layout")
-        self.kpi_panier_layout.setContentsMargins(20, 18, 20, 18)
+        self.kpi_panier_layout.setContentsMargins(14, 12, 14, 12)
         self.kpi_panier_header = QHBoxLayout()
-        self.kpi_panier_header.setSpacing(10)
+        self.kpi_panier_header.setSpacing(8)
         self.kpi_panier_header.setObjectName(u"kpi_panier_header")
         self.kpi_panier_icon = QLabel(self.kpi_panier)
         self.kpi_panier_icon.setObjectName(u"kpi_panier_icon")
-        self.kpi_panier_icon.setMinimumSize(QSize(34, 34))
-        self.kpi_panier_icon.setMaximumSize(QSize(34, 34))
+        sizePolicy.setHeightForWidth(self.kpi_panier_icon.sizePolicy().hasHeightForWidth())
+        self.kpi_panier_icon.setSizePolicy(sizePolicy)
         self.kpi_panier_icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.kpi_panier_header.addWidget(self.kpi_panier_icon)
@@ -348,7 +302,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_panier_header.addWidget(self.kpi_panier_title)
 
-        self.kpi_panier_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_panier_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_panier_header.addItem(self.kpi_panier_spacer)
 
@@ -373,7 +327,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_panier_footer.addWidget(self.kpi_panier_sub)
 
-        self.kpi_panier_spacer_2 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_panier_spacer_2 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_panier_footer.addItem(self.kpi_panier_spacer_2)
 
@@ -385,19 +339,18 @@ class Ui_PageAccueil(object):
 
         self.kpi_clients = QFrame(PageAccueil)
         self.kpi_clients.setObjectName(u"kpi_clients")
-        self.kpi_clients.setMinimumSize(QSize(0, 128))
         self.kpi_clients.setFrameShape(QFrame.Shape.NoFrame)
         self.kpi_clients_layout = QVBoxLayout(self.kpi_clients)
-        self.kpi_clients_layout.setSpacing(8)
+        self.kpi_clients_layout.setSpacing(6)
         self.kpi_clients_layout.setObjectName(u"kpi_clients_layout")
-        self.kpi_clients_layout.setContentsMargins(20, 18, 20, 18)
+        self.kpi_clients_layout.setContentsMargins(14, 12, 14, 12)
         self.kpi_clients_header = QHBoxLayout()
-        self.kpi_clients_header.setSpacing(10)
+        self.kpi_clients_header.setSpacing(8)
         self.kpi_clients_header.setObjectName(u"kpi_clients_header")
         self.kpi_clients_icon = QLabel(self.kpi_clients)
         self.kpi_clients_icon.setObjectName(u"kpi_clients_icon")
-        self.kpi_clients_icon.setMinimumSize(QSize(34, 34))
-        self.kpi_clients_icon.setMaximumSize(QSize(34, 34))
+        sizePolicy.setHeightForWidth(self.kpi_clients_icon.sizePolicy().hasHeightForWidth())
+        self.kpi_clients_icon.setSizePolicy(sizePolicy)
         self.kpi_clients_icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.kpi_clients_header.addWidget(self.kpi_clients_icon)
@@ -407,7 +360,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_clients_header.addWidget(self.kpi_clients_title)
 
-        self.kpi_clients_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_clients_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_clients_header.addItem(self.kpi_clients_spacer)
 
@@ -432,7 +385,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_clients_footer.addWidget(self.kpi_clients_sub)
 
-        self.kpi_clients_spacer_2 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_clients_spacer_2 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_clients_footer.addItem(self.kpi_clients_spacer_2)
 
@@ -444,19 +397,18 @@ class Ui_PageAccueil(object):
 
         self.kpi_ruptures = QFrame(PageAccueil)
         self.kpi_ruptures.setObjectName(u"kpi_ruptures")
-        self.kpi_ruptures.setMinimumSize(QSize(0, 128))
         self.kpi_ruptures.setFrameShape(QFrame.Shape.NoFrame)
         self.kpi_ruptures_layout = QVBoxLayout(self.kpi_ruptures)
-        self.kpi_ruptures_layout.setSpacing(8)
+        self.kpi_ruptures_layout.setSpacing(6)
         self.kpi_ruptures_layout.setObjectName(u"kpi_ruptures_layout")
-        self.kpi_ruptures_layout.setContentsMargins(20, 18, 20, 18)
+        self.kpi_ruptures_layout.setContentsMargins(14, 12, 14, 12)
         self.kpi_ruptures_header = QHBoxLayout()
-        self.kpi_ruptures_header.setSpacing(10)
+        self.kpi_ruptures_header.setSpacing(8)
         self.kpi_ruptures_header.setObjectName(u"kpi_ruptures_header")
         self.kpi_ruptures_icon = QLabel(self.kpi_ruptures)
         self.kpi_ruptures_icon.setObjectName(u"kpi_ruptures_icon")
-        self.kpi_ruptures_icon.setMinimumSize(QSize(34, 34))
-        self.kpi_ruptures_icon.setMaximumSize(QSize(34, 34))
+        sizePolicy.setHeightForWidth(self.kpi_ruptures_icon.sizePolicy().hasHeightForWidth())
+        self.kpi_ruptures_icon.setSizePolicy(sizePolicy)
         self.kpi_ruptures_icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
         self.kpi_ruptures_header.addWidget(self.kpi_ruptures_icon)
@@ -466,7 +418,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_ruptures_header.addWidget(self.kpi_ruptures_title)
 
-        self.kpi_ruptures_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_ruptures_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_ruptures_header.addItem(self.kpi_ruptures_spacer)
 
@@ -491,7 +443,7 @@ class Ui_PageAccueil(object):
 
         self.kpi_ruptures_footer.addWidget(self.kpi_ruptures_sub)
 
-        self.kpi_ruptures_spacer_2 = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.kpi_ruptures_spacer_2 = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.kpi_ruptures_footer.addItem(self.kpi_ruptures_spacer_2)
 
@@ -505,23 +457,22 @@ class Ui_PageAccueil(object):
         self.root_layout.addLayout(self.kpis_row)
 
         self.bottom_row = QHBoxLayout()
-        self.bottom_row.setSpacing(14)
+        self.bottom_row.setSpacing(10)
         self.bottom_row.setObjectName(u"bottom_row")
         self.card_top5 = QFrame(PageAccueil)
         self.card_top5.setObjectName(u"card_top5")
-        self.card_top5.setMinimumSize(QSize(0, 320))
         self.card_top5.setFrameShape(QFrame.Shape.NoFrame)
         self.card_top5_layout = QVBoxLayout(self.card_top5)
-        self.card_top5_layout.setSpacing(14)
+        self.card_top5_layout.setSpacing(10)
         self.card_top5_layout.setObjectName(u"card_top5_layout")
-        self.card_top5_layout.setContentsMargins(20, 18, 20, 18)
+        self.card_top5_layout.setContentsMargins(14, 12, 14, 12)
         self.top5_header = QHBoxLayout()
-        self.top5_header.setSpacing(10)
+        self.top5_header.setSpacing(8)
         self.top5_header.setObjectName(u"top5_header")
         self.lbl_top5_icon = QLabel(self.card_top5)
         self.lbl_top5_icon.setObjectName(u"lbl_top5_icon")
-        self.lbl_top5_icon.setMinimumSize(QSize(20, 20))
-        self.lbl_top5_icon.setMaximumSize(QSize(20, 20))
+        sizePolicy.setHeightForWidth(self.lbl_top5_icon.sizePolicy().hasHeightForWidth())
+        self.lbl_top5_icon.setSizePolicy(sizePolicy)
 
         self.top5_header.addWidget(self.lbl_top5_icon)
 
@@ -530,7 +481,7 @@ class Ui_PageAccueil(object):
 
         self.top5_header.addWidget(self.lbl_top5_title)
 
-        self.top5_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.top5_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.top5_header.addItem(self.top5_spacer)
 
@@ -541,7 +492,7 @@ class Ui_PageAccueil(object):
         self.top5_container.setObjectName(u"top5_container")
         self.top5_container.setStyleSheet(u"QWidget#top5_container { background: transparent; }")
         self.top5_layout = QVBoxLayout(self.top5_container)
-        self.top5_layout.setSpacing(8)
+        self.top5_layout.setSpacing(6)
         self.top5_layout.setObjectName(u"top5_layout")
         self.top5_layout.setContentsMargins(0, 0, 0, 0)
 
@@ -552,19 +503,18 @@ class Ui_PageAccueil(object):
 
         self.card_alertes = QFrame(PageAccueil)
         self.card_alertes.setObjectName(u"card_alertes")
-        self.card_alertes.setMinimumSize(QSize(0, 320))
         self.card_alertes.setFrameShape(QFrame.Shape.NoFrame)
         self.card_alertes_layout = QVBoxLayout(self.card_alertes)
-        self.card_alertes_layout.setSpacing(14)
+        self.card_alertes_layout.setSpacing(10)
         self.card_alertes_layout.setObjectName(u"card_alertes_layout")
-        self.card_alertes_layout.setContentsMargins(20, 18, 20, 18)
+        self.card_alertes_layout.setContentsMargins(14, 12, 14, 12)
         self.alertes_header = QHBoxLayout()
-        self.alertes_header.setSpacing(10)
+        self.alertes_header.setSpacing(8)
         self.alertes_header.setObjectName(u"alertes_header")
         self.lbl_alertes_icon = QLabel(self.card_alertes)
         self.lbl_alertes_icon.setObjectName(u"lbl_alertes_icon")
-        self.lbl_alertes_icon.setMinimumSize(QSize(20, 20))
-        self.lbl_alertes_icon.setMaximumSize(QSize(20, 20))
+        sizePolicy.setHeightForWidth(self.lbl_alertes_icon.sizePolicy().hasHeightForWidth())
+        self.lbl_alertes_icon.setSizePolicy(sizePolicy)
 
         self.alertes_header.addWidget(self.lbl_alertes_icon)
 
@@ -573,7 +523,7 @@ class Ui_PageAccueil(object):
 
         self.alertes_header.addWidget(self.lbl_alertes_title)
 
-        self.alertes_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.alertes_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.alertes_header.addItem(self.alertes_spacer)
 
@@ -591,7 +541,7 @@ class Ui_PageAccueil(object):
         self.alertes_container.setObjectName(u"alertes_container")
         self.alertes_container.setStyleSheet(u"QWidget#alertes_container { background: transparent; }")
         self.alertes_layout = QVBoxLayout(self.alertes_container)
-        self.alertes_layout.setSpacing(8)
+        self.alertes_layout.setSpacing(6)
         self.alertes_layout.setObjectName(u"alertes_layout")
         self.alertes_layout.setContentsMargins(0, 0, 0, 0)
 
@@ -605,13 +555,11 @@ class Ui_PageAccueil(object):
 
         self.secondary_bar = QFrame(PageAccueil)
         self.secondary_bar.setObjectName(u"secondary_bar")
-        self.secondary_bar.setMinimumSize(QSize(0, 72))
-        self.secondary_bar.setMaximumSize(QSize(16777215, 72))
         self.secondary_bar.setFrameShape(QFrame.Shape.NoFrame)
         self.secondary_layout = QHBoxLayout(self.secondary_bar)
-        self.secondary_layout.setSpacing(32)
+        self.secondary_layout.setSpacing(20)
         self.secondary_layout.setObjectName(u"secondary_layout")
-        self.secondary_layout.setContentsMargins(24, 14, 24, 14)
+        self.secondary_layout.setContentsMargins(16, 10, 16, 10)
         self.blk_stock_layout = QVBoxLayout()
         self.blk_stock_layout.setSpacing(2)
         self.blk_stock_layout.setObjectName(u"blk_stock_layout")
@@ -660,7 +608,7 @@ class Ui_PageAccueil(object):
 
         self.secondary_layout.addLayout(self.blk_annul_layout)
 
-        self.secondary_spacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.secondary_spacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.secondary_layout.addItem(self.secondary_spacer)
 

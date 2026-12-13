@@ -6,15 +6,9 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>860</width>
-    <height>640</height>
+    <width>320</width>
+    <height>490</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>720</width>
-    <height>520</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Archive — Nova Pharma</string>
@@ -41,48 +35,36 @@ QDialog#Dialog QLabel { background: transparent; }</string>
    </property>
    <item>
     <widget class="QFrame" name="header">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>88</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>88</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #64748b, stop:1 #475569); border: none; }
 QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      </property>
      <layout class="QHBoxLayout" name="headerLayout">
       <property name="spacing">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <widget class="QToolButton" name="lbl_header_icon">
-        <property name="minimumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="styleSheet">
-         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }</string>
+         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }</string>
         </property>
         <property name="icon">
          <iconset resource="../Icon.qrc">
@@ -90,8 +72,8 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>22</width>
-          <height>22</height>
+          <width>18</width>
+          <height>18</height>
          </size>
         </property>
         <property name="autoRaise">
@@ -107,7 +89,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         <item>
          <widget class="QLabel" name="lbl_header_title">
           <property name="styleSheet">
-           <string notr="true">font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;</string>
+           <string notr="true">font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;</string>
           </property>
           <property name="text">
            <string>Archive — lecture seule</string>
@@ -132,24 +114,24 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
    <item>
     <layout class="QVBoxLayout" name="bodyLayout">
      <property name="spacing">
-      <number>14</number>
+      <number>10</number>
      </property>
      <property name="leftMargin">
-      <number>24</number>
+      <number>16</number>
      </property>
      <property name="topMargin">
-      <number>20</number>
+      <number>14</number>
      </property>
      <property name="rightMargin">
-      <number>24</number>
+      <number>16</number>
      </property>
      <property name="bottomMargin">
-      <number>20</number>
+      <number>14</number>
      </property>
      <item>
       <widget class="QLabel" name="lbl_warning">
        <property name="styleSheet">
-        <string notr="true">color: #b45309; font-size: 11px; font-weight: 600; background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 14px;</string>
+        <string notr="true">color: #b45309; font-size: 11px; font-weight: 600; background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 8px 12px;</string>
        </property>
        <property name="text">
         <string>⚠️ Vue de consultation — aucune modification possible. Cette archive contient les données telles qu'elles étaient à la date indiquée.</string>
@@ -162,9 +144,9 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      <item>
       <widget class="QTabWidget" name="tabs">
        <property name="styleSheet">
-        <string notr="true">QTabWidget::pane { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; top: -1px; }
+        <string notr="true">QTabWidget::pane { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; top: -1px; }
 QTabBar { background: #ffffff; }
-QTabBar::tab { background: #ffffff; color: #64748b; padding: 10px 20px; font-size: 12px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }
+QTabBar::tab { background: #ffffff; color: #64748b; padding: 8px 14px; font-size: 11px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }
 QTabBar::tab:selected { color: #023E8A; border-bottom: 3px solid #023E8A; }
 QTabBar::tab:hover:!selected { color: #0077B6; }</string>
        </property>
@@ -174,19 +156,19 @@ QTabBar::tab:hover:!selected { color: #0077B6; }</string>
         </attribute>
         <layout class="QVBoxLayout" name="tabVentesLayout">
          <property name="spacing">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="topMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="rightMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="bottomMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <item>
           <widget class="QLabel" name="lbl_ventes_stats">
@@ -204,9 +186,9 @@ QTabBar::tab:hover:!selected { color: #0077B6; }</string>
          <item>
           <widget class="QTableWidget" name="table_top_produits">
            <property name="styleSheet">
-            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }
-QTableWidget::item { padding: 8px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
+            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }
+QTableWidget::item { padding: 6px; }
+QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
            </property>
            <property name="editTriggers">
             <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -236,19 +218,19 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
         </attribute>
         <layout class="QVBoxLayout" name="tabClientsLayout">
          <property name="spacing">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="topMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="rightMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="bottomMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <item>
           <widget class="QLabel" name="lbl_clients_stats">
@@ -266,9 +248,9 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
          <item>
           <widget class="QTableWidget" name="table_top_clients">
            <property name="styleSheet">
-            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }
-QTableWidget::item { padding: 8px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
+            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }
+QTableWidget::item { padding: 6px; }
+QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
            </property>
            <property name="editTriggers">
             <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -293,19 +275,19 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
         </attribute>
         <layout class="QVBoxLayout" name="tabStocksLayout">
          <property name="spacing">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="topMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="rightMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <property name="bottomMargin">
-          <number>20</number>
+          <number>14</number>
          </property>
          <item>
           <widget class="QLabel" name="lbl_stocks_stats">
@@ -323,9 +305,9 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
          <item>
           <widget class="QTableWidget" name="table_rupture">
            <property name="styleSheet">
-            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }
-QTableWidget::item { padding: 8px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
+            <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; gridline-color: transparent; color: #0f172a; }
+QTableWidget::item { padding: 6px; }
+QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
            </property>
            <property name="editTriggers">
             <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -350,30 +332,24 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
    </item>
    <item>
     <widget class="QFrame" name="footer">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>72</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>72</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }</string>
      </property>
      <layout class="QHBoxLayout" name="footerLayout">
       <property name="spacing">
-       <number>12</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <spacer name="footerSpacer">
@@ -382,25 +358,19 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 8px; border
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
       </item>
       <item>
        <widget class="QPushButton" name="btn_close">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
-         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 24px; }
+         <string notr="true">QPushButton { background: #023E8A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 6px 18px; }
 QPushButton:hover { background: #0077B6; }</string>
         </property>
         <property name="text">

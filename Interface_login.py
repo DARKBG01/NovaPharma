@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_loginnZuEWQ.ui'
+## Form generated from reading UI file 'Interface_loginvGHHgH.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,32 +25,18 @@ class Ui_LoginDialog(object):
     def setupUi(self, LoginDialog):
         if not LoginDialog.objectName():
             LoginDialog.setObjectName(u"LoginDialog")
-        LoginDialog.resize(1080, 740)
-        LoginDialog.setMinimumSize(QSize(1000, 680))
-        LoginDialog.setStyleSheet(u"/* ==================================================================\n"
-"   NOVA PHARMA \u2014 LOGIN DESIGN SYSTEM v3\n"
-"   ------------------------------------------------------------------\n"
-"   Palette\n"
-"     Fond droit      : #f4f6fb\n"
-"     Carte formulaire: #ffffff / bordure #e6ebf2 / rayon 20px\n"
-"     Sidebar         : #0b1220 -> #16233d (navy profond)\n"
-"     Primaire        : #2563eb (hover #1d4ed8, pressed #1e40af)\n"
-"     Texte           : #0f172a / #475569 / #94a3b8\n"
-"     Succ\u00e8s          : #16a34a / fond #f0fdf4 / bord #bbf7d0\n"
-"   ================================================================== */\n"
-"\n"
-"QDialog {\n"
+        LoginDialog.resize(717, 496)
+        LoginDialog.setStyleSheet(u"QDialog {\n"
 "    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.4, y2:1,\n"
 "                                      stop:0 #f6f8fc, stop:1 #eef2f7);\n"
 "}\n"
 "\n"
 "QWidget {\n"
 "    font-family: \"Segoe UI\", \"Inter\", \"Roboto\", \"Helvetica Neue\", sans-serif;\n"
-"    font-size: 14px;\n"
+"    font-size: 12px;\n"
 "    color: #0f172a;\n"
 "    outline: none;\n"
-"    selection-backgr"
-                        "ound-color: #bfdbfe;\n"
+"    selection-background-color: #bfdbfe;\n"
 "    selection-color: #0f172a;\n"
 "}\n"
 "\n"
@@ -61,8 +47,8 @@ class Ui_LoginDialog(object):
 "    color: #f8fafc;\n"
 "    border: 1px solid #334155;\n"
 "    border-radius: 6px;\n"
-"    padding: 6px 10px;\n"
-"    font-size: 12px;\n"
+"    padding: 4px 8px;\n"
+"    font-size: 11px;\n"
 "}\n"
 "\n"
 "/* --------------------------- SIDEBAR --------------------------- */\n"
@@ -71,33 +57,31 @@ class Ui_LoginDialog(object):
 "                                      stop:0 #0b1220, stop:0.55 #101c33, stop:1 #1d4ed8);\n"
 "    border: none;\n"
 "}\n"
-"QFrame#frameSidebar QLabel { background-color: transparent; }\n"
+""
+                        "QFrame#frameSidebar QLabel { background-color: transparent; }\n"
 "\n"
-"/* Pastille ic\u00f4ne principale (verre d\u00e9poli) */\n"
 "QLabel#labelIconContainer {\n"
 "    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,\n"
 "                                      stop:0 rgba(59, 130, 246, 90),\n"
-"                                      stop:1 rgba(37, 99,"
-                        " 235, 55));\n"
+"                                      stop:1 rgba(37, 99, 235, 55));\n"
 "    border: 1px solid rgba(255, 255, 255, 45);\n"
-"    border-radius: 20px;\n"
-"    padding: 15px;\n"
+"    border-radius: 14px;\n"
+"    padding: 10px;\n"
 "}\n"
 "\n"
 "QLabel#labelTitle {\n"
 "    color: #ffffff;\n"
-"    font-size: 34px;\n"
+"    font-size: 26px;\n"
 "    font-weight: 800;\n"
-"    letter-spacing: -0.6px;\n"
+"    letter-spacing: -0.4px;\n"
 "}\n"
 "\n"
 "QLabel#labelDesc {\n"
 "    color: #bfdbfe;\n"
-"    font-size: 14px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "\n"
-"/* Liste de features sidebar */\n"
 "QFrame#frameFeatureRow {\n"
 "    background-color: transparent;\n"
 "    border: none;\n"
@@ -105,71 +89,69 @@ class Ui_LoginDialog(object):
 "QLabel#labelFeatureIcon {\n"
 "    background-color: rgba(59, 130, 246, 40);\n"
 "    border: 1px solid rgba(255, 255, 255, 30);\n"
-"    border-radius: 10px;\n"
-"    padding: 6px;\n"
+"    border-radius: 8px;\n"
+"    padding: 4px;\n"
 "}\n"
 "QLabel#labelFeatureText {\n"
 "    color: #e0e7ff;\n"
-"    font-size: 13px;\n"
+""
+                        "    font-size: 11px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "\n"
-"/* Badge d'information (carte verre) */\n"
 "QFrame#frameBadgeInfo {\n"
 "    background-color: rgba(255, 255, 255, 16);\n"
 "    border: 1px solid rgba(255, 255, 255, 30);\n"
-"    border-radius: 16px;\n"
+"    border-radius: 12px;\n"
 "}\n"
-""
-                        "QLabel#labelBadgeIcon {\n"
+"QLabel#labelBadgeIcon {\n"
 "    background-color: rgba(59, 130, 246, 60);\n"
 "    border: 1px solid rgba(255, 255, 255, 40);\n"
-"    border-radius: 8px;\n"
-"    padding: 5px;\n"
+"    border-radius: 6px;\n"
+"    padding: 4px;\n"
 "}\n"
 "QLabel#labelBadgeTitle {\n"
 "    color: #ffffff;\n"
-"    font-size: 13px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 700;\n"
 "}\n"
 "QLabel#labelBadgeText {\n"
 "    color: #93c5fd;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "\n"
 "QLabel#labelVersion {\n"
 "    color: rgba(255, 255, 255, 110);\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "\n"
 "/* ---------------------- COLONNE FORMULAIRE ---------------------- */\n"
 "QFrame#frameFormContainer { background-color: transparent; border: none; }\n"
 "\n"
-"/* Carte principale */\n"
 "QFrame#frameFormFields {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #e6ebf2;\n"
-"    border-radius: 20px;\n"
+"  "
+                        "  border-radius: 14px;\n"
 "}\n"
 "\n"
 "QLabel#labelHeader {\n"
-"    font-size: 26px;\n"
+"    font-size: 20px;\n"
 "    font-weight: 800;\n"
 "    color: #0f172a;\n"
-"    letter-spacing: -0.4px;\n"
+"    letter-spacing: -0.3px;\n"
 "}\n"
 "\n"
-"QLabel#labelSubhead"
-                        "er {\n"
-"    font-size: 13px;\n"
+"QLabel#labelSubheader {\n"
+"    font-size: 11px;\n"
 "    font-weight: 500;\n"
 "    color: #64748b;\n"
 "}\n"
 "\n"
 "QLabel#labelUser, QLabel#labelPassword {\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    font-weight: 700;\n"
 "    color: #64748b;\n"
 "    letter-spacing: 0.8px;\n"
@@ -177,34 +159,34 @@ class Ui_LoginDialog(object):
 "\n"
 "QLabel#labelForgot {\n"
 "    color: #2563eb;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 700;\n"
 "}\n"
 "QLabel#labelForgot:hover { color: #1d4ed8; }\n"
 "\n"
-"QLabel#labelHelp { color: #64748b; font-size: 13px; }\n"
+"QLabel#labelHelp { color: #64748b; font-size: 11px; }\n"
 "\n"
 "/* ------------------------- CHAMPS DE SAISIE ------------------------- */\n"
 "QFrame#frameUsernameField, QFrame#framePasswordField {\n"
 "    background-color: #ffffff;\n"
 "    border: 1px solid #dbe3ec;\n"
-"    border-radius: 12px;\n"
+"    border-radius: 8px;\n"
 "}\n"
 "QFrame#frameUsernameField:hover, QFrame#framePasswordField:hover {\n"
 "    border: 1px solid #b9c6d8;\n"
-"}\n"
+""
+                        "}\n"
 "QFrame#frameUsernameField[focused=\"true\"],\n"
 "QFrame#framePasswordField[focused=\"true\"] {\n"
 "    border: 1px solid #2563eb;\n"
 "    background-color: #ffffff;\n"
 "}\n"
 "\n"
-"QLineEdit#"
-                        "lineEdit_username, QLineEdit#lineEdit_password {\n"
+"QLineEdit#lineEdit_username, QLineEdit#lineEdit_password {\n"
 "    background-color: transparent;\n"
 "    border: none;\n"
 "    padding: 0;\n"
-"    font-size: 14px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 500;\n"
 "    color: #0f172a;\n"
 "    selection-background-color: #bfdbfe;\n"
@@ -214,8 +196,8 @@ class Ui_LoginDialog(object):
 "QToolButton#btn_toggle_pwd {\n"
 "    background-color: transparent;\n"
 "    border: none;\n"
-"    border-radius: 8px;\n"
-"    padding: 6px;\n"
+"    border-radius: 6px;\n"
+"    padding: 4px;\n"
 "}\n"
 "QToolButton#btn_toggle_pwd:hover {\n"
 "    background-color: #eff6ff;\n"
@@ -226,15 +208,15 @@ class Ui_LoginDialog(object):
 "    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
 "                                      stop:0 #3b82f6, stop:1 #2563eb);\n"
 "    color: #ffffff;\n"
-"    border: 1px solid #1d4ed8;\n"
-"    border-radius: 12px;\n"
-"    padding: 14px;\n"
-"    font-size: 15px;\n"
+"    bo"
+                        "rder: 1px solid #1d4ed8;\n"
+"    border-radius: 8px;\n"
+"    padding: 8px;\n"
+"    font-size: 13px;\n"
 "    font-weight: 700;\n"
 "    letter-spacing: 0.2px;\n"
 "}\n"
-"QPushButton#pushButton_logi"
-                        "n:hover {\n"
+"QPushButton#pushButton_login:hover {\n"
 "    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1,\n"
 "                                      stop:0 #2f74e8, stop:1 #1d4ed8);\n"
 "    border: 1px solid #1e40af;\n"
@@ -251,24 +233,24 @@ class Ui_LoginDialog(object):
 "\n"
 "/* ---------------------------- CHECKBOX ---------------------------- */\n"
 "QCheckBox {\n"
-"    spacing: 10px;\n"
-"    font-size: 13px;\n"
+"    spacing: 8px;\n"
+"    font-size: 12px;\n"
 "    font-weight: 500;\n"
 "    color: #475569;\n"
 "    background-color: transparent;\n"
 "}\n"
 "QCheckBox::indicator {\n"
-"    width: 20px;\n"
-"    height: 20px;\n"
-"    border-radius: 6px;\n"
-"    border: 1px solid #cbd5e1;\n"
+"    width: 16px;\n"
+"    height: 16px;\n"
+"    border-radius: 4px;\n"
+"    border: 1px solid "
+                        "#cbd5e1;\n"
 "    background-color: #ffffff;\n"
 "}\n"
 "QCheckBox::indicator:hover { border: 1px solid #2563eb; }\n"
 "QCheckBox::indicator:checked {\n"
 "    background-color: #2563eb;\n"
-"    bor"
-                        "der: 1px solid #2563eb;\n"
+"    border: 1px solid #2563eb;\n"
 "    image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iOCIgdmlld0JveD0iMCAwIDEwIDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEgNEwzLjUgNi41TDkgMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=);\n"
 "}\n"
 "QCheckBox::indicator:checked:hover {\n"
@@ -281,23 +263,23 @@ class Ui_LoginDialog(object):
 "    background-color: #fef2f2;\n"
 "    border: 1px solid #fecaca;\n"
 "    border-left: 4px solid #dc2626;\n"
-"    border-radius: 10px;\n"
+"    border-radius: 8px;\n"
 "}\n"
 "QLabel#labelErrorText {\n"
 "    color: #991b1b;\n"
-"    font-size: 12px;\n"
+"    font-size: 11px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "\n"
-"/* --------------------------- S\u00c9PARATEUR --------------------------- */\n"
+"/* --"
+                        "------------------------- S\u00c9PARATEUR --------------------------- */\n"
 "QFrame#frameDivider {\n"
 "    background-color: #eef2f7;\n"
 "    border: none;\n"
 "    max-height: 1px;\n"
 "}\n"
 "\n"
-""
-                        "/* ------------------------- FOOTER / LEGAL ------------------------- */\n"
+"/* ------------------------- FOOTER / LEGAL ------------------------- */\n"
 "QFrame#frameLegal {\n"
 "    background-color: #f8fafc;\n"
 "    border: none;\n"
@@ -305,7 +287,7 @@ class Ui_LoginDialog(object):
 "}\n"
 "QLabel#labelLegalText {\n"
 "    color: #94a3b8;\n"
-"    font-size: 11px;\n"
+"    font-size: 10px;\n"
 "    font-weight: 500;\n"
 "}\n"
 "QLabel#labelLegalIcon {\n"
@@ -319,17 +301,22 @@ class Ui_LoginDialog(object):
         self.horizontalLayout_root.setContentsMargins(0, 0, 0, 0)
         self.frameSidebar = QFrame(LoginDialog)
         self.frameSidebar.setObjectName(u"frameSidebar")
-        self.frameSidebar.setMinimumSize(QSize(440, 0))
+        self.frameSidebar.setMinimumSize(QSize(240, 0))
+        self.frameSidebar.setMaximumSize(QSize(300, 16777215))
         self.frameSidebar.setFrameShape(QFrame.Shape.NoFrame)
         self.verticalLayout_sidebar = QVBoxLayout(self.frameSidebar)
-        self.verticalLayout_sidebar.setSpacing(22)
+        self.verticalLayout_sidebar.setSpacing(14)
         self.verticalLayout_sidebar.setObjectName(u"verticalLayout_sidebar")
-        self.verticalLayout_sidebar.setContentsMargins(48, 64, 44, 40)
+        self.verticalLayout_sidebar.setContentsMargins(20, 24, 20, 16)
         self.labelIconContainer = QLabel(self.frameSidebar)
         self.labelIconContainer.setObjectName(u"labelIconContainer")
-        self.labelIconContainer.setMinimumSize(QSize(72, 72))
-        self.labelIconContainer.setMaximumSize(QSize(72, 72))
-        self.labelIconContainer.setPixmap(QPixmap(u":/Icon/Icons/pill_white.svg"))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.labelIconContainer.sizePolicy().hasHeightForWidth())
+        self.labelIconContainer.setSizePolicy(sizePolicy)
+        self.labelIconContainer.setMaximumSize(QSize(50, 50))
+        self.labelIconContainer.setPixmap(QPixmap(u":/Icon/Icons/Novapharma.ico"))
         self.labelIconContainer.setScaledContents(True)
         self.labelIconContainer.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
@@ -346,7 +333,7 @@ class Ui_LoginDialog(object):
 
         self.verticalLayout_sidebar.addWidget(self.labelDesc)
 
-        self.spacer_after_desc = QSpacerItem(20, 8, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.spacer_after_desc = QSpacerItem(0, 4, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.verticalLayout_sidebar.addItem(self.spacer_after_desc)
 
@@ -354,13 +341,13 @@ class Ui_LoginDialog(object):
         self.frameFeatureRow1.setObjectName(u"frameFeatureRow1")
         self.frameFeatureRow1.setFrameShape(QFrame.Shape.NoFrame)
         self.feature1_layout = QHBoxLayout(self.frameFeatureRow1)
-        self.feature1_layout.setSpacing(12)
+        self.feature1_layout.setSpacing(10)
         self.feature1_layout.setObjectName(u"feature1_layout")
         self.feature1_layout.setContentsMargins(0, 0, 0, 0)
         self.labelFeatureIcon1 = QLabel(self.frameFeatureRow1)
         self.labelFeatureIcon1.setObjectName(u"labelFeatureIcon1")
-        self.labelFeatureIcon1.setMinimumSize(QSize(32, 32))
-        self.labelFeatureIcon1.setMaximumSize(QSize(32, 32))
+        sizePolicy.setHeightForWidth(self.labelFeatureIcon1.sizePolicy().hasHeightForWidth())
+        self.labelFeatureIcon1.setSizePolicy(sizePolicy)
         self.labelFeatureIcon1.setPixmap(QPixmap(u":/Icon/Icons/package_white.svg"))
         self.labelFeatureIcon1.setScaledContents(True)
         self.labelFeatureIcon1.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -370,6 +357,7 @@ class Ui_LoginDialog(object):
         self.labelFeatureText1 = QLabel(self.frameFeatureRow1)
         self.labelFeatureText1.setObjectName(u"labelFeatureText1")
         self.labelFeatureText1.setStyleSheet(u"color : white;")
+        self.labelFeatureText1.setWordWrap(True)
 
         self.feature1_layout.addWidget(self.labelFeatureText1)
 
@@ -384,13 +372,13 @@ class Ui_LoginDialog(object):
         self.frameFeatureRow2.setObjectName(u"frameFeatureRow2")
         self.frameFeatureRow2.setFrameShape(QFrame.Shape.NoFrame)
         self.feature2_layout = QHBoxLayout(self.frameFeatureRow2)
-        self.feature2_layout.setSpacing(12)
+        self.feature2_layout.setSpacing(10)
         self.feature2_layout.setObjectName(u"feature2_layout")
         self.feature2_layout.setContentsMargins(0, 0, 0, 0)
         self.labelFeatureIcon2 = QLabel(self.frameFeatureRow2)
         self.labelFeatureIcon2.setObjectName(u"labelFeatureIcon2")
-        self.labelFeatureIcon2.setMinimumSize(QSize(32, 32))
-        self.labelFeatureIcon2.setMaximumSize(QSize(32, 32))
+        sizePolicy.setHeightForWidth(self.labelFeatureIcon2.sizePolicy().hasHeightForWidth())
+        self.labelFeatureIcon2.setSizePolicy(sizePolicy)
         self.labelFeatureIcon2.setPixmap(QPixmap(u":/Icon/Icons/archive_white.svg"))
         self.labelFeatureIcon2.setScaledContents(True)
         self.labelFeatureIcon2.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -400,6 +388,7 @@ class Ui_LoginDialog(object):
         self.labelFeatureText2 = QLabel(self.frameFeatureRow2)
         self.labelFeatureText2.setObjectName(u"labelFeatureText2")
         self.labelFeatureText2.setStyleSheet(u"color : white;")
+        self.labelFeatureText2.setWordWrap(True)
 
         self.feature2_layout.addWidget(self.labelFeatureText2)
 
@@ -414,13 +403,13 @@ class Ui_LoginDialog(object):
         self.frameFeatureRow3.setObjectName(u"frameFeatureRow3")
         self.frameFeatureRow3.setFrameShape(QFrame.Shape.NoFrame)
         self.feature3_layout = QHBoxLayout(self.frameFeatureRow3)
-        self.feature3_layout.setSpacing(12)
+        self.feature3_layout.setSpacing(10)
         self.feature3_layout.setObjectName(u"feature3_layout")
         self.feature3_layout.setContentsMargins(0, 0, 0, 0)
         self.labelFeatureIcon3 = QLabel(self.frameFeatureRow3)
         self.labelFeatureIcon3.setObjectName(u"labelFeatureIcon3")
-        self.labelFeatureIcon3.setMinimumSize(QSize(32, 32))
-        self.labelFeatureIcon3.setMaximumSize(QSize(32, 32))
+        sizePolicy.setHeightForWidth(self.labelFeatureIcon3.sizePolicy().hasHeightForWidth())
+        self.labelFeatureIcon3.setSizePolicy(sizePolicy)
         self.labelFeatureIcon3.setPixmap(QPixmap(u":/Icon/Icons/shield-check_white.svg"))
         self.labelFeatureIcon3.setScaledContents(True)
         self.labelFeatureIcon3.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -430,6 +419,7 @@ class Ui_LoginDialog(object):
         self.labelFeatureText3 = QLabel(self.frameFeatureRow3)
         self.labelFeatureText3.setObjectName(u"labelFeatureText3")
         self.labelFeatureText3.setStyleSheet(u"color : white;")
+        self.labelFeatureText3.setWordWrap(True)
 
         self.feature3_layout.addWidget(self.labelFeatureText3)
 
@@ -440,20 +430,20 @@ class Ui_LoginDialog(object):
 
         self.verticalLayout_sidebar.addWidget(self.frameFeatureRow3)
 
-        self.verticalSpacer_sidebar = QSpacerItem(20, 40, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.verticalSpacer_sidebar = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.verticalLayout_sidebar.addItem(self.verticalSpacer_sidebar)
 
         self.frameBadgeInfo = QFrame(self.frameSidebar)
         self.frameBadgeInfo.setObjectName(u"frameBadgeInfo")
         self.badge_layout = QHBoxLayout(self.frameBadgeInfo)
-        self.badge_layout.setSpacing(12)
+        self.badge_layout.setSpacing(10)
         self.badge_layout.setObjectName(u"badge_layout")
-        self.badge_layout.setContentsMargins(16, 14, 16, 14)
+        self.badge_layout.setContentsMargins(10, 8, 10, 8)
         self.labelBadgeIcon = QLabel(self.frameBadgeInfo)
         self.labelBadgeIcon.setObjectName(u"labelBadgeIcon")
-        self.labelBadgeIcon.setMinimumSize(QSize(32, 32))
-        self.labelBadgeIcon.setMaximumSize(QSize(32, 32))
+        sizePolicy.setHeightForWidth(self.labelBadgeIcon.sizePolicy().hasHeightForWidth())
+        self.labelBadgeIcon.setSizePolicy(sizePolicy)
         self.labelBadgeIcon.setPixmap(QPixmap(u":/Icon/Icons/zap_white.svg"))
         self.labelBadgeIcon.setScaledContents(True)
         self.labelBadgeIcon.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -488,14 +478,14 @@ class Ui_LoginDialog(object):
         self.verticalLayout_mainForm = QVBoxLayout(self.frameFormContainer)
         self.verticalLayout_mainForm.setSpacing(0)
         self.verticalLayout_mainForm.setObjectName(u"verticalLayout_mainForm")
-        self.verticalLayout_mainForm.setContentsMargins(40, 40, 40, 0)
+        self.verticalLayout_mainForm.setContentsMargins(16, 16, 16, 0)
         self.frameFormFields = QFrame(self.frameFormContainer)
         self.frameFormFields.setObjectName(u"frameFormFields")
         self.frameFormFields.setFrameShape(QFrame.Shape.NoFrame)
         self.verticalLayout_innerForm = QVBoxLayout(self.frameFormFields)
-        self.verticalLayout_innerForm.setSpacing(16)
+        self.verticalLayout_innerForm.setSpacing(12)
         self.verticalLayout_innerForm.setObjectName(u"verticalLayout_innerForm")
-        self.verticalLayout_innerForm.setContentsMargins(56, 44, 56, 36)
+        self.verticalLayout_innerForm.setContentsMargins(24, 22, 24, 18)
         self.labelHeader = QLabel(self.frameFormFields)
         self.labelHeader.setObjectName(u"labelHeader")
 
@@ -506,12 +496,12 @@ class Ui_LoginDialog(object):
 
         self.verticalLayout_innerForm.addWidget(self.labelSubheader)
 
-        self.spacer_header = QSpacerItem(20, 8, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.spacer_header = QSpacerItem(0, 4, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.verticalLayout_innerForm.addItem(self.spacer_header)
 
         self.layoutUserField = QVBoxLayout()
-        self.layoutUserField.setSpacing(8)
+        self.layoutUserField.setSpacing(6)
         self.layoutUserField.setObjectName(u"layoutUserField")
         self.labelUser = QLabel(self.frameFormFields)
         self.labelUser.setObjectName(u"labelUser")
@@ -520,16 +510,16 @@ class Ui_LoginDialog(object):
 
         self.frameUsernameField = QFrame(self.frameFormFields)
         self.frameUsernameField.setObjectName(u"frameUsernameField")
-        self.frameUsernameField.setMinimumSize(QSize(0, 50))
-        self.frameUsernameField.setMaximumSize(QSize(16777215, 50))
+        self.frameUsernameField.setMinimumSize(QSize(0, 32))
+        self.frameUsernameField.setBaseSize(QSize(0, 0))
         self.username_field_layout = QHBoxLayout(self.frameUsernameField)
-        self.username_field_layout.setSpacing(10)
+        self.username_field_layout.setSpacing(8)
         self.username_field_layout.setObjectName(u"username_field_layout")
-        self.username_field_layout.setContentsMargins(14, 0, 14, 0)
+        self.username_field_layout.setContentsMargins(10, 0, 10, 0)
         self.icon_username = QLabel(self.frameUsernameField)
         self.icon_username.setObjectName(u"icon_username")
-        self.icon_username.setMinimumSize(QSize(18, 18))
-        self.icon_username.setMaximumSize(QSize(18, 18))
+        sizePolicy.setHeightForWidth(self.icon_username.sizePolicy().hasHeightForWidth())
+        self.icon_username.setSizePolicy(sizePolicy)
         self.icon_username.setPixmap(QPixmap(u":/Icon/Icons/mail.svg"))
         self.icon_username.setScaledContents(True)
 
@@ -537,7 +527,6 @@ class Ui_LoginDialog(object):
 
         self.lineEdit_username = QLineEdit(self.frameUsernameField)
         self.lineEdit_username.setObjectName(u"lineEdit_username")
-        self.lineEdit_username.setMinimumSize(QSize(0, 48))
 
         self.username_field_layout.addWidget(self.lineEdit_username)
 
@@ -548,7 +537,7 @@ class Ui_LoginDialog(object):
         self.verticalLayout_innerForm.addLayout(self.layoutUserField)
 
         self.layoutPassField = QVBoxLayout()
-        self.layoutPassField.setSpacing(8)
+        self.layoutPassField.setSpacing(6)
         self.layoutPassField.setObjectName(u"layoutPassField")
         self.horizontalLayout_passHeader = QHBoxLayout()
         self.horizontalLayout_passHeader.setSpacing(8)
@@ -573,16 +562,14 @@ class Ui_LoginDialog(object):
 
         self.framePasswordField = QFrame(self.frameFormFields)
         self.framePasswordField.setObjectName(u"framePasswordField")
-        self.framePasswordField.setMinimumSize(QSize(0, 50))
-        self.framePasswordField.setMaximumSize(QSize(16777215, 50))
         self.password_field_layout = QHBoxLayout(self.framePasswordField)
-        self.password_field_layout.setSpacing(10)
+        self.password_field_layout.setSpacing(8)
         self.password_field_layout.setObjectName(u"password_field_layout")
-        self.password_field_layout.setContentsMargins(14, 0, 8, 0)
+        self.password_field_layout.setContentsMargins(10, 0, 6, 0)
         self.icon_password = QLabel(self.framePasswordField)
         self.icon_password.setObjectName(u"icon_password")
-        self.icon_password.setMinimumSize(QSize(18, 18))
-        self.icon_password.setMaximumSize(QSize(18, 18))
+        sizePolicy.setHeightForWidth(self.icon_password.sizePolicy().hasHeightForWidth())
+        self.icon_password.setSizePolicy(sizePolicy)
         self.icon_password.setPixmap(QPixmap(u":/Icon/Icons/lock.svg"))
         self.icon_password.setScaledContents(True)
 
@@ -590,20 +577,21 @@ class Ui_LoginDialog(object):
 
         self.lineEdit_password = QLineEdit(self.framePasswordField)
         self.lineEdit_password.setObjectName(u"lineEdit_password")
-        self.lineEdit_password.setMinimumSize(QSize(0, 48))
+        self.lineEdit_password.setMinimumSize(QSize(0, 32))
+        self.lineEdit_password.setBaseSize(QSize(0, 0))
         self.lineEdit_password.setEchoMode(QLineEdit.EchoMode.Password)
 
         self.password_field_layout.addWidget(self.lineEdit_password)
 
         self.btn_toggle_pwd = QToolButton(self.framePasswordField)
         self.btn_toggle_pwd.setObjectName(u"btn_toggle_pwd")
-        self.btn_toggle_pwd.setMinimumSize(QSize(32, 32))
-        self.btn_toggle_pwd.setMaximumSize(QSize(32, 32))
+        sizePolicy.setHeightForWidth(self.btn_toggle_pwd.sizePolicy().hasHeightForWidth())
+        self.btn_toggle_pwd.setSizePolicy(sizePolicy)
         self.btn_toggle_pwd.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/eye.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_toggle_pwd.setIcon(icon)
-        self.btn_toggle_pwd.setIconSize(QSize(18, 18))
+        self.btn_toggle_pwd.setIconSize(QSize(14, 14))
 
         self.password_field_layout.addWidget(self.btn_toggle_pwd)
 
@@ -633,13 +621,13 @@ class Ui_LoginDialog(object):
         self.frameError.setObjectName(u"frameError")
         self.frameError.setVisible(False)
         self.error_layout = QHBoxLayout(self.frameError)
-        self.error_layout.setSpacing(10)
+        self.error_layout.setSpacing(8)
         self.error_layout.setObjectName(u"error_layout")
-        self.error_layout.setContentsMargins(12, 10, 12, 10)
+        self.error_layout.setContentsMargins(10, 8, 10, 8)
         self.iconError = QLabel(self.frameError)
         self.iconError.setObjectName(u"iconError")
-        self.iconError.setMinimumSize(QSize(18, 18))
-        self.iconError.setMaximumSize(QSize(18, 18))
+        sizePolicy.setHeightForWidth(self.iconError.sizePolicy().hasHeightForWidth())
+        self.iconError.setSizePolicy(sizePolicy)
         self.iconError.setPixmap(QPixmap(u":/Icon/Icons/alert-circle.svg"))
         self.iconError.setScaledContents(True)
 
@@ -654,25 +642,22 @@ class Ui_LoginDialog(object):
 
         self.verticalLayout_innerForm.addWidget(self.frameError)
 
-        self.spacer_before_button = QSpacerItem(20, 4, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.spacer_before_button = QSpacerItem(0, 2, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
 
         self.verticalLayout_innerForm.addItem(self.spacer_before_button)
 
         self.pushButton_login = QPushButton(self.frameFormFields)
         self.pushButton_login.setObjectName(u"pushButton_login")
-        self.pushButton_login.setMinimumSize(QSize(0, 52))
         self.pushButton_login.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/log-in_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.pushButton_login.setIcon(icon1)
-        self.pushButton_login.setIconSize(QSize(18, 18))
+        self.pushButton_login.setIconSize(QSize(16, 16))
 
         self.verticalLayout_innerForm.addWidget(self.pushButton_login)
 
         self.frameDivider = QFrame(self.frameFormFields)
         self.frameDivider.setObjectName(u"frameDivider")
-        self.frameDivider.setMinimumSize(QSize(0, 1))
-        self.frameDivider.setMaximumSize(QSize(16777215, 1))
         self.frameDivider.setFrameShape(QFrame.Shape.NoFrame)
 
         self.verticalLayout_innerForm.addWidget(self.frameDivider)
@@ -684,7 +669,7 @@ class Ui_LoginDialog(object):
 
         self.verticalLayout_innerForm.addWidget(self.labelHelp)
 
-        self.verticalSpacer_formBottom = QSpacerItem(20, 20, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+        self.verticalSpacer_formBottom = QSpacerItem(0, 0, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
 
         self.verticalLayout_innerForm.addItem(self.verticalSpacer_formBottom)
 
@@ -693,16 +678,15 @@ class Ui_LoginDialog(object):
 
         self.frameLegal = QFrame(self.frameFormContainer)
         self.frameLegal.setObjectName(u"frameLegal")
-        self.frameLegal.setMinimumSize(QSize(0, 72))
         self.frameLegal.setFrameShape(QFrame.Shape.NoFrame)
         self.horizontalLayout_legal = QHBoxLayout(self.frameLegal)
-        self.horizontalLayout_legal.setSpacing(12)
+        self.horizontalLayout_legal.setSpacing(10)
         self.horizontalLayout_legal.setObjectName(u"horizontalLayout_legal")
-        self.horizontalLayout_legal.setContentsMargins(40, 14, 40, 14)
+        self.horizontalLayout_legal.setContentsMargins(20, 10, 20, 10)
         self.labelLegalIcon = QLabel(self.frameLegal)
         self.labelLegalIcon.setObjectName(u"labelLegalIcon")
-        self.labelLegalIcon.setMinimumSize(QSize(16, 16))
-        self.labelLegalIcon.setMaximumSize(QSize(16, 16))
+        sizePolicy.setHeightForWidth(self.labelLegalIcon.sizePolicy().hasHeightForWidth())
+        self.labelLegalIcon.setSizePolicy(sizePolicy)
         self.labelLegalIcon.setPixmap(QPixmap(u":/Icon/Icons/shield.svg"))
         self.labelLegalIcon.setScaledContents(True)
 

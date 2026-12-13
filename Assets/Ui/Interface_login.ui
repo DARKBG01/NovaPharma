@@ -6,40 +6,22 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1080</width>
-    <height>740</height>
+    <width>717</width>
+    <height>496</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>1000</width>
-    <height>680</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Nova Pharma — Portail de Connexion</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">/* ==================================================================
-   NOVA PHARMA — LOGIN DESIGN SYSTEM v3
-   ------------------------------------------------------------------
-   Palette
-     Fond droit      : #f4f6fb
-     Carte formulaire: #ffffff / bordure #e6ebf2 / rayon 20px
-     Sidebar         : #0b1220 -&gt; #16233d (navy profond)
-     Primaire        : #2563eb (hover #1d4ed8, pressed #1e40af)
-     Texte           : #0f172a / #475569 / #94a3b8
-     Succès          : #16a34a / fond #f0fdf4 / bord #bbf7d0
-   ================================================================== */
-
-QDialog {
+   <string notr="true">QDialog {
     background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0.4, y2:1,
                                       stop:0 #f6f8fc, stop:1 #eef2f7);
 }
 
 QWidget {
     font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Roboto&quot;, &quot;Helvetica Neue&quot;, sans-serif;
-    font-size: 14px;
+    font-size: 12px;
     color: #0f172a;
     outline: none;
     selection-background-color: #bfdbfe;
@@ -53,8 +35,8 @@ QToolTip {
     color: #f8fafc;
     border: 1px solid #334155;
     border-radius: 6px;
-    padding: 6px 10px;
-    font-size: 12px;
+    padding: 4px 8px;
+    font-size: 11px;
 }
 
 /* --------------------------- SIDEBAR --------------------------- */
@@ -65,30 +47,28 @@ QFrame#frameSidebar {
 }
 QFrame#frameSidebar QLabel { background-color: transparent; }
 
-/* Pastille icône principale (verre dépoli) */
 QLabel#labelIconContainer {
     background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1,
                                       stop:0 rgba(59, 130, 246, 90),
                                       stop:1 rgba(37, 99, 235, 55));
     border: 1px solid rgba(255, 255, 255, 45);
-    border-radius: 20px;
-    padding: 15px;
+    border-radius: 14px;
+    padding: 10px;
 }
 
 QLabel#labelTitle {
     color: #ffffff;
-    font-size: 34px;
+    font-size: 26px;
     font-weight: 800;
-    letter-spacing: -0.6px;
+    letter-spacing: -0.4px;
 }
 
 QLabel#labelDesc {
     color: #bfdbfe;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
 }
 
-/* Liste de features sidebar */
 QFrame#frameFeatureRow {
     background-color: transparent;
     border: none;
@@ -96,69 +76,67 @@ QFrame#frameFeatureRow {
 QLabel#labelFeatureIcon {
     background-color: rgba(59, 130, 246, 40);
     border: 1px solid rgba(255, 255, 255, 30);
-    border-radius: 10px;
-    padding: 6px;
+    border-radius: 8px;
+    padding: 4px;
 }
 QLabel#labelFeatureText {
     color: #e0e7ff;
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 500;
 }
 
-/* Badge d'information (carte verre) */
 QFrame#frameBadgeInfo {
     background-color: rgba(255, 255, 255, 16);
     border: 1px solid rgba(255, 255, 255, 30);
-    border-radius: 16px;
+    border-radius: 12px;
 }
 QLabel#labelBadgeIcon {
     background-color: rgba(59, 130, 246, 60);
     border: 1px solid rgba(255, 255, 255, 40);
-    border-radius: 8px;
-    padding: 5px;
+    border-radius: 6px;
+    padding: 4px;
 }
 QLabel#labelBadgeTitle {
     color: #ffffff;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
 }
 QLabel#labelBadgeText {
     color: #93c5fd;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
 }
 
 QLabel#labelVersion {
     color: rgba(255, 255, 255, 110);
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 500;
 }
 
 /* ---------------------- COLONNE FORMULAIRE ---------------------- */
 QFrame#frameFormContainer { background-color: transparent; border: none; }
 
-/* Carte principale */
 QFrame#frameFormFields {
     background-color: #ffffff;
     border: 1px solid #e6ebf2;
-    border-radius: 20px;
+    border-radius: 14px;
 }
 
 QLabel#labelHeader {
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 800;
     color: #0f172a;
-    letter-spacing: -0.4px;
+    letter-spacing: -0.3px;
 }
 
 QLabel#labelSubheader {
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 500;
     color: #64748b;
 }
 
 QLabel#labelUser, QLabel#labelPassword {
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
     color: #64748b;
     letter-spacing: 0.8px;
@@ -166,18 +144,18 @@ QLabel#labelUser, QLabel#labelPassword {
 
 QLabel#labelForgot {
     color: #2563eb;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
 }
 QLabel#labelForgot:hover { color: #1d4ed8; }
 
-QLabel#labelHelp { color: #64748b; font-size: 13px; }
+QLabel#labelHelp { color: #64748b; font-size: 11px; }
 
 /* ------------------------- CHAMPS DE SAISIE ------------------------- */
 QFrame#frameUsernameField, QFrame#framePasswordField {
     background-color: #ffffff;
     border: 1px solid #dbe3ec;
-    border-radius: 12px;
+    border-radius: 8px;
 }
 QFrame#frameUsernameField:hover, QFrame#framePasswordField:hover {
     border: 1px solid #b9c6d8;
@@ -192,7 +170,7 @@ QLineEdit#lineEdit_username, QLineEdit#lineEdit_password {
     background-color: transparent;
     border: none;
     padding: 0;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
     color: #0f172a;
     selection-background-color: #bfdbfe;
@@ -202,8 +180,8 @@ QLineEdit#lineEdit_username, QLineEdit#lineEdit_password {
 QToolButton#btn_toggle_pwd {
     background-color: transparent;
     border: none;
-    border-radius: 8px;
-    padding: 6px;
+    border-radius: 6px;
+    padding: 4px;
 }
 QToolButton#btn_toggle_pwd:hover {
     background-color: #eff6ff;
@@ -215,9 +193,9 @@ QPushButton#pushButton_login {
                                       stop:0 #3b82f6, stop:1 #2563eb);
     color: #ffffff;
     border: 1px solid #1d4ed8;
-    border-radius: 12px;
-    padding: 14px;
-    font-size: 15px;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.2px;
 }
@@ -238,16 +216,16 @@ QPushButton#pushButton_login:disabled {
 
 /* ---------------------------- CHECKBOX ---------------------------- */
 QCheckBox {
-    spacing: 10px;
-    font-size: 13px;
+    spacing: 8px;
+    font-size: 12px;
     font-weight: 500;
     color: #475569;
     background-color: transparent;
 }
 QCheckBox::indicator {
-    width: 20px;
-    height: 20px;
-    border-radius: 6px;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
     border: 1px solid #cbd5e1;
     background-color: #ffffff;
 }
@@ -267,11 +245,11 @@ QFrame#frameError {
     background-color: #fef2f2;
     border: 1px solid #fecaca;
     border-left: 4px solid #dc2626;
-    border-radius: 10px;
+    border-radius: 8px;
 }
 QLabel#labelErrorText {
     color: #991b1b;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
 }
 
@@ -290,7 +268,7 @@ QFrame#frameLegal {
 }
 QLabel#labelLegalText {
     color: #94a3b8;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 500;
 }
 QLabel#labelLegalIcon {
@@ -319,8 +297,14 @@ QLabel#labelLegalIcon {
     <widget class="QFrame" name="frameSidebar">
      <property name="minimumSize">
       <size>
-       <width>440</width>
+       <width>240</width>
        <height>0</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>300</width>
+       <height>16777215</height>
       </size>
      </property>
      <property name="frameShape">
@@ -328,39 +312,39 @@ QLabel#labelLegalIcon {
      </property>
      <layout class="QVBoxLayout" name="verticalLayout_sidebar">
       <property name="spacing">
-       <number>22</number>
+       <number>14</number>
       </property>
       <property name="leftMargin">
-       <number>48</number>
+       <number>20</number>
       </property>
       <property name="topMargin">
-       <number>64</number>
+       <number>24</number>
       </property>
       <property name="rightMargin">
-       <number>44</number>
+       <number>20</number>
       </property>
       <property name="bottomMargin">
-       <number>40</number>
+       <number>16</number>
       </property>
       <item>
        <widget class="QLabel" name="labelIconContainer">
-        <property name="minimumSize">
-         <size>
-          <width>72</width>
-          <height>72</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="maximumSize">
          <size>
-          <width>72</width>
-          <height>72</height>
+          <width>50</width>
+          <height>50</height>
          </size>
         </property>
         <property name="text">
          <string/>
         </property>
         <property name="pixmap">
-         <pixmap resource="../Icon.qrc">:/Icon/Icons/pill_white.svg</pixmap>
+         <pixmap resource="../Icon.qrc">:/Icon/Icons/Novapharma.ico</pixmap>
         </property>
         <property name="scaledContents">
          <bool>true</bool>
@@ -397,8 +381,8 @@ QLabel#labelLegalIcon {
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>20</width>
-          <height>8</height>
+          <width>0</width>
+          <height>4</height>
          </size>
         </property>
        </spacer>
@@ -410,7 +394,7 @@ QLabel#labelLegalIcon {
         </property>
         <layout class="QHBoxLayout" name="feature1_layout">
          <property name="spacing">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
           <number>0</number>
@@ -426,17 +410,11 @@ QLabel#labelLegalIcon {
          </property>
          <item>
           <widget class="QLabel" name="labelFeatureIcon1">
-           <property name="minimumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/package_white.svg</pixmap>
@@ -456,6 +434,9 @@ QLabel#labelLegalIcon {
            </property>
            <property name="text">
             <string>Gestion des stocks en temps réel</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -482,7 +463,7 @@ QLabel#labelLegalIcon {
         </property>
         <layout class="QHBoxLayout" name="feature2_layout">
          <property name="spacing">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
           <number>0</number>
@@ -498,17 +479,11 @@ QLabel#labelLegalIcon {
          </property>
          <item>
           <widget class="QLabel" name="labelFeatureIcon2">
-           <property name="minimumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/archive_white.svg</pixmap>
@@ -528,6 +503,9 @@ QLabel#labelLegalIcon {
            </property>
            <property name="text">
             <string>Traçabilité complète des lots</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -554,7 +532,7 @@ QLabel#labelLegalIcon {
         </property>
         <layout class="QHBoxLayout" name="feature3_layout">
          <property name="spacing">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
           <number>0</number>
@@ -570,17 +548,11 @@ QLabel#labelLegalIcon {
          </property>
          <item>
           <widget class="QLabel" name="labelFeatureIcon3">
-           <property name="minimumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/shield-check_white.svg</pixmap>
@@ -600,6 +572,9 @@ QLabel#labelLegalIcon {
            </property>
            <property name="text">
             <string>Protection des données</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
            </property>
           </widget>
          </item>
@@ -626,8 +601,8 @@ QLabel#labelLegalIcon {
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>20</width>
-          <height>40</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
@@ -636,33 +611,27 @@ QLabel#labelLegalIcon {
        <widget class="QFrame" name="frameBadgeInfo">
         <layout class="QHBoxLayout" name="badge_layout">
          <property name="spacing">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>16</number>
+          <number>10</number>
          </property>
          <property name="topMargin">
-          <number>14</number>
+          <number>8</number>
          </property>
          <property name="rightMargin">
-          <number>16</number>
+          <number>10</number>
          </property>
          <property name="bottomMargin">
-          <number>14</number>
+          <number>8</number>
          </property>
          <item>
           <widget class="QLabel" name="labelBadgeIcon">
-           <property name="minimumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>32</width>
-             <height>32</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/zap_white.svg</pixmap>
@@ -712,13 +681,13 @@ QLabel#labelLegalIcon {
        <number>0</number>
       </property>
       <property name="leftMargin">
-       <number>40</number>
+       <number>16</number>
       </property>
       <property name="topMargin">
-       <number>40</number>
+       <number>16</number>
       </property>
       <property name="rightMargin">
-       <number>40</number>
+       <number>16</number>
       </property>
       <property name="bottomMargin">
        <number>0</number>
@@ -730,19 +699,19 @@ QLabel#labelLegalIcon {
         </property>
         <layout class="QVBoxLayout" name="verticalLayout_innerForm">
          <property name="spacing">
-          <number>16</number>
+          <number>12</number>
          </property>
          <property name="leftMargin">
-          <number>56</number>
+          <number>24</number>
          </property>
          <property name="topMargin">
-          <number>44</number>
+          <number>22</number>
          </property>
          <property name="rightMargin">
-          <number>56</number>
+          <number>24</number>
          </property>
          <property name="bottomMargin">
-          <number>36</number>
+          <number>18</number>
          </property>
          <item>
           <widget class="QLabel" name="labelHeader">
@@ -768,8 +737,8 @@ QLabel#labelLegalIcon {
            </property>
            <property name="sizeHint" stdset="0">
             <size>
-             <width>20</width>
-             <height>8</height>
+             <width>0</width>
+             <height>4</height>
             </size>
            </property>
           </spacer>
@@ -777,7 +746,7 @@ QLabel#labelLegalIcon {
          <item>
           <layout class="QVBoxLayout" name="layoutUserField">
            <property name="spacing">
-            <number>8</number>
+            <number>6</number>
            </property>
            <item>
             <widget class="QLabel" name="labelUser">
@@ -791,44 +760,38 @@ QLabel#labelLegalIcon {
              <property name="minimumSize">
               <size>
                <width>0</width>
-               <height>50</height>
+               <height>32</height>
               </size>
              </property>
-             <property name="maximumSize">
+             <property name="baseSize">
               <size>
-               <width>16777215</width>
-               <height>50</height>
+               <width>0</width>
+               <height>0</height>
               </size>
              </property>
              <layout class="QHBoxLayout" name="username_field_layout">
               <property name="spacing">
-               <number>10</number>
+               <number>8</number>
               </property>
               <property name="leftMargin">
-               <number>14</number>
+               <number>10</number>
               </property>
               <property name="topMargin">
                <number>0</number>
               </property>
               <property name="rightMargin">
-               <number>14</number>
+               <number>10</number>
               </property>
               <property name="bottomMargin">
                <number>0</number>
               </property>
               <item>
                <widget class="QLabel" name="icon_username">
-                <property name="minimumSize">
-                 <size>
-                  <width>18</width>
-                  <height>18</height>
-                 </size>
-                </property>
-                <property name="maximumSize">
-                 <size>
-                  <width>18</width>
-                  <height>18</height>
-                 </size>
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
                 </property>
                 <property name="pixmap">
                  <pixmap resource="../Icon.qrc">:/Icon/Icons/mail.svg</pixmap>
@@ -840,12 +803,6 @@ QLabel#labelLegalIcon {
               </item>
               <item>
                <widget class="QLineEdit" name="lineEdit_username">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>48</height>
-                 </size>
-                </property>
                 <property name="placeholderText">
                  <string>exemple@gmail.com</string>
                 </property>
@@ -859,7 +816,7 @@ QLabel#labelLegalIcon {
          <item>
           <layout class="QVBoxLayout" name="layoutPassField">
            <property name="spacing">
-            <number>8</number>
+            <number>6</number>
            </property>
            <item>
             <layout class="QHBoxLayout" name="horizontalLayout_passHeader">
@@ -900,47 +857,29 @@ QLabel#labelLegalIcon {
            </item>
            <item>
             <widget class="QFrame" name="framePasswordField">
-             <property name="minimumSize">
-              <size>
-               <width>0</width>
-               <height>50</height>
-              </size>
-             </property>
-             <property name="maximumSize">
-              <size>
-               <width>16777215</width>
-               <height>50</height>
-              </size>
-             </property>
              <layout class="QHBoxLayout" name="password_field_layout">
               <property name="spacing">
-               <number>10</number>
+               <number>8</number>
               </property>
               <property name="leftMargin">
-               <number>14</number>
+               <number>10</number>
               </property>
               <property name="topMargin">
                <number>0</number>
               </property>
               <property name="rightMargin">
-               <number>8</number>
+               <number>6</number>
               </property>
               <property name="bottomMargin">
                <number>0</number>
               </property>
               <item>
                <widget class="QLabel" name="icon_password">
-                <property name="minimumSize">
-                 <size>
-                  <width>18</width>
-                  <height>18</height>
-                 </size>
-                </property>
-                <property name="maximumSize">
-                 <size>
-                  <width>18</width>
-                  <height>18</height>
-                 </size>
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
                 </property>
                 <property name="pixmap">
                  <pixmap resource="../Icon.qrc">:/Icon/Icons/lock.svg</pixmap>
@@ -955,7 +894,13 @@ QLabel#labelLegalIcon {
                 <property name="minimumSize">
                  <size>
                   <width>0</width>
-                  <height>48</height>
+                  <height>32</height>
+                 </size>
+                </property>
+                <property name="baseSize">
+                 <size>
+                  <width>0</width>
+                  <height>0</height>
                  </size>
                 </property>
                 <property name="echoMode">
@@ -968,17 +913,11 @@ QLabel#labelLegalIcon {
               </item>
               <item>
                <widget class="QToolButton" name="btn_toggle_pwd">
-                <property name="minimumSize">
-                 <size>
-                  <width>32</width>
-                  <height>32</height>
-                 </size>
-                </property>
-                <property name="maximumSize">
-                 <size>
-                  <width>32</width>
-                  <height>32</height>
-                 </size>
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
                 </property>
                 <property name="cursor">
                  <cursorShape>PointingHandCursor</cursorShape>
@@ -992,8 +931,8 @@ QLabel#labelLegalIcon {
                 </property>
                 <property name="iconSize">
                  <size>
-                  <width>18</width>
-                  <height>18</height>
+                  <width>14</width>
+                  <height>14</height>
                  </size>
                 </property>
                </widget>
@@ -1040,33 +979,27 @@ QLabel#labelLegalIcon {
            </property>
            <layout class="QHBoxLayout" name="error_layout">
             <property name="spacing">
-             <number>10</number>
+             <number>8</number>
             </property>
             <property name="leftMargin">
-             <number>12</number>
+             <number>10</number>
             </property>
             <property name="topMargin">
-             <number>10</number>
+             <number>8</number>
             </property>
             <property name="rightMargin">
-             <number>12</number>
+             <number>10</number>
             </property>
             <property name="bottomMargin">
-             <number>10</number>
+             <number>8</number>
             </property>
             <item>
              <widget class="QLabel" name="iconError">
-              <property name="minimumSize">
-               <size>
-                <width>18</width>
-                <height>18</height>
-               </size>
-              </property>
-              <property name="maximumSize">
-               <size>
-                <width>18</width>
-                <height>18</height>
-               </size>
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
               </property>
               <property name="pixmap">
                <pixmap resource="../Icon.qrc">:/Icon/Icons/alert-circle.svg</pixmap>
@@ -1099,20 +1032,14 @@ QLabel#labelLegalIcon {
            </property>
            <property name="sizeHint" stdset="0">
             <size>
-             <width>20</width>
-             <height>4</height>
+             <width>0</width>
+             <height>2</height>
             </size>
            </property>
           </spacer>
          </item>
          <item>
           <widget class="QPushButton" name="pushButton_login">
-           <property name="minimumSize">
-            <size>
-             <width>0</width>
-             <height>52</height>
-            </size>
-           </property>
            <property name="cursor">
             <cursorShape>PointingHandCursor</cursorShape>
            </property>
@@ -1125,26 +1052,14 @@ QLabel#labelLegalIcon {
            </property>
            <property name="iconSize">
             <size>
-             <width>18</width>
-             <height>18</height>
+             <width>16</width>
+             <height>16</height>
             </size>
            </property>
           </widget>
          </item>
          <item>
           <widget class="QFrame" name="frameDivider">
-           <property name="minimumSize">
-            <size>
-             <width>0</width>
-             <height>1</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>16777215</width>
-             <height>1</height>
-            </size>
-           </property>
            <property name="frameShape">
             <enum>QFrame::Shape::NoFrame</enum>
            </property>
@@ -1170,8 +1085,8 @@ QLabel#labelLegalIcon {
            </property>
            <property name="sizeHint" stdset="0">
             <size>
-             <width>20</width>
-             <height>20</height>
+             <width>0</width>
+             <height>0</height>
             </size>
            </property>
           </spacer>
@@ -1181,44 +1096,32 @@ QLabel#labelLegalIcon {
       </item>
       <item>
        <widget class="QFrame" name="frameLegal">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>72</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
         <layout class="QHBoxLayout" name="horizontalLayout_legal">
          <property name="spacing">
-          <number>12</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>40</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>40</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>14</number>
+          <number>10</number>
          </property>
          <item>
           <widget class="QLabel" name="labelLegalIcon">
-           <property name="minimumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>16</width>
-             <height>16</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/shield.svg</pixmap>

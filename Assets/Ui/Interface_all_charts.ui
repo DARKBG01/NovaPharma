@@ -6,15 +6,9 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1300</width>
-    <height>850</height>
+    <width>312</width>
+    <height>198</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>950</width>
-    <height>600</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Tous les graphiques — Nova Pharma</string>
@@ -41,18 +35,6 @@ QDialog#Dialog QLabel { background: transparent; }</string>
    </property>
    <item>
     <widget class="QFrame" name="header">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>88</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>88</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#header {
     background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
@@ -63,30 +45,30 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      </property>
      <layout class="QHBoxLayout" name="headerLayout">
       <property name="spacing">
-       <number>16</number>
+       <number>12</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <widget class="QToolButton" name="lbl_header_icon">
-        <property name="minimumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>44</width>
-          <height>44</height>
-         </size>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
         </property>
         <property name="styleSheet">
-         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 12px; border: none; padding: 11px; }</string>
+         <string notr="true">QToolButton { background: rgba(255,255,255,0.15); border-radius: 10px; border: none; padding: 6px; }</string>
         </property>
         <property name="icon">
          <iconset resource="../Icon.qrc">
@@ -94,8 +76,8 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="iconSize">
          <size>
-          <width>22</width>
-          <height>22</height>
+          <width>18</width>
+          <height>18</height>
          </size>
         </property>
         <property name="autoRaise">
@@ -111,7 +93,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         <item>
          <widget class="QLabel" name="lbl_header_title">
           <property name="styleSheet">
-           <string notr="true">font-size: 18px; font-weight: 800; color: #ffffff; background: transparent;</string>
+           <string notr="true">font-size: 16px; font-weight: 800; color: #ffffff; background: transparent;</string>
           </property>
           <property name="text">
            <string>Tous les graphiques</string>
@@ -137,8 +119,8 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
@@ -163,8 +145,8 @@ QScrollArea &gt; QWidget &gt; QWidget { background: #f0f4f8; }</string>
        <rect>
         <x>0</x>
         <y>0</y>
-        <width>1300</width>
-        <height>690</height>
+        <width>312</width>
+        <height>92</height>
        </rect>
       </property>
       <property name="styleSheet">
@@ -172,19 +154,19 @@ QScrollArea &gt; QWidget &gt; QWidget { background: #f0f4f8; }</string>
       </property>
       <layout class="QVBoxLayout" name="charts_layout">
        <property name="spacing">
-        <number>16</number>
+        <number>10</number>
        </property>
        <property name="leftMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="topMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="rightMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
        <property name="bottomMargin">
-        <number>20</number>
+        <number>14</number>
        </property>
       </layout>
      </widget>
@@ -192,30 +174,24 @@ QScrollArea &gt; QWidget &gt; QWidget { background: #f0f4f8; }</string>
    </item>
    <item>
     <widget class="QFrame" name="footer">
-     <property name="minimumSize">
-      <size>
-       <width>0</width>
-       <height>72</height>
-      </size>
-     </property>
-     <property name="maximumSize">
-      <size>
-       <width>16777215</width>
-       <height>72</height>
-      </size>
-     </property>
      <property name="styleSheet">
       <string notr="true">QFrame#footer { background: #ffffff; border-top: 1px solid #e2e8f0; }</string>
      </property>
      <layout class="QHBoxLayout" name="footerLayout">
       <property name="spacing">
-       <number>12</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
       </property>
       <property name="rightMargin">
-       <number>24</number>
+       <number>16</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
       </property>
       <item>
        <widget class="QLabel" name="lbl_count">
@@ -234,28 +210,22 @@ QScrollArea &gt; QWidget &gt; QWidget { background: #f0f4f8; }</string>
         </property>
         <property name="sizeHint" stdset="0">
          <size>
-          <width>40</width>
-          <height>20</height>
+          <width>0</width>
+          <height>0</height>
          </size>
         </property>
        </spacer>
       </item>
       <item>
        <widget class="QPushButton" name="btn_close">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
         <property name="styleSheet">
          <string notr="true">QPushButton {
     background: #023E8A; color: #ffffff;
-    border: none; border-radius: 10px;
-    font-size: 12px; font-weight: 800; padding: 0 24px;
+    border: none; border-radius: 8px;
+    font-size: 12px; font-weight: 800; padding: 6px 18px;
 }
 QPushButton:hover { background: #0077B6; }</string>
         </property>

@@ -6,29 +6,19 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1130</width>
-    <height>910</height>
+    <width>770</width>
+    <height>477</height>
    </rect>
-  </property>
-  <property name="minimumSize">
-   <size>
-    <width>0</width>
-    <height>0</height>
-   </size>
   </property>
   <property name="windowTitle">
    <string>Nouveau produit — Nova Pharma</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">/* ============================================================
-   NOVA PHARMA — DIALOG AJOUT PRODUIT
-   ============================================================ */
-
-QDialog { background-color: #f0f4f8; }
+   <string notr="true">QDialog { background-color: #f0f4f8; }
 
 QWidget {
     font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Roboto&quot;, sans-serif;
-    font-size: 13px;
+    font-size: 12px;
     color: #0f172a;
     outline: none;
 }
@@ -38,8 +28,8 @@ QFrame#sidebar {
     background: qlineargradient(x1:0, y1:0, x2:0.7, y2:1,
         stop:0 #023E8A, stop:0.5 #0077B6, stop:1 #00B4D8);
     border: none;
-    border-top-left-radius: 16px;
-    border-bottom-left-radius: 16px;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
 }
 
 QLabel#brand_badge {
@@ -49,21 +39,21 @@ QLabel#brand_badge {
     letter-spacing: 1.5px;
     background: rgba(255,255,255,0.18);
     border: 1px solid rgba(255,255,255,0.28);
-    border-radius: 14px;
-    padding: 6px 14px;
+    border-radius: 12px;
+    padding: 4px 10px;
 }
 
 QLabel#sidebar_title {
     color: #ffffff;
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 800;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.3px;
     background: transparent;
 }
 
 QLabel#sidebar_lead {
     color: #CAF0F8;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 400;
     background: transparent;
 }
@@ -71,7 +61,8 @@ QLabel#sidebar_lead {
 QFrame#check_row {
     background: rgba(255,255,255,0.10);
     border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 12px;
+    border-radius: 10px;
+    padding: 8px 0;
 }
 QFrame#check_row[done=&quot;true&quot;] {
     background: rgba(255,255,255,0.25);
@@ -79,7 +70,7 @@ QFrame#check_row[done=&quot;true&quot;] {
 }
 QLabel#check_text {
     color: #e0e7ff;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     background: transparent;
 }
@@ -89,28 +80,28 @@ QFrame#check_row[done=&quot;true&quot;] QLabel#check_text {
 
 QLabel#progress_label {
     color: #ffffff;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     background: transparent;
-    min-width: 45px;
+    min-width: 40px;
     qproperty-alignment: 'AlignRight | AlignVCenter';
 }
 QProgressBar#progress_bar {
     background-color: rgba(255,255,255,0.18);
     border: none;
-    border-radius: 5px;
-    height: 10px;
-    max-height: 10px;
+    border-radius: 4px;
+    height: 8px;
+    max-height: 8px;
     text-align: center;
 }
 QProgressBar#progress_bar::chunk {
     background-color: #90E0EF;
-    border-radius: 5px;
+    border-radius: 4px;
 }
 
 QLabel#sidebar_footer {
     color: rgba(255,255,255,0.65);
-    font-size: 11px;
+    font-size: 10px;
     background: transparent;
 }
 
@@ -118,19 +109,19 @@ QLabel#sidebar_footer {
 QFrame#panel {
     background-color: #ffffff;
     border: 1px solid #e6ebf2;
-    border-top-right-radius: 16px;
-    border-bottom-right-radius: 16px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
 }
 
 QLabel#panel_title {
     color: #0f172a;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 800;
     background: transparent;
 }
 QLabel#panel_subtitle {
     color: #64748b;
-    font-size: 12px;
+    font-size: 11px;
     background: transparent;
 }
 
@@ -138,18 +129,18 @@ QLabel#panel_subtitle {
 QLabel#section_num {
     background-color: #e0f7fa;
     color: #0077B6;
-    border-radius: 8px;
-    font-size: 12px;
+    border-radius: 6px;
+    font-size: 11px;
     font-weight: 800;
-    min-width: 26px;
-    max-width: 26px;
-    min-height: 26px;
-    max-height: 26px;
+    min-width: 22px;
+    max-width: 22px;
+    min-height: 22px;
+    max-height: 22px;
     qproperty-alignment: 'AlignCenter';
 }
 QLabel#section_title {
     color: #334155;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 1px;
     background: transparent;
@@ -158,13 +149,13 @@ QLabel#section_title {
 /* Labels de champs */
 QLabel#field_label {
     color: #334155;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     background: transparent;
 }
 QLabel#field_required {
     color: #dc2626;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
     background: transparent;
 }
@@ -173,20 +164,21 @@ QLabel#field_opt {
     font-size: 10px;
     font-weight: 700;
     background-color: #e0f7fa;
-    border-radius: 8px;
-    padding: 2px 8px;
+    border-radius: 6px;
+    padding: 1px 6px;
 }
 
 /* Inputs */
 QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox {
     background-color: #f8fafc;
     border: 1.5px solid #dbe3ec;
-    border-radius: 11px;
-    padding: 10px 14px;
+    border-radius: 8px;
+    padding: 6px 10px;
     color: #0f172a;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 500;
     selection-background-color: #bfdbfe;
+    min-height: 18px;
 }
 QLineEdit:hover, QComboBox:hover, QSpinBox:hover, QDoubleSpinBox:hover {
     border-color: #b9c6d8;
@@ -200,16 +192,16 @@ QLineEdit[readOnly=&quot;true&quot;], QDoubleSpinBox[readOnly=&quot;true&quot;] 
     color: #475569;
 }
 
-QComboBox::drop-down { border: none; width: 26px; }
+QComboBox::drop-down { border: none; width: 22px; }
 QComboBox::down-arrow {
     image: url(:/Icon/Icons/chevron-down.svg);
-    width: 12px; height: 12px;
+    width: 10px; height: 10px;
 }
 QComboBox QAbstractItemView {
     background-color: #ffffff;
     border: 1px solid #e6ebf2;
-    border-radius: 10px;
-    padding: 6px;
+    border-radius: 8px;
+    padding: 4px;
     selection-background-color: #eff6ff;
     selection-color: #0077B6;
     outline: none;
@@ -218,25 +210,24 @@ QComboBox QAbstractItemView {
 /* Compteur du nom */
 QLabel#name_counter {
     color: #0077B6;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
     background-color: #e0f7fa;
     border: 1px solid #bae6fd;
-    border-radius: 10px;
-    padding: 3px 10px;
+    border-radius: 8px;
+    padding: 2px 8px;
 }
 
 /* Aperçu code-barre */
 QFrame#barcode_preview {
     background-color: #fbfcfe;
     border: 1px dashed #dbe3ec;
-    border-radius: 10px;
-    min-height: 44px;
-    max-height: 44px;
+    border-radius: 8px;
+    min-height: 32px;
 }
 QLabel#barcode_hint {
     color: #94a3b8;
-    font-size: 11px;
+    font-size: 10px;
     background: transparent;
     qproperty-alignment: 'AlignCenter';
 }
@@ -245,8 +236,8 @@ QLabel#barcode_hint {
 QFrame#auto_box {
     background-color: #f0f9ff;
     border: 1.5px solid #bae6fd;
-    border-radius: 12px;
-    min-height: 54px;
+    border-radius: 10px;
+    padding: 8px 0;
 }
 QFrame#auto_box[on=&quot;true&quot;] {
     background-color: #e0f7fa;
@@ -254,15 +245,15 @@ QFrame#auto_box[on=&quot;true&quot;] {
 }
 QCheckBox#auto_check {
     color: #0369a1;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
-    spacing: 10px;
+    spacing: 8px;
     background: transparent;
 }
 QCheckBox#auto_check::indicator {
-    width: 20px; height: 20px;
+    width: 16px; height: 16px;
     border: 2px solid #bae6fd;
-    border-radius: 10px;
+    border-radius: 8px;
     background-color: #ffffff;
 }
 QCheckBox#auto_check::indicator:checked {
@@ -272,7 +263,7 @@ QCheckBox#auto_check::indicator:checked {
 }
 QLabel#auto_hint {
     color: #0284c7;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 600;
     background: transparent;
 }
@@ -282,15 +273,13 @@ QFrame#tot_buy_card {
     background-color: #f8fafc;
     border: 1.5px solid #e6ebf2;
     border-left: 4px solid #0077B6;
-    border-radius: 14px;
-    min-height: 90px;
+    border-radius: 10px;
 }
 QFrame#tot_sell_card {
     background-color: #f8fafc;
     border: 1.5px solid #e6ebf2;
     border-left: 4px solid #16A34A;
-    border-radius: 14px;
-    min-height: 90px;
+    border-radius: 10px;
 }
 QLabel#tot_buy_label, QLabel#tot_sell_label {
     color: #64748b;
@@ -301,26 +290,26 @@ QLabel#tot_buy_label, QLabel#tot_sell_label {
 }
 QLabel#tot_buy_value {
     color: #023E8A;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 800;
     background: transparent;
 }
 QLabel#tot_sell_value {
     color: #16A34A;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 800;
     background: transparent;
 }
 
 QLabel#margin_label, QLabel#profit_label {
     color: #64748b;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     background: transparent;
 }
 QLabel#margin_value, QLabel#profit_value {
     color: #0077B6;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
     background: transparent;
 }
@@ -328,32 +317,30 @@ QLabel#margin_value, QLabel#profit_value {
 /* Erreur */
 QLabel#label_error {
     color: #dc2626;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     background-color: #fef2f2;
     border: 1px solid #fecaca;
     border-left: 4px solid #dc2626;
-    border-radius: 10px;
-    padding: 10px 14px;
+    border-radius: 8px;
+    padding: 8px 10px;
 }
 
 /* Footer */
 QFrame#panel_footer {
     background-color: #f8fafc;
     border-top: 1px solid #eef2f7;
-    border-bottom-right-radius: 16px;
+    border-bottom-right-radius: 12px;
 }
 
 QPushButton#btn_cancel {
     background-color: #ffffff;
     color: #64748b;
     border: 1.5px solid #dbe3ec;
-    border-radius: 11px;
-    padding: 12px 26px;
-    font-size: 13px;
+    border-radius: 8px;
+    padding: 7px 18px;
+    font-size: 12px;
     font-weight: 600;
-    min-width: 120px;
-    min-height: 44px;
 }
 QPushButton#btn_cancel:hover {
     background-color: #fef2f2;
@@ -366,12 +353,10 @@ QPushButton#btn_save {
         stop:0 #0077B6, stop:1 #00B4D8);
     color: #ffffff;
     border: none;
-    border-radius: 11px;
-    padding: 12px 30px;
-    font-size: 13px;
+    border-radius: 8px;
+    padding: 7px 22px;
+    font-size: 12px;
     font-weight: 800;
-    min-width: 190px;
-    min-height: 44px;
     letter-spacing: 0.3px;
 }
 QPushButton#btn_save:hover {
@@ -385,9 +370,9 @@ QPushButton#btn_gen_ref {
     background-color: #eff6ff;
     color: #0077B6;
     border: 1px solid #bae6fd;
-    border-radius: 9px;
-    padding: 8px 14px;
-    font-size: 12px;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 11px;
     font-weight: 700;
 }
 QPushButton#btn_gen_ref:hover {
@@ -406,13 +391,13 @@ QScrollArea &gt; QWidget &gt; QWidget {
 QScrollBar:vertical {
     border: none;
     background: transparent;
-    width: 10px;
+    width: 8px;
     margin: 2px;
 }
 QScrollBar::handle:vertical {
     background: #cbd5e1;
-    min-height: 32px;
-    border-radius: 5px;
+    min-height: 24px;
+    border-radius: 4px;
 }
 QScrollBar::handle:vertical:hover { background: #94a3b8; }
 QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
@@ -428,28 +413,28 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
     <number>0</number>
    </property>
    <property name="leftMargin">
-    <number>20</number>
+    <number>12</number>
    </property>
    <property name="topMargin">
-    <number>20</number>
+    <number>12</number>
    </property>
    <property name="rightMargin">
-    <number>20</number>
+    <number>12</number>
    </property>
    <property name="bottomMargin">
-    <number>20</number>
+    <number>12</number>
    </property>
    <item>
     <widget class="QFrame" name="sidebar">
      <property name="minimumSize">
       <size>
-       <width>320</width>
+       <width>180</width>
        <height>0</height>
       </size>
      </property>
      <property name="maximumSize">
       <size>
-       <width>320</width>
+       <width>240</width>
        <height>16777215</height>
       </size>
      </property>
@@ -458,19 +443,19 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
      </property>
      <layout class="QVBoxLayout" name="sidebar_layout">
       <property name="spacing">
-       <number>14</number>
+       <number>10</number>
       </property>
       <property name="leftMargin">
-       <number>32</number>
+       <number>20</number>
       </property>
       <property name="topMargin">
-       <number>36</number>
+       <number>24</number>
       </property>
       <property name="rightMargin">
-       <number>32</number>
+       <number>20</number>
       </property>
       <property name="bottomMargin">
-       <number>28</number>
+       <number>18</number>
       </property>
       <item>
        <widget class="QLabel" name="brand_badge">
@@ -493,7 +478,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
         <property name="sizeHint" stdset="0">
          <size>
           <width>0</width>
-          <height>8</height>
+          <height>6</height>
          </size>
         </property>
        </spacer>
@@ -529,25 +514,13 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
         <property name="sizeHint" stdset="0">
          <size>
           <width>0</width>
-          <height>16</height>
+          <height>10</height>
          </size>
         </property>
        </spacer>
       </item>
       <item>
        <widget class="QFrame" name="check_row_code">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
@@ -569,17 +542,11 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          </property>
          <item>
           <widget class="QLabel" name="check_code_icon">
-           <property name="minimumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/circle_white.svg</pixmap>
@@ -592,7 +559,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          <item>
           <widget class="QLabel" name="check_code_text">
            <property name="styleSheet">
-            <string notr="true">color: #e0e7ff; font-size: 12px; font-weight: 600; background: transparent;</string>
+            <string notr="true">color: #e0e7ff; font-size: 11px; font-weight: 600; background: transparent;</string>
            </property>
            <property name="text">
             <string>Code référence</string>
@@ -617,18 +584,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       </item>
       <item>
        <widget class="QFrame" name="check_row_name">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
@@ -650,17 +605,11 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          </property>
          <item>
           <widget class="QLabel" name="check_name_icon">
-           <property name="minimumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/circle_white.svg</pixmap>
@@ -673,7 +622,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          <item>
           <widget class="QLabel" name="check_name_text">
            <property name="styleSheet">
-            <string notr="true">color: #e0e7ff; font-size: 12px; font-weight: 600; background: transparent;</string>
+            <string notr="true">color: #e0e7ff; font-size: 11px; font-weight: 600; background: transparent;</string>
            </property>
            <property name="text">
             <string>Nom renseigné</string>
@@ -698,18 +647,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       </item>
       <item>
        <widget class="QFrame" name="check_row_cat">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
@@ -731,17 +668,11 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          </property>
          <item>
           <widget class="QLabel" name="check_cat_icon">
-           <property name="minimumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/circle_white.svg</pixmap>
@@ -754,7 +685,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          <item>
           <widget class="QLabel" name="check_cat_text">
            <property name="styleSheet">
-            <string notr="true">color: #e0e7ff; font-size: 12px; font-weight: 600; background: transparent;</string>
+            <string notr="true">color: #e0e7ff; font-size: 11px; font-weight: 600; background: transparent;</string>
            </property>
            <property name="text">
             <string>Catégorie sélectionnée</string>
@@ -779,18 +710,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       </item>
       <item>
        <widget class="QFrame" name="check_row_stock">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>42</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>42</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
@@ -812,17 +731,11 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          </property>
          <item>
           <widget class="QLabel" name="check_stock_icon">
-           <property name="minimumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>20</width>
-             <height>20</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/circle_white.svg</pixmap>
@@ -835,7 +748,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          <item>
           <widget class="QLabel" name="check_stock_text">
            <property name="styleSheet">
-            <string notr="true">color: #e0e7ff; font-size: 12px; font-weight: 600; background: transparent;</string>
+            <string notr="true">color: #e0e7ff; font-size: 11px; font-weight: 600; background: transparent;</string>
            </property>
            <property name="text">
             <string>Stock &amp; prix renseignés</string>
@@ -874,7 +787,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       <item>
        <layout class="QHBoxLayout" name="progress_layout">
         <property name="spacing">
-         <number>12</number>
+         <number>10</number>
         </property>
         <item>
          <widget class="QProgressBar" name="progress_bar">
@@ -937,56 +850,38 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       </property>
       <item>
        <widget class="QFrame" name="panel_header">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>70</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>70</height>
-         </size>
-        </property>
         <property name="styleSheet">
-         <string notr="true">background-color: #ffffff; border-bottom: 1px solid #eef2f7; border-top-right-radius: 16px;</string>
+         <string notr="true">background-color: #ffffff; border-bottom: 1px solid #eef2f7; border-top-right-radius: 12px;</string>
         </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
         <layout class="QHBoxLayout" name="panel_header_layout">
          <property name="spacing">
-          <number>14</number>
+          <number>10</number>
          </property>
          <property name="leftMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>0</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>0</number>
+          <number>10</number>
          </property>
          <item>
           <widget class="QLabel" name="panel_header_icon">
-           <property name="minimumSize">
-            <size>
-             <width>40</width>
-             <height>40</height>
-            </size>
-           </property>
-           <property name="maximumSize">
-            <size>
-             <width>40</width>
-             <height>40</height>
-            </size>
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
            <property name="styleSheet">
-            <string notr="true">background-color: #e0f7fa; border-radius: 12px; padding: 9px;</string>
+            <string notr="true">background-color: #e0f7fa; border-radius: 8px; padding: 6px;</string>
            </property>
            <property name="pixmap">
             <pixmap resource="../Icon.qrc">:/Icon/Icons/plus.svg</pixmap>
@@ -1049,8 +944,8 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <rect>
            <x>0</x>
            <y>0</y>
-           <width>758</width>
-           <height>785</height>
+           <width>537</width>
+           <height>596</height>
           </rect>
          </property>
          <property name="styleSheet">
@@ -1058,29 +953,29 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
          </property>
          <layout class="QVBoxLayout" name="content_layout">
           <property name="spacing">
-           <number>18</number>
+           <number>12</number>
           </property>
           <property name="leftMargin">
-           <number>28</number>
+           <number>20</number>
           </property>
           <property name="topMargin">
-           <number>22</number>
+           <number>16</number>
           </property>
           <property name="rightMargin">
-           <number>28</number>
+           <number>20</number>
           </property>
           <property name="bottomMargin">
-           <number>22</number>
+           <number>16</number>
           </property>
           <item>
            <layout class="QHBoxLayout" name="sec1_header">
             <property name="spacing">
-             <number>10</number>
+             <number>8</number>
             </property>
             <item>
              <widget class="QLabel" name="sec1_num">
               <property name="styleSheet">
-               <string notr="true">QLabel { background-color: #e0f7fa; color: #0077B6; border-radius: 8px; font-size: 12px; font-weight: 800; min-width: 26px; max-width: 26px; min-height: 26px; max-height: 26px; qproperty-alignment: 'AlignCenter'; }</string>
+               <string notr="true">QLabel { background-color: #e0f7fa; color: #0077B6; border-radius: 6px; font-size: 11px; font-weight: 800; min-width: 22px; max-width: 22px; min-height: 22px; max-height: 22px; qproperty-alignment: 'AlignCenter'; }</string>
               </property>
               <property name="text">
                <string>1</string>
@@ -1090,7 +985,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <widget class="QLabel" name="sec1_title">
               <property name="styleSheet">
-               <string notr="true">color: #334155; font-size: 12px; font-weight: 800; letter-spacing: 1px; background: transparent;</string>
+               <string notr="true">color: #334155; font-size: 11px; font-weight: 800; letter-spacing: 1px; background: transparent;</string>
               </property>
               <property name="text">
                <string>INFORMATIONS DU PRODUIT</string>
@@ -1112,12 +1007,12 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="row_code">
             <property name="spacing">
-             <number>14</number>
+             <number>10</number>
             </property>
             <item>
              <layout class="QVBoxLayout" name="layout_code_ref">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="code_ref_label_layout">
@@ -1127,7 +1022,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_code_ref">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Code référence</string>
@@ -1137,7 +1032,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_code">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1162,16 +1057,10 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               <item>
                <layout class="QHBoxLayout" name="code_ref_input_layout">
                 <property name="spacing">
-                 <number>8</number>
+                 <number>6</number>
                 </property>
                 <item>
                  <widget class="QLineEdit" name="input_code_ref">
-                  <property name="minimumSize">
-                   <size>
-                    <width>0</width>
-                    <height>44</height>
-                   </size>
-                  </property>
                   <property name="placeholderText">
                    <string>MED-00001</string>
                   </property>
@@ -1179,18 +1068,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 </item>
                 <item>
                  <widget class="QPushButton" name="btn_gen_ref">
-                  <property name="minimumSize">
-                   <size>
-                    <width>0</width>
-                    <height>0</height>
-                   </size>
-                  </property>
-                  <property name="maximumSize">
-                   <size>
-                    <width>16777215</width>
-                    <height>44</height>
-                   </size>
-                  </property>
                   <property name="cursor">
                    <cursorShape>PointingHandCursor</cursorShape>
                   </property>
@@ -1209,7 +1086,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <layout class="QVBoxLayout" name="layout_code_barre">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="barcode_label_layout">
@@ -1219,7 +1096,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_code_barre">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Code-barre</string>
@@ -1229,7 +1106,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="barcode_opt">
                   <property name="styleSheet">
-                   <string notr="true">color: #0077B6; font-size: 10px; font-weight: 700; background: #e0f7fa; border-radius: 8px; padding: 2px 8px;</string>
+                   <string notr="true">color: #0077B6; font-size: 10px; font-weight: 700; background: #e0f7fa; border-radius: 6px; padding: 1px 6px;</string>
                   </property>
                   <property name="text">
                    <string>Optionnel</string>
@@ -1253,12 +1130,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               </item>
               <item>
                <widget class="QLineEdit" name="input_code_barre">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
                 <property name="placeholderText">
                  <string>Ex : 3401234567890</string>
                 </property>
@@ -1278,13 +1149,13 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               <number>2</number>
              </property>
              <property name="leftMargin">
-              <number>14</number>
+              <number>12</number>
              </property>
              <property name="topMargin">
               <number>4</number>
              </property>
              <property name="rightMargin">
-              <number>14</number>
+              <number>12</number>
              </property>
              <property name="bottomMargin">
               <number>4</number>
@@ -1295,7 +1166,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QVBoxLayout" name="layout_nom">
             <property name="spacing">
-             <number>6</number>
+             <number>4</number>
             </property>
             <item>
              <layout class="QHBoxLayout" name="nom_label_layout">
@@ -1305,7 +1176,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               <item>
                <widget class="QLabel" name="lbl_nom">
                 <property name="styleSheet">
-                 <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                 <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                 </property>
                 <property name="text">
                  <string>Nom du produit</string>
@@ -1315,7 +1186,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               <item>
                <widget class="QLabel" name="req_nom">
                 <property name="styleSheet">
-                 <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                 <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                 </property>
                 <property name="text">
                  <string>*</string>
@@ -1346,12 +1217,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             </item>
             <item>
              <widget class="QLineEdit" name="input_nom">
-              <property name="minimumSize">
-               <size>
-                <width>0</width>
-                <height>44</height>
-               </size>
-              </property>
               <property name="maxLength">
                <number>120</number>
               </property>
@@ -1365,12 +1230,12 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="row_cat_unite">
             <property name="spacing">
-             <number>14</number>
+             <number>10</number>
             </property>
             <item>
              <layout class="QVBoxLayout" name="layout_cat">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="cat_label_layout">
@@ -1380,7 +1245,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_cat">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Catégorie</string>
@@ -1390,7 +1255,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_cat">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1413,21 +1278,14 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                </layout>
               </item>
               <item>
-               <widget class="QComboBox" name="input_categorie">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
-               </widget>
+               <widget class="QComboBox" name="input_categorie"/>
               </item>
              </layout>
             </item>
             <item>
              <layout class="QVBoxLayout" name="layout_unite">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="unite_label_layout">
@@ -1437,7 +1295,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_unite">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Unité</string>
@@ -1447,7 +1305,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_unite">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1471,12 +1329,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               </item>
               <item>
                <widget class="QComboBox" name="input_unite">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
                 <item>
                  <property name="text">
                   <string>pièce</string>
@@ -1531,12 +1383,12 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="sec2_header">
             <property name="spacing">
-             <number>10</number>
+             <number>8</number>
             </property>
             <item>
              <widget class="QLabel" name="sec2_num">
               <property name="styleSheet">
-               <string notr="true">QLabel { background-color: #e0f7fa; color: #0077B6; border-radius: 8px; font-size: 12px; font-weight: 800; min-width: 26px; max-width: 26px; min-height: 26px; max-height: 26px; qproperty-alignment: 'AlignCenter'; }</string>
+               <string notr="true">QLabel { background-color: #e0f7fa; color: #0077B6; border-radius: 6px; font-size: 11px; font-weight: 800; min-width: 22px; max-width: 22px; min-height: 22px; max-height: 22px; qproperty-alignment: 'AlignCenter'; }</string>
               </property>
               <property name="text">
                <string>2</string>
@@ -1546,7 +1398,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <widget class="QLabel" name="sec2_title">
               <property name="styleSheet">
-               <string notr="true">color: #334155; font-size: 12px; font-weight: 800; letter-spacing: 1px; background: transparent;</string>
+               <string notr="true">color: #334155; font-size: 11px; font-weight: 800; letter-spacing: 1px; background: transparent;</string>
               </property>
               <property name="text">
                <string>STOCK &amp; PRIX</string>
@@ -1568,12 +1420,12 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="row_stock">
             <property name="spacing">
-             <number>14</number>
+             <number>10</number>
             </property>
             <item>
              <layout class="QVBoxLayout" name="layout_qte">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="qte_label_layout">
@@ -1583,7 +1435,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_qte">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Quantité initiale</string>
@@ -1593,7 +1445,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_qte">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1617,12 +1469,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               </item>
               <item>
                <widget class="QSpinBox" name="input_quantite">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
                 <property name="buttonSymbols">
                  <enum>QAbstractSpinBox::ButtonSymbols::NoButtons</enum>
                 </property>
@@ -1642,7 +1488,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <layout class="QVBoxLayout" name="layout_prix_achat">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="pa_label_layout">
@@ -1652,7 +1498,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_prix_achat">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Prix d'achat (FC)</string>
@@ -1662,7 +1508,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_pa">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1686,12 +1532,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               </item>
               <item>
                <widget class="QDoubleSpinBox" name="input_prix_achat">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
                 <property name="buttonSymbols">
                  <enum>QAbstractSpinBox::ButtonSymbols::NoButtons</enum>
                 </property>
@@ -1711,7 +1551,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <layout class="QVBoxLayout" name="layout_prix_vente">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <layout class="QHBoxLayout" name="pv_label_layout">
@@ -1721,7 +1561,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="lbl_prix_vente">
                   <property name="styleSheet">
-                   <string notr="true">color: #334155; font-size: 12px; font-weight: 700;</string>
+                   <string notr="true">color: #334155; font-size: 11px; font-weight: 700;</string>
                   </property>
                   <property name="text">
                    <string>Prix de vente (FC)</string>
@@ -1731,7 +1571,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <item>
                  <widget class="QLabel" name="req_pv">
                   <property name="styleSheet">
-                   <string notr="true">color: #dc2626; font-size: 13px; font-weight: 800;</string>
+                   <string notr="true">color: #dc2626; font-size: 12px; font-weight: 800;</string>
                   </property>
                   <property name="text">
                    <string>*</string>
@@ -1755,12 +1595,6 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
               </item>
               <item>
                <widget class="QDoubleSpinBox" name="input_prix_vente">
-                <property name="minimumSize">
-                 <size>
-                  <width>0</width>
-                  <height>44</height>
-                 </size>
-                </property>
                 <property name="buttonSymbols">
                  <enum>QAbstractSpinBox::ButtonSymbols::NoButtons</enum>
                 </property>
@@ -1786,19 +1620,19 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             </property>
             <layout class="QHBoxLayout" name="auto_layout">
              <property name="spacing">
-              <number>12</number>
+              <number>10</number>
              </property>
              <property name="leftMargin">
-              <number>16</number>
+              <number>14</number>
              </property>
              <property name="topMargin">
-              <number>10</number>
+              <number>6</number>
              </property>
              <property name="rightMargin">
-              <number>16</number>
+              <number>14</number>
              </property>
              <property name="bottomMargin">
-              <number>10</number>
+              <number>6</number>
              </property>
              <item>
               <widget class="QCheckBox" name="auto_check">
@@ -1836,7 +1670,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="totals_layout">
             <property name="spacing">
-             <number>14</number>
+             <number>10</number>
             </property>
             <item>
              <widget class="QFrame" name="tot_buy_card">
@@ -1848,16 +1682,16 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <number>4</number>
                </property>
                <property name="leftMargin">
-                <number>18</number>
+                <number>14</number>
                </property>
                <property name="topMargin">
-                <number>14</number>
+                <number>10</number>
                </property>
                <property name="rightMargin">
-                <number>18</number>
+                <number>14</number>
                </property>
                <property name="bottomMargin">
-                <number>14</number>
+                <number>10</number>
                </property>
                <item>
                 <widget class="QLabel" name="tot_buy_label">
@@ -1886,16 +1720,16 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
                 <number>4</number>
                </property>
                <property name="leftMargin">
-                <number>18</number>
+                <number>14</number>
                </property>
                <property name="topMargin">
-                <number>14</number>
+                <number>10</number>
                </property>
                <property name="rightMargin">
-                <number>18</number>
+                <number>14</number>
                </property>
                <property name="bottomMargin">
-                <number>14</number>
+                <number>10</number>
                </property>
                <item>
                 <widget class="QLabel" name="tot_sell_label">
@@ -1919,12 +1753,12 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
           <item>
            <layout class="QHBoxLayout" name="margin_layout">
             <property name="spacing">
-             <number>20</number>
+             <number>16</number>
             </property>
             <item>
              <layout class="QHBoxLayout" name="margin_applied_layout">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <widget class="QLabel" name="margin_label">
@@ -1945,7 +1779,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
             <item>
              <layout class="QHBoxLayout" name="profit_layout">
               <property name="spacing">
-               <number>6</number>
+               <number>4</number>
               </property>
               <item>
                <widget class="QLabel" name="profit_label">
@@ -1997,36 +1831,24 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       </item>
       <item>
        <widget class="QFrame" name="panel_footer">
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>80</height>
-         </size>
-        </property>
-        <property name="maximumSize">
-         <size>
-          <width>16777215</width>
-          <height>80</height>
-         </size>
-        </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
         </property>
         <layout class="QHBoxLayout" name="panel_footer_layout">
          <property name="spacing">
-          <number>10</number>
+          <number>8</number>
          </property>
          <property name="leftMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="topMargin">
-          <number>0</number>
+          <number>10</number>
          </property>
          <property name="rightMargin">
-          <number>28</number>
+          <number>20</number>
          </property>
          <property name="bottomMargin">
-          <number>0</number>
+          <number>10</number>
          </property>
          <item>
           <spacer name="footer_spacer">

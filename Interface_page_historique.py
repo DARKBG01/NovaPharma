@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_page_historiquewCYfOA.ui'
+## Form generated from reading UI file 'Interface_page_historiqueISKowD.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.10.3
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -26,13 +26,13 @@ class Ui_PageHistorique(object):
     def setupUi(self, PageHistorique):
         if not PageHistorique.objectName():
             PageHistorique.setObjectName(u"PageHistorique")
-        PageHistorique.resize(1200, 800)
+        PageHistorique.resize(548, 491)
         PageHistorique.setStyleSheet(u"QWidget#PageHistorique { background: #f0f4f8; }\n"
 "QWidget#PageHistorique QLabel { background: transparent; }")
         self.mainLayout = QVBoxLayout(PageHistorique)
-        self.mainLayout.setSpacing(16)
+        self.mainLayout.setSpacing(10)
         self.mainLayout.setObjectName(u"mainLayout")
-        self.mainLayout.setContentsMargins(24, 20, 24, 20)
+        self.mainLayout.setContentsMargins(16, 14, 16, 14)
         self.headerRow = QHBoxLayout()
         self.headerRow.setObjectName(u"headerRow")
         self.headerTitleBox = QVBoxLayout()
@@ -40,39 +40,38 @@ class Ui_PageHistorique(object):
         self.headerTitleBox.setObjectName(u"headerTitleBox")
         self.lbl_title = QLabel(PageHistorique)
         self.lbl_title.setObjectName(u"lbl_title")
-        self.lbl_title.setStyleSheet(u"color: #023E8A; font-size: 24px; font-weight: 800; background: transparent;")
+        self.lbl_title.setStyleSheet(u"color: #023E8A; font-size: 18px; font-weight: 800; background: transparent;")
 
         self.headerTitleBox.addWidget(self.lbl_title)
 
         self.lbl_subtitle = QLabel(PageHistorique)
         self.lbl_subtitle.setObjectName(u"lbl_subtitle")
-        self.lbl_subtitle.setStyleSheet(u"color: #64748b; font-size: 12px; background: transparent;")
+        self.lbl_subtitle.setStyleSheet(u"color: #64748b; font-size: 11px; background: transparent;")
 
         self.headerTitleBox.addWidget(self.lbl_subtitle)
 
 
         self.headerRow.addLayout(self.headerTitleBox)
 
-        self.headerSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.headerSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.headerRow.addItem(self.headerSpacer)
 
         self.lbl_count_badge = QLabel(PageHistorique)
         self.lbl_count_badge.setObjectName(u"lbl_count_badge")
-        self.lbl_count_badge.setStyleSheet(u"background: #dbeafe; color: #1e40af; font-size: 11px; font-weight: 800; padding: 8px 14px; border-radius: 12px; letter-spacing: 1px;")
+        self.lbl_count_badge.setStyleSheet(u"background: #dbeafe; color: #1e40af; font-size: 10px; font-weight: 800; padding: 5px 10px; border-radius: 10px; letter-spacing: 1px;")
 
         self.headerRow.addWidget(self.lbl_count_badge)
 
         self.btn_export_csv = QPushButton(PageHistorique)
         self.btn_export_csv.setObjectName(u"btn_export_csv")
-        self.btn_export_csv.setMinimumSize(QSize(0, 44))
         self.btn_export_csv.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_export_csv.setStyleSheet(u"QPushButton { background: #16A34A; color: #ffffff; border: none; border-radius: 10px; font-size: 12px; font-weight: 800; padding: 0 20px; }\n"
+        self.btn_export_csv.setStyleSheet(u"QPushButton { background: #16A34A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 7px 16px; }\n"
 "QPushButton:hover { background: #15803d; }")
         icon = QIcon()
         icon.addFile(u":/Icon/Icons/download.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_export_csv.setIcon(icon)
-        self.btn_export_csv.setIconSize(QSize(16, 16))
+        self.btn_export_csv.setIconSize(QSize(14, 14))
 
         self.headerRow.addWidget(self.btn_export_csv)
 
@@ -81,16 +80,16 @@ class Ui_PageHistorique(object):
 
         self.toolbar = QFrame(PageHistorique)
         self.toolbar.setObjectName(u"toolbar")
-        self.toolbar.setMinimumSize(QSize(0, 60))
-        self.toolbar.setStyleSheet(u"QFrame#toolbar { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; }")
+        self.toolbar.setStyleSheet(u"QFrame#toolbar { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; }")
         self.toolbarLayout = QHBoxLayout(self.toolbar)
-        self.toolbarLayout.setSpacing(12)
+        self.toolbarLayout.setSpacing(8)
         self.toolbarLayout.setObjectName(u"toolbarLayout")
-        self.toolbarLayout.setContentsMargins(16, -1, 16, -1)
+        self.toolbarLayout.setContentsMargins(12, 8, 12, 8)
         self.inp_search = QLineEdit(self.toolbar)
         self.inp_search.setObjectName(u"inp_search")
-        self.inp_search.setMinimumSize(QSize(280, 36))
-        self.inp_search.setStyleSheet(u"QLineEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 6px 12px; font-size: 12px; color: #0f172a; }\n"
+        self.inp_search.setMinimumSize(QSize(180, 0))
+        self.inp_search.setMaximumSize(QSize(320, 16777215))
+        self.inp_search.setStyleSheet(u"QLineEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }\n"
 "QLineEdit:focus { border-color: #0077B6; background: #ffffff; }")
 
         self.toolbarLayout.addWidget(self.inp_search)
@@ -104,23 +103,19 @@ class Ui_PageHistorique(object):
         self.combo_periode.addItem("")
         self.combo_periode.addItem("")
         self.combo_periode.setObjectName(u"combo_periode")
-        self.combo_periode.setMinimumSize(QSize(180, 36))
-        self.combo_periode.setStyleSheet(u"QComboBox { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 6px 12px; font-size: 12px; color: #0f172a; }\n"
-"QComboBox::drop-down { border: none; width: 24px; }\n"
+        self.combo_periode.setMinimumSize(QSize(130, 0))
+        self.combo_periode.setStyleSheet(u"QComboBox { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }\n"
+"QComboBox::drop-down { border: none; width: 22px; }\n"
 "QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-background-color: #e0f2fe; selection-color: #0f172a; }\n"
-"QComboBox::drop-down { border: none; width: 26px; }\n"
-"QComboBox::down-arrow {\n"
-"    image: url(:/Icon/Icons/chevron-down.svg);\n"
-"    width: 12px; height: 12px;\n"
-"}")
+"QComboBox::down-arrow { image: url(:/Icon/Icons/chevron-down.svg); width: 10px; height: 10px; }")
 
         self.toolbarLayout.addWidget(self.combo_periode)
 
         self.date_debut = QDateEdit(self.toolbar)
         self.date_debut.setObjectName(u"date_debut")
-        self.date_debut.setMinimumSize(QSize(130, 36))
+        self.date_debut.setMinimumSize(QSize(110, 0))
         self.date_debut.setVisible(False)
-        self.date_debut.setStyleSheet(u"QDateEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 6px 12px; font-size: 12px; color: #0f172a; }")
+        self.date_debut.setStyleSheet(u"QDateEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }")
         self.date_debut.setCalendarPopup(True)
 
         self.toolbarLayout.addWidget(self.date_debut)
@@ -128,43 +123,45 @@ class Ui_PageHistorique(object):
         self.lbl_au = QLabel(self.toolbar)
         self.lbl_au.setObjectName(u"lbl_au")
         self.lbl_au.setVisible(False)
-        self.lbl_au.setStyleSheet(u"color: #94a3b8; font-size: 12px; background: transparent;")
+        self.lbl_au.setStyleSheet(u"color: #94a3b8; font-size: 11px; background: transparent;")
 
         self.toolbarLayout.addWidget(self.lbl_au)
 
         self.date_fin = QDateEdit(self.toolbar)
         self.date_fin.setObjectName(u"date_fin")
-        self.date_fin.setMinimumSize(QSize(130, 36))
+        self.date_fin.setMinimumSize(QSize(110, 0))
         self.date_fin.setVisible(False)
-        self.date_fin.setStyleSheet(u"QDateEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 6px 12px; font-size: 12px; color: #0f172a; }")
+        self.date_fin.setStyleSheet(u"QDateEdit { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }")
         self.date_fin.setCalendarPopup(True)
 
         self.toolbarLayout.addWidget(self.date_fin)
 
-        self.toolbarSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.toolbarSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.toolbarLayout.addItem(self.toolbarSpacer)
 
         self.btn_reset = QPushButton(self.toolbar)
         self.btn_reset.setObjectName(u"btn_reset")
-        self.btn_reset.setMinimumSize(QSize(0, 36))
         self.btn_reset.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_reset.setStyleSheet(u"QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 0 14px; }\n"
+        self.btn_reset.setStyleSheet(u"QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 5px 12px; }\n"
 "QPushButton:hover { background: #e2e8f0; }")
 
         self.toolbarLayout.addWidget(self.btn_reset)
 
         self.btn_refresh = QPushButton(self.toolbar)
         self.btn_refresh.setObjectName(u"btn_refresh")
-        self.btn_refresh.setMinimumSize(QSize(36, 36))
-        self.btn_refresh.setMaximumSize(QSize(36, 36))
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.btn_refresh.sizePolicy().hasHeightForWidth())
+        self.btn_refresh.setSizePolicy(sizePolicy)
         self.btn_refresh.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_refresh.setStyleSheet(u"QPushButton { background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 8px; }\n"
+        self.btn_refresh.setStyleSheet(u"QPushButton { background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px; }\n"
 "QPushButton:hover { background: #e2e8f0; }")
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/refresh.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_refresh.setIcon(icon1)
-        self.btn_refresh.setIconSize(QSize(16, 16))
+        self.btn_refresh.setIconSize(QSize(14, 14))
 
         self.toolbarLayout.addWidget(self.btn_refresh)
 
@@ -175,24 +172,23 @@ class Ui_PageHistorique(object):
         self.tabs.setObjectName(u"tabs")
         self.tabs.setStyleSheet(u"QTabWidget::pane { background: #f0f4f8; border: none; }\n"
 "QTabBar { background: #ffffff; }\n"
-"QTabBar::tab { background: #ffffff; color: #64748b; padding: 12px 24px; font-size: 12px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }\n"
+"QTabBar::tab { background: #ffffff; color: #64748b; padding: 8px 14px; font-size: 11px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }\n"
 "QTabBar::tab:selected { color: #023E8A; border-bottom: 3px solid #023E8A; }\n"
 "QTabBar::tab:hover:!selected { color: #0077B6; }")
         self.tab_ventes = QWidget()
         self.tab_ventes.setObjectName(u"tab_ventes")
         self.tab_ventes.setStyleSheet(u"QWidget#tab_ventes { background: #f0f4f8; }")
         self.tabVentesLayout = QVBoxLayout(self.tab_ventes)
-        self.tabVentesLayout.setSpacing(12)
+        self.tabVentesLayout.setSpacing(10)
         self.tabVentesLayout.setObjectName(u"tabVentesLayout")
-        self.tabVentesLayout.setContentsMargins(0, 16, 0, 0)
+        self.tabVentesLayout.setContentsMargins(0, 12, 0, 0)
         self.stats_ventes = QFrame(self.tab_ventes)
         self.stats_ventes.setObjectName(u"stats_ventes")
-        self.stats_ventes.setMinimumSize(QSize(0, 80))
-        self.stats_ventes.setStyleSheet(u"QFrame#stats_ventes { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; }")
+        self.stats_ventes.setStyleSheet(u"QFrame#stats_ventes { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; }")
         self.statsVentesLayout = QHBoxLayout(self.stats_ventes)
-        self.statsVentesLayout.setSpacing(40)
+        self.statsVentesLayout.setSpacing(20)
         self.statsVentesLayout.setObjectName(u"statsVentesLayout")
-        self.statsVentesLayout.setContentsMargins(20, -1, 20, -1)
+        self.statsVentesLayout.setContentsMargins(14, 10, 14, 10)
         self.statCA = QVBoxLayout()
         self.statCA.setSpacing(2)
         self.statCA.setObjectName(u"statCA")
@@ -204,7 +200,7 @@ class Ui_PageHistorique(object):
 
         self.lbl_ca_valeur = QLabel(self.stats_ventes)
         self.lbl_ca_valeur.setObjectName(u"lbl_ca_valeur")
-        self.lbl_ca_valeur.setStyleSheet(u"color: #023E8A; font-size: 18px; font-weight: 800; background: transparent;")
+        self.lbl_ca_valeur.setStyleSheet(u"color: #023E8A; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.statCA.addWidget(self.lbl_ca_valeur)
 
@@ -222,7 +218,7 @@ class Ui_PageHistorique(object):
 
         self.lbl_fact_valeur = QLabel(self.stats_ventes)
         self.lbl_fact_valeur.setObjectName(u"lbl_fact_valeur")
-        self.lbl_fact_valeur.setStyleSheet(u"color: #0077B6; font-size: 18px; font-weight: 800; background: transparent;")
+        self.lbl_fact_valeur.setStyleSheet(u"color: #0077B6; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.statFact.addWidget(self.lbl_fact_valeur)
 
@@ -240,7 +236,7 @@ class Ui_PageHistorique(object):
 
         self.lbl_articles_valeur = QLabel(self.stats_ventes)
         self.lbl_articles_valeur.setObjectName(u"lbl_articles_valeur")
-        self.lbl_articles_valeur.setStyleSheet(u"color: #16A34A; font-size: 18px; font-weight: 800; background: transparent;")
+        self.lbl_articles_valeur.setStyleSheet(u"color: #16A34A; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.statArticles.addWidget(self.lbl_articles_valeur)
 
@@ -258,7 +254,7 @@ class Ui_PageHistorique(object):
 
         self.lbl_annul_valeur = QLabel(self.stats_ventes)
         self.lbl_annul_valeur.setObjectName(u"lbl_annul_valeur")
-        self.lbl_annul_valeur.setStyleSheet(u"color: #DC2626; font-size: 18px; font-weight: 800; background: transparent;")
+        self.lbl_annul_valeur.setStyleSheet(u"color: #DC2626; font-size: 16px; font-weight: 800; background: transparent;")
 
         self.statAnnul.addWidget(self.lbl_annul_valeur)
 
@@ -291,15 +287,17 @@ class Ui_PageHistorique(object):
         self.table_ventes.setHorizontalHeaderItem(8, __qtablewidgetitem8)
         self.table_ventes.setObjectName(u"table_ventes")
         self.table_ventes.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
-        self.table_ventes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; gridline-color: transparent; color: #0f172a; alternate-background-color: #f8fafc; }\n"
-"QTableWidget::item { padding: 8px; border-bottom: 1px solid #f1f5f9; }\n"
+        self.table_ventes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; alternate-background-color: #f8fafc; }\n"
+"QTableWidget::item { padding: 6px; border-bottom: 1px solid #f1f5f9; }\n"
 "QTableWidget::item:selected { background: #e0f2fe; color: #0f172a; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 10px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 7px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_ventes.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
         self.table_ventes.setAlternatingRowColors(True)
         self.table_ventes.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
         self.table_ventes.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.table_ventes.setShowGrid(False)
+        self.table_ventes.verticalHeader().setVisible(False)
+        self.table_ventes.verticalHeader().setDefaultSectionSize(34)
 
         self.tabVentesLayout.addWidget(self.table_ventes)
 
@@ -311,42 +309,40 @@ class Ui_PageHistorique(object):
 
         self.paginationVentesRow.addWidget(self.lbl_total_ventes)
 
-        self.paginationVentesSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.paginationVentesSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.paginationVentesRow.addItem(self.paginationVentesSpacer)
 
         self.btn_prev_v = QPushButton(self.tab_ventes)
         self.btn_prev_v.setObjectName(u"btn_prev_v")
-        self.btn_prev_v.setMinimumSize(QSize(90, 34))
         self.btn_prev_v.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_prev_v.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 0 12px; }\n"
+        self.btn_prev_v.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 5px 10px; }\n"
 "QPushButton:hover { background: #f1f5f9; }\n"
 "QPushButton:disabled { color: #cbd5e1; }")
         icon2 = QIcon()
         icon2.addFile(u":/Icon/Icons/chevron-left.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_prev_v.setIcon(icon2)
-        self.btn_prev_v.setIconSize(QSize(14, 14))
+        self.btn_prev_v.setIconSize(QSize(12, 12))
 
         self.paginationVentesRow.addWidget(self.btn_prev_v)
 
         self.lbl_page_v = QLabel(self.tab_ventes)
         self.lbl_page_v.setObjectName(u"lbl_page_v")
-        self.lbl_page_v.setStyleSheet(u"color: #0f172a; font-size: 11px; font-weight: 700; padding: 0 12px; background: transparent;")
+        self.lbl_page_v.setStyleSheet(u"color: #0f172a; font-size: 11px; font-weight: 700; padding: 0 10px; background: transparent;")
 
         self.paginationVentesRow.addWidget(self.lbl_page_v)
 
         self.btn_next_v = QPushButton(self.tab_ventes)
         self.btn_next_v.setObjectName(u"btn_next_v")
-        self.btn_next_v.setMinimumSize(QSize(90, 34))
         self.btn_next_v.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_next_v.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
-        self.btn_next_v.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 0 12px; }\n"
+        self.btn_next_v.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 5px 10px; }\n"
 "QPushButton:hover { background: #f1f5f9; }\n"
 "QPushButton:disabled { color: #cbd5e1; }")
         icon3 = QIcon()
         icon3.addFile(u":/Icon/Icons/chevron-right.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_next_v.setIcon(icon3)
-        self.btn_next_v.setIconSize(QSize(14, 14))
+        self.btn_next_v.setIconSize(QSize(12, 12))
 
         self.paginationVentesRow.addWidget(self.btn_next_v)
 
@@ -358,9 +354,9 @@ class Ui_PageHistorique(object):
         self.tab_commandes.setObjectName(u"tab_commandes")
         self.tab_commandes.setStyleSheet(u"QWidget#tab_commandes { background: #f0f4f8; }")
         self.tabCommandesLayout = QVBoxLayout(self.tab_commandes)
-        self.tabCommandesLayout.setSpacing(12)
+        self.tabCommandesLayout.setSpacing(10)
         self.tabCommandesLayout.setObjectName(u"tabCommandesLayout")
-        self.tabCommandesLayout.setContentsMargins(0, 16, 0, 0)
+        self.tabCommandesLayout.setContentsMargins(0, 12, 0, 0)
         self.table_commandes = QTableWidget(self.tab_commandes)
         if (self.table_commandes.columnCount() < 8):
             self.table_commandes.setColumnCount(8)
@@ -381,13 +377,15 @@ class Ui_PageHistorique(object):
         __qtablewidgetitem16 = QTableWidgetItem()
         self.table_commandes.setHorizontalHeaderItem(7, __qtablewidgetitem16)
         self.table_commandes.setObjectName(u"table_commandes")
-        self.table_commandes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; gridline-color: transparent; color: #0f172a; alternate-background-color: #f8fafc; }\n"
-"QTableWidget::item { padding: 8px; border-bottom: 1px solid #f1f5f9; }\n"
+        self.table_commandes.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; alternate-background-color: #f8fafc; }\n"
+"QTableWidget::item { padding: 6px; border-bottom: 1px solid #f1f5f9; }\n"
 "QTableWidget::item:selected { background: #e0f2fe; color: #0f172a; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 10px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 7px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_commandes.setAlternatingRowColors(True)
         self.table_commandes.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.table_commandes.setShowGrid(False)
+        self.table_commandes.verticalHeader().setVisible(False)
+        self.table_commandes.verticalHeader().setDefaultSectionSize(34)
 
         self.tabCommandesLayout.addWidget(self.table_commandes)
 
@@ -399,38 +397,36 @@ class Ui_PageHistorique(object):
 
         self.paginationCommandesRow.addWidget(self.lbl_total_commandes)
 
-        self.paginationCommandesSpacer = QSpacerItem(40, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+        self.paginationCommandesSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
 
         self.paginationCommandesRow.addItem(self.paginationCommandesSpacer)
 
         self.btn_prev_c = QPushButton(self.tab_commandes)
         self.btn_prev_c.setObjectName(u"btn_prev_c")
-        self.btn_prev_c.setMinimumSize(QSize(90, 34))
         self.btn_prev_c.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        self.btn_prev_c.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 0 12px; }\n"
+        self.btn_prev_c.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 5px 10px; }\n"
 "QPushButton:hover { background: #f1f5f9; }\n"
 "QPushButton:disabled { color: #cbd5e1; }")
         self.btn_prev_c.setIcon(icon2)
-        self.btn_prev_c.setIconSize(QSize(14, 14))
+        self.btn_prev_c.setIconSize(QSize(12, 12))
 
         self.paginationCommandesRow.addWidget(self.btn_prev_c)
 
         self.lbl_page_c = QLabel(self.tab_commandes)
         self.lbl_page_c.setObjectName(u"lbl_page_c")
-        self.lbl_page_c.setStyleSheet(u"color: #0f172a; font-size: 11px; font-weight: 700; padding: 0 12px; background: transparent;")
+        self.lbl_page_c.setStyleSheet(u"color: #0f172a; font-size: 11px; font-weight: 700; padding: 0 10px; background: transparent;")
 
         self.paginationCommandesRow.addWidget(self.lbl_page_c)
 
         self.btn_next_c = QPushButton(self.tab_commandes)
         self.btn_next_c.setObjectName(u"btn_next_c")
-        self.btn_next_c.setMinimumSize(QSize(90, 34))
         self.btn_next_c.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_next_c.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
-        self.btn_next_c.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 0 12px; }\n"
+        self.btn_next_c.setStyleSheet(u"QPushButton { background: #ffffff; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 5px 10px; }\n"
 "QPushButton:hover { background: #f1f5f9; }\n"
 "QPushButton:disabled { color: #cbd5e1; }")
         self.btn_next_c.setIcon(icon3)
-        self.btn_next_c.setIconSize(QSize(14, 14))
+        self.btn_next_c.setIconSize(QSize(12, 12))
 
         self.paginationCommandesRow.addWidget(self.btn_next_c)
 
