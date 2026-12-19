@@ -457,6 +457,7 @@ class PageParametres(QtWidgets.QWidget, Ui_PageParametres):
 
             try:
                 marge = float(get("marge_benefice", 30) or 30)
+                print(str(marge).center(50,"="))
             except Exception:
                 marge = 30.0
             self.spin_marge.setValue(marge)
