@@ -418,42 +418,54 @@ class Setting_historique_detail(QtWidgets.QDialog, Ui_Dialog):
     # Réimpression PDF
     # ══════════════════════════════════════════════════════════════
     def _on_reprint(self):
-        """Régénère le PDF de cette facture."""
+        """Réimprime la facture : impression directe si le PDF existe déjà,
+        sinon demande où sauvegarder avant d'imprimer."""
         if not self._lignes:
             QtWidgets.QMessageBox.warning(
                 self, "Aucune donnée",
                 "Impossible de réimprimer : aucune ligne trouvée.")
             return
 
-        # ─── Demande où enregistrer ───
         import os
-        from datetime import datetime
 
-        default_name = f"{self.num_fact}.pdf"
-        default_dir = os.path.join(
-            "Factures", "Reimpressions")
+        # ══════════════════════════════════════════════════════════
+        # 1. Chemin par défaut
+        # ══════════════════════════════════════════════════════════
+        default_dir = os.path.join("Factures", "Reimpressions")
         os.makedirs(default_dir, exist_ok=True)
-        default_path = os.path.join(default_dir, default_name)
+        default_path = os.path.join(default_dir, f"{self.num_fact}.pdf")
 
+        # ══════════════════════════════════════════════════════════
+        # 2. Le PDF existe déjà ? → impression directe
+        # ══════════════════════════════════════════════════════════
+        if os.path.isfile(default_path):
+            logger.info(
+                "PDF déjà présent (%s) — impression directe",
+                default_path)
+            self._print_existing_pdf(default_path)
+            return
+
+        # ══════════════════════════════════════════════════════════
+        # 3. Sinon, demander où sauvegarder
+        # ══════════════════════════════════════════════════════════
         path, _ = QtWidgets.QFileDialog.getSaveFileName(
             self, "Enregistrer la facture",
             default_path,
             "Fichier PDF (*.pdf)")
         if not path:
-            return
+            return  # utilisateur a annulé
 
-        # ─── Reconstruit les données ───
+        # ─── Génération du PDF ───
         try:
             if is_client_mode():
                 data = self._build_facture_data_api()
             else:
                 data = self._build_facture_data()
 
-            # ─── Génère le PDF ───
             from Facture_gen import Generer_ticket_final
             Generer_ticket_final(data, path)
 
-            # ─── Audit ───
+            # Audit
             try:
                 audit.log("REIMPRESSION_FACTURE",
                           utilisateur_id=self.user_id,
@@ -468,28 +480,77 @@ class Setting_historique_detail(QtWidgets.QDialog, Ui_Dialog):
             logger.info("Facture réimprimée : %s → %s",
                         self.num_fact, path)
 
-            # ─── Propose d'ouvrir le PDF ───
-            rep = QtWidgets.QMessageBox.question(
-                self, "Réimpression réussie",
-                f"La facture a été régénérée :\n\n{path}\n\n"
-                "Voulez-vous l'ouvrir maintenant ?",
-                QtWidgets.QMessageBox.Yes | QtWidgets.QMessageBox.No,
-                QtWidgets.QMessageBox.Yes)
-
-            if rep == QtWidgets.QMessageBox.Yes:
-                try:
-                    from PySide6 import QtGui, QtCore
-                    QtGui.QDesktopServices.openUrl(
-                        QtCore.QUrl.fromLocalFile(
-                            os.path.abspath(path)))
-                except Exception:
-                    logger.exception("Impossible d'ouvrir le PDF")
-
         except Exception as e:
-            logger.exception("Erreur réimpression")
+            logger.exception("Erreur génération PDF")
             QtWidgets.QMessageBox.critical(
                 self, "Erreur",
-                f"Impossible de réimprimer la facture :\n{e}")
+                f"Impossible de générer le PDF :\n{e}")
+            return
+
+        # ─── Impression ───
+        self._print_existing_pdf(path)
+
+    # ══════════════════════════════════════════════════════════════
+    def _print_existing_pdf(self, path: str):
+        """Imprime un PDF existant et affiche le résultat."""
+        import os
+
+        print_ok = False
+        try:
+            from Database import printer_manager
+            print_ok = printer_manager.print_pdf_silent(
+                path, kind="ticket")
+            if print_ok:
+                logger.info(
+                    "Facture envoyée à l'imprimante : %s",
+                    self.num_fact)
+            else:
+                logger.warning(
+                    "Échec impression facture : %s",
+                    self.num_fact)
+        except Exception:
+            logger.exception("Erreur lancement impression")
+
+        # ─── Message de résultat ───
+        if print_ok:
+            msg = (
+                f"<b>Facture {self.num_fact}</b><br><br>"
+                f"PDF : <span style='color:#64748b;font-size:11px;'>"
+                f"{path}</span><br><br>"
+                f"<b style='color:#16A34A;'>✅ Envoyée à l'imprimante.</b>"
+            )
+            icon = QtWidgets.QMessageBox.Information
+        else:
+            msg = (
+                f"<b>Facture {self.num_fact}</b><br><br>"
+                f"PDF : <span style='color:#64748b;font-size:11px;'>"
+                f"{path}</span><br><br>"
+                f"<b style='color:#b45309;'>⚠ L'impression a échoué.</b><br>"
+                f"Vérifiez l'imprimante ticket configurée "
+                f"dans Paramètres → Imprimantes."
+            )
+            icon = QtWidgets.QMessageBox.Warning
+
+        box = QtWidgets.QMessageBox(self)
+        box.setIcon(icon)
+        box.setWindowTitle("Réimpression")
+        box.setText(msg)
+
+        btn_open = box.addButton(
+            "Ouvrir le PDF", QtWidgets.QMessageBox.AcceptRole)
+        btn_ok = box.addButton(
+            "Fermer", QtWidgets.QMessageBox.RejectRole)
+        box.setDefaultButton(btn_ok)
+        box.setEscapeButton(btn_ok)
+        box.exec()
+
+        if box.clickedButton() is btn_open:
+            try:
+                QtGui.QDesktopServices.openUrl(
+                    QtCore.QUrl.fromLocalFile(
+                        os.path.abspath(path)))
+            except Exception:
+                logger.exception("Impossible d'ouvrir le PDF")
 
     # ══════════════════════════════════════════════════════════════
     def _build_facture_data(self) -> dict:
