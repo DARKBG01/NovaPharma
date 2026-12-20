@@ -241,7 +241,7 @@ class LoadingScreen(QtWidgets.QWidget):
         # Version en bas
         root.addStretch(1)
 
-        lbl_version = QtWidgets.QLabel("Nova Pharma v4.5")
+        lbl_version = QtWidgets.QLabel("Nova Pharma v2.0.0")
         lbl_version.setAlignment(Qt.AlignCenter)
         if self.fullscreen:
             lbl_version.setStyleSheet(
