@@ -333,7 +333,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       <item>
        <widget class="QFrame" name="header_frame">
         <property name="styleSheet">
-         <string notr="true">background-color: #ffffff; border-top-left-radius: 12px; border-top-right-radius: 12px;</string>
+         <string notr="true">QFrame#header_frame { background-color: #ffffff; border-top-left-radius: 12px; border-top-right-radius: 12px; }</string>
         </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
@@ -401,7 +401,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       <item>
        <widget class="QFrame" name="toolbar_frame">
         <property name="styleSheet">
-         <string notr="true">background-color: #ffffff; border-bottom: 1px solid #eef2f7;</string>
+         <string notr="true">QFrame#toolbar_frame { background-color: #ffffff; border-bottom: 1px solid #eef2f7; }</string>
         </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>
@@ -476,7 +476,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
            <property name="minimumSize">
             <size>
              <width>154</width>
-             <height>33</height>
+             <height>34</height>
             </size>
            </property>
            <item>
@@ -709,7 +709,7 @@ QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
       <item>
        <widget class="QFrame" name="actions_frame">
         <property name="styleSheet">
-         <string notr="true">background-color: #ffffff; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;</string>
+         <string notr="true">QFrame#actions_frame { background-color: #ffffff; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }</string>
         </property>
         <property name="frameShape">
          <enum>QFrame::Shape::NoFrame</enum>

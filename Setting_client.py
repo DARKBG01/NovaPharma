@@ -212,15 +212,85 @@ class PageClients(QtWidgets.QWidget, Ui_PageClients):
 
         if not items:
             table.setRowCount(1)
-            empty = QtWidgets.QTableWidgetItem("Aucun client à afficher")
-            empty.setTextAlignment(QtCore.Qt.AlignCenter)
-            empty.setForeground(QtGui.QColor("#94a3b8"))
-            font = QtGui.QFont("Segoe UI", 11)
-            font.setItalic(True)
-            empty.setFont(font)
-            table.setItem(0, 0, empty)
             table.setSpan(0, 0, 1, table.columnCount())
+
+            # ─── Widget custom pour l'état vide ───
+            empty_widget = QtWidgets.QWidget()
+            empty_widget.setStyleSheet("background: transparent;")
+            layout = QtWidgets.QVBoxLayout(empty_widget)
+            layout.setAlignment(QtCore.Qt.AlignCenter)
+            layout.setSpacing(10)
+            layout.setContentsMargins(20, 40, 20, 40)
+
+            # Icône (optionnelle si l'icône n'existe pas, utilise un fallback)
+            icon_label = QtWidgets.QLabel()
+            pix = QtGui.QPixmap(":/Icon/Icons/users.svg")
+            if pix.isNull():
+                pix = QtGui.QPixmap(":/Icon/Icons/user.svg")
+            if not pix.isNull():
+                icon_label.setPixmap(pix.scaled(
+                    56, 56,
+                    QtCore.Qt.KeepAspectRatio,
+                    QtCore.Qt.SmoothTransformation))
+            else:
+                icon_label.setText("👥")
+                icon_label.setStyleSheet("font-size: 40px;")
+            icon_label.setAlignment(QtCore.Qt.AlignCenter)
+            layout.addWidget(icon_label)
+
+            # Titre
+            title = QtWidgets.QLabel("Aucun client à afficher")
+            title.setAlignment(QtCore.Qt.AlignCenter)
+            title.setStyleSheet(
+                "color: #64748b; font-size: 14px; font-weight: 700; "
+                "background: transparent;")
+            layout.addWidget(title)
+
+            # Sous-titre
+            sub = QtWidgets.QLabel(
+                "Commencez par ajouter votre premier client "
+                "ou modifiez vos filtres de recherche.")
+            sub.setAlignment(QtCore.Qt.AlignCenter)
+            sub.setWordWrap(True)
+            sub.setStyleSheet(
+                "color: #94a3b8; font-size: 11px; background: transparent;")
+            layout.addWidget(sub)
+
+            # ─── Bouton "Ajouter un client" ───
+            btn_add = QtWidgets.QPushButton("  Ajouter un client")
+            btn_add.setCursor(QtCore.Qt.PointingHandCursor)
+            btn_add.setMinimumHeight(38)
+            btn_add.setStyleSheet("""
+                QPushButton {
+                    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                        stop:0 #0077B6, stop:1 #00B4D8);
+                    color: #ffffff;
+                    border: none;
+                    border-radius: 8px;
+                    padding: 10px 24px;
+                    font-size: 12px;
+                    font-weight: 800;
+                    letter-spacing: 0.3px;
+                }
+                QPushButton:hover {
+                    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                        stop:0 #023E8A, stop:1 #0077B6);
+                }
+                QPushButton:pressed {
+                    background: #023E8A;
+                }
+            """)
+            icon_plus = QtGui.QIcon(":/Icon/Icons/plus_white.svg")
+            if not icon_plus.isNull():
+                btn_add.setIcon(icon_plus)
+                btn_add.setIconSize(QtCore.QSize(14, 14))
+            btn_add.clicked.connect(self._on_new)
+            layout.addWidget(btn_add, alignment=QtCore.Qt.AlignCenter)
+
+            table.setCellWidget(0, 0, empty_widget)
             table.blockSignals(False)
+
+            # Masque l'ancien texte dans l'item (au cas où il persiste)
             return
 
         table.setRowCount(len(items))

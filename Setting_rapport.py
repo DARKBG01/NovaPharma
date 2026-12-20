@@ -55,6 +55,17 @@ class PageRapports(QtWidgets.QWidget, Ui_PageRapports):
         self.btn_export_excel.clicked.connect(self._export_excel)
         self.btn_export_pdf.clicked.connect(self._export_pdf)
 
+        # ─── Boutons de l'onglet Évaluation de stock (optionnels) ───
+        if getattr(self, "btn_eval_pdf", None) is not None:
+            self.btn_eval_pdf.clicked.connect(self._export_evaluation_stock_pdf)
+        else:
+            logger.warning(
+                "btn_eval_pdf absent — Interface_page_rapports.py "
+                "doit être régénéré depuis Setting_rapports.ui")
+
+        if getattr(self, "btn_eval_print", None) is not None:
+            self.btn_eval_print.clicked.connect(self._print_evaluation_stock)
+
     def _apply_styles(self):
         today = QtCore.QDate.currentDate()
         self.date_debut.setDate(today.addDays(-30))
@@ -122,6 +133,10 @@ class PageRapports(QtWidgets.QWidget, Ui_PageRapports):
             self._render_ventes()
             self._render_equipe()
             self._render_operations()
+
+            # ─── Évaluation stock (uniquement si l'onglet existe) ───
+            if getattr(self, "table_evaluation_stock", None) is not None:
+                self._render_evaluation_stock()
 
             self.lbl_status.setText(
                 f"Généré à {datetime.now().strftime('%H:%M:%S')}")
@@ -583,6 +598,397 @@ class PageRapports(QtWidgets.QWidget, Ui_PageRapports):
             f"BLF de la période : {blfs_txt}"
         )
         self.lbl_ops_text.setText(txt)
+
+    # ══════════════════════════════════════════════════════════════
+    # ONGLET 4 : ÉVALUATION DE STOCK
+    # ══════════════════════════════════════════════════════════════
+    def _render_evaluation_stock(self):
+        """Rendu de l'onglet Évaluation de stock avec en-têtes 2 niveaux."""
+        try:
+            if is_client_mode() and getattr(self, "_use_api_data", False):
+                data = self._current_data.get(
+                    "evaluation_stock", []) or []
+            else:
+                data = engine.evaluation_stock(self._debut, self._fin)
+                self._current_data["evaluation_stock"] = data
+
+            # ─── Période : titre façon photo ───
+            try:
+                d1 = self._debut[:10] if self._debut else "—"
+                d2 = self._fin[:10] if self._fin else "—"
+
+                # Normalisation ISO → FR si besoin
+                if "-" in d1 and len(d1) == 10:
+                    y, m, d = d1.split("-")
+                    d1 = f"{d}/{m}/{y}"
+                if "-" in d2 and len(d2) == 10:
+                    y, m, d = d2.split("-")
+                    d2 = f"{d}/{m}/{y}"
+
+                # Label de la combo (ex: "Cette année", "Personnalisé")
+                label_periode = self.combo_periode.currentText()
+
+                # Titre dynamique : "ÉVALUATION DE STOCK DU 30/09/2025 AU 20/05/2026"
+                if d1 != "—" and d2 != "—":
+                    self.lbl_eval_titre.setText(
+                        f"ÉVALUATION DE STOCK DU {d1} AU {d2}")
+                    self.lbl_eval_periode.setText(f"[{label_periode}]")
+                else:
+                    self.lbl_eval_titre.setText("ÉVALUATION DE STOCK")
+                    self.lbl_eval_periode.setText(f"[{label_periode}]")
+            except Exception:
+                self.lbl_eval_titre.setText("ÉVALUATION DE STOCK")
+                self.lbl_eval_periode.setText("")
+
+            t = self.table_evaluation_stock
+
+            # ─── Reset propre ───
+            t.clearSpans()
+            t.setColumnCount(13)
+            t.setRowCount(len(data) + 2)  # 2 lignes d'en-tête + data
+
+            # ─── Masque l'en-tête natif (on gère les 2 premières lignes) ───
+            t.horizontalHeader().setVisible(False)
+            t.verticalHeader().setVisible(False)
+            t.setEditTriggers(QtWidgets.QAbstractItemView.NoEditTriggers)
+
+            # ─── Polices ───
+            font_grp = QtGui.QFont("Segoe UI", 9, QtGui.QFont.Bold)
+            font_sub = QtGui.QFont("Segoe UI", 8, QtGui.QFont.Bold)
+            font_data = QtGui.QFont("Segoe UI", 9)
+            font_data_b = QtGui.QFont("Segoe UI", 9, QtGui.QFont.Bold)
+
+            # ─── Couleurs en-têtes ───
+            BG_GROUP = QtGui.QColor("#dbeafe")  # bleu très clair (bandeau groupe)
+            BG_SUB = QtGui.QColor("#eff6ff")  # bleu encore plus clair (sous-en-tête)
+            FG_HDR = QtGui.QColor("#023E8A")  # bleu foncé (texte)
+
+            # ═══ ROW 0 : groupes ═══
+            # Cellule ARTICLE (sera fusionnée verticalement 2x1)
+            it_article = QtWidgets.QTableWidgetItem("ARTICLE")
+            it_article.setFont(font_grp)
+            it_article.setForeground(FG_HDR)
+            it_article.setBackground(QtGui.QBrush(BG_GROUP))
+            it_article.setTextAlignment(Qt.AlignCenter)
+            t.setItem(0, 0, it_article)
+
+            # Groupes horizontaux
+            groups = [
+                (1, 4, "DATE ENTRÉE"),
+                (5, 8, "SORTIE"),
+                (9, 12, "STOCK RESTANT"),
+            ]
+            for cs, ce, txt in groups:
+                it = QtWidgets.QTableWidgetItem(txt)
+                it.setFont(font_grp)
+                it.setForeground(FG_HDR)
+                it.setBackground(QtGui.QBrush(BG_GROUP))
+                it.setTextAlignment(Qt.AlignCenter)
+                t.setItem(0, cs, it)
+                # Remplit les cellules intermédiaires (pour que le span couvre tout)
+                for c in range(cs + 1, ce + 1):
+                    fill = QtWidgets.QTableWidgetItem("")
+                    fill.setBackground(QtGui.QBrush(BG_GROUP))
+                    t.setItem(0, c, fill)
+
+            # ═══ ROW 1 : sous-en-têtes ═══
+            subs = [
+                "",  # 0 : fusionné verticalement avec row 0
+                "DATE", "Qté", "P.U", "P.T",
+                "DATE", "Qté", "P.U", "P.T",
+                "DATE", "Qté", "P.U", "P.T",
+            ]
+            for j, txt in enumerate(subs):
+                it = QtWidgets.QTableWidgetItem(txt)
+                it.setFont(font_sub)
+                it.setForeground(FG_HDR)
+                it.setBackground(QtGui.QBrush(BG_SUB))
+                it.setTextAlignment(Qt.AlignCenter)
+                t.setItem(1, j, it)
+
+            # ═══ Fusions ═══
+            t.setSpan(0, 0, 2, 1)  # ARTICLE : 2 lignes x 1 colonne
+            t.setSpan(0, 1, 1, 4)  # DATE ENTRÉE : 1 ligne x 4 colonnes
+            t.setSpan(0, 5, 1, 4)  # SORTIE
+            t.setSpan(0, 9, 1, 4)  # STOCK RESTANT
+
+            # ═══ DATA (à partir de row 2) ═══
+            def fmt(v):
+                try:
+                    return f"{float(v):.3f}".replace(".", ",")
+                except Exception:
+                    return "—"
+
+            for i, item in enumerate(data):
+                row = i + 2
+
+                # Article
+                it0 = QtWidgets.QTableWidgetItem(item["nom"] or "—")
+                it0.setFont(font_data_b)
+                t.setItem(row, 0, it0)
+
+                # ENTRÉE
+                t.setItem(row, 1, self._center(item["entree_date"]))
+                t.setItem(row, 2, self._center(
+                    str(item["entree_qte"]) if item["entree_qte"] else "—"))
+                t.setItem(row, 3, self._center(
+                    fmt(item["entree_pu"]) if item["entree_pu"] else "—"))
+                t.setItem(row, 4, self._center(
+                    fmt(item["entree_pt"]) if item["entree_pt"] else "—"))
+
+                # SORTIE
+                t.setItem(row, 5, self._center(item["sortie_date"]))
+                t.setItem(row, 6, self._center(
+                    str(item["sortie_qte"]) if item["sortie_qte"] else "—"))
+                t.setItem(row, 7, self._center(
+                    fmt(item["sortie_pu"]) if item["sortie_pu"] else "—"))
+                t.setItem(row, 8, self._center(
+                    fmt(item["sortie_pt"]) if item["sortie_pt"] else "—"))
+
+                # RESTANT
+                t.setItem(row, 9, self._center(item["restant_date"]))
+                it_q = self._center(str(item["restant_qte"]))
+                if item["restant_qte"] <= 5:
+                    it_q.setForeground(QtGui.QColor("#DC2626"))
+                    it_q.setFont(font_data_b)
+                t.setItem(row, 10, it_q)
+                t.setItem(row, 11, self._center(fmt(item["restant_pu"])))
+                it_pt = self._center(fmt(item["restant_pt"]))
+                it_pt.setForeground(QtGui.QColor("#023E8A"))
+                it_pt.setFont(font_data_b)
+                t.setItem(row, 12, it_pt)
+
+            # ═══ Ligne de total (dernière ligne) ═══
+            if data:
+                total_row = len(data) + 1  # après les 2 en-têtes + data
+                # Note : on a déjà setRowCount(len(data) + 2) donc la dernière row est (len(data) + 1)
+                # On utilise la ligne (len(data)+1) comme total
+                t.setRowCount(len(data) + 3)  # +1 pour le total
+                total_row = len(data) + 2
+
+                total_pt_entree = sum(d["entree_pt"] for d in data)
+                total_pt_sortie = sum(d["sortie_pt"] for d in data)
+                total_pt_restant = sum(d["restant_pt"] for d in data)
+
+                # Fusion "TOTAL" sur les 4 premières colonnes
+                it_total = QtWidgets.QTableWidgetItem("TOTAL GÉNÉRAL")
+                it_total.setFont(font_grp)
+                it_total.setForeground(FG_HDR)
+                it_total.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                it_total.setTextAlignment(Qt.AlignRight | Qt.AlignVCenter)
+                t.setItem(total_row, 0, it_total)
+                for c in range(1, 4):
+                    fill = QtWidgets.QTableWidgetItem("")
+                    fill.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                    t.setItem(total_row, c, fill)
+                t.setSpan(total_row, 0, 1, 4)
+
+                # P.T Entrée
+                it = self._center(fmt(total_pt_entree))
+                it.setFont(font_data_b)
+                it.setForeground(FG_HDR)
+                it.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                t.setItem(total_row, 4, it)
+
+                # SORTIE : TOTAL sur colonne 8 (P.T)
+                it_total_s = QtWidgets.QTableWidgetItem("TOTAL GÉNÉRAL")
+                it_total_s.setFont(font_grp)
+                it_total_s.setForeground(FG_HDR)
+                it_total_s.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                it_total_s.setTextAlignment(Qt.AlignRight | Qt.AlignVCenter)
+                t.setItem(total_row, 5, it_total_s)
+                for c in range(6, 8):
+                    fill = QtWidgets.QTableWidgetItem("")
+                    fill.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                    t.setItem(total_row, c, fill)
+                t.setSpan(total_row, 5, 1, 3)
+                it = self._center(fmt(total_pt_sortie))
+                it.setFont(font_data_b)
+                it.setForeground(FG_HDR)
+                it.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                t.setItem(total_row, 8, it)
+
+                # RESTANT : TOTAL sur colonne 12 (P.T)
+                it_total_r = QtWidgets.QTableWidgetItem("TOTAL GÉNÉRAL")
+                it_total_r.setFont(font_grp)
+                it_total_r.setForeground(FG_HDR)
+                it_total_r.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                it_total_r.setTextAlignment(Qt.AlignRight | Qt.AlignVCenter)
+                t.setItem(total_row, 9, it_total_r)
+                for c in range(10, 12):
+                    fill = QtWidgets.QTableWidgetItem("")
+                    fill.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                    t.setItem(total_row, c, fill)
+                t.setSpan(total_row, 9, 1, 3)
+                it = self._center(fmt(total_pt_restant))
+                it.setFont(font_data_b)
+                it.setForeground(QtGui.QColor("#023E8A"))
+                it.setBackground(QtGui.QBrush(QtGui.QColor("#f1f5f9")))
+                t.setItem(total_row, 12, it)
+
+                t.setRowHeight(total_row, 26)
+
+            # ═══ Largeurs ═══
+            # ARTICLE : Stretch (occupe l'espace restant)
+            # Autres : largeurs fixes calibrées sur le format de la photo
+            t.horizontalHeader().setSectionResizeMode(
+                0, QtWidgets.QHeaderView.Stretch)
+
+            widths = [0, 92, 50, 78, 82, 92, 50, 78, 82, 92, 50, 78, 88]
+            for j in range(1, 13):
+                t.horizontalHeader().setSectionResizeMode(
+                    j, QtWidgets.QHeaderView.Fixed)
+                t.setColumnWidth(j, widths[j])
+
+            # ═══ Hauteurs ═══
+            t.verticalHeader().setDefaultSectionSize(22)  # lignes data
+            t.setRowHeight(0, 24)  # ligne groupes
+            t.setRowHeight(1, 22)  # ligne sous-en-têtes
+
+            # ═══ Style global ═══
+            t.setShowGrid(True)
+            t.setGridStyle(Qt.SolidLine)
+            t.setStyleSheet("""
+                QTableWidget {
+                    background: #ffffff;
+                    gridline-color: #cbd5e1;
+                    color: #0f172a;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 8px;
+                    font-size: 11px;
+                }
+                QTableWidget::item {
+                    padding: 2px 6px;
+                }
+                QTableWidget::item:selected {
+                    background: #dbeafe;
+                    color: #023E8A;
+                }
+            """)
+
+        except Exception:
+            logger.exception("Erreur rendu évaluation stock")
+
+    def _center(self, text):
+        """Helper : crée un QTableWidgetItem centré."""
+        it = QtWidgets.QTableWidgetItem(str(text))
+        it.setTextAlignment(Qt.AlignCenter)
+        return it
+
+    def _export_evaluation_stock_pdf(self):
+        """Exporte l'évaluation de stock en PDF (dialogue fichier)."""
+        if not self._debut:
+            return
+        path, _ = QtWidgets.QFileDialog.getSaveFileName(
+            self, "Export PDF — Évaluation de stock",
+            f"evaluation_stock_"
+            f"{datetime.now().strftime('%Y%m%d_%H%M')}.pdf",
+            "PDF (*.pdf)")
+        if not path:
+            return
+
+        try:
+            data = self._current_data.get("evaluation_stock", [])
+            if not data:
+                QtWidgets.QMessageBox.warning(
+                    self, "Export", "Aucune donnée à exporter.")
+                return
+
+            devise = db.get_config("devise", "FC")
+            nom_ent = db.get_config("nom_entreprise", "NOVA PHARMA")
+
+            # Format des dates pour le titre
+            d1 = self._debut[:10] if self._debut else ""
+            d2 = self._fin[:10] if self._fin else ""
+            if "-" in d1 and len(d1) == 10:
+                y, m, d = d1.split("-")
+                d1 = f"{d}/{m}/{y}"
+            if "-" in d2 and len(d2) == 10:
+                y, m, d = d2.split("-")
+                d2 = f"{d}/{m}/{y}"
+
+            from Database import rapport_export
+            ok = rapport_export.export_evaluation_stock_pdf(
+                path, data, debut=d1, fin=d2,
+                devise=devise, nom_entreprise=nom_ent)
+
+            if ok:
+                self._on_export_success(path)
+            else:
+                QtWidgets.QMessageBox.warning(
+                    self, "Erreur", "Impossible de générer le PDF.")
+        except Exception as e:
+            logger.exception("Erreur export évaluation stock PDF")
+            QtWidgets.QMessageBox.critical(self, "Erreur", str(e))
+
+    def _print_evaluation_stock(self):
+        """Génère le PDF en dossier temporaire et l'envoie à l'imprimante."""
+        if not self._debut:
+            return
+
+        try:
+            data = self._current_data.get("evaluation_stock", [])
+            if not data:
+                QtWidgets.QMessageBox.warning(
+                    self, "Impression", "Aucune donnée à imprimer.")
+                return
+
+            # Dossier de sortie
+            out_dir = os.path.join(
+                os.path.expanduser("~"), "NovaPharma", "prints")
+            os.makedirs(out_dir, exist_ok=True)
+            pdf_path = os.path.join(
+                out_dir,
+                f"evaluation_stock_"
+                f"{datetime.now().strftime('%Y%m%d_%H%M%S')}.pdf")
+
+            devise = db.get_config("devise", "FC")
+            nom_ent = db.get_config("nom_entreprise", "NOVA PHARMA")
+
+            d1 = self._debut[:10] if self._debut else ""
+            d2 = self._fin[:10] if self._fin else ""
+            if "-" in d1 and len(d1) == 10:
+                y, m, d = d1.split("-")
+                d1 = f"{d}/{m}/{y}"
+            if "-" in d2 and len(d2) == 10:
+                y, m, d = d2.split("-")
+                d2 = f"{d}/{m}/{y}"
+
+            from Database import rapport_export
+            ok_pdf = rapport_export.export_evaluation_stock_pdf(
+                pdf_path, data, debut=d1, fin=d2,
+                devise=devise, nom_entreprise=nom_ent)
+
+            if not ok_pdf:
+                QtWidgets.QMessageBox.warning(
+                    self, "Impression",
+                    "Impossible de générer le PDF.")
+                return
+
+            ok_print = printer_manager.print_pdf_silent(
+                pdf_path, kind="report")
+
+            if ok_print:
+                QtWidgets.QMessageBox.information(
+                    self, "Impression",
+                    "L'évaluation de stock a été envoyée "
+                    "à l'imprimante.")
+            else:
+                QtWidgets.QMessageBox.warning(
+                    self, "Impression",
+                    "L'impression a échoué.\n"
+                    "Vérifiez qu'une imprimante A4 est configurée.\n\n"
+                    f"PDF conservé : {pdf_path}")
+
+            audit.log(audit.ACTION_EXPORT_RAPPORT,
+                      utilisateur_id=self.user_id,
+                      cible_type="evaluation_stock",
+                      cible_nom=os.path.basename(pdf_path),
+                      details={"periode": f"{d1} → {d2}"})
+
+        except Exception as e:
+            logger.exception("Erreur impression évaluation stock")
+            QtWidgets.QMessageBox.critical(self, "Erreur", str(e))
 
     # ══════════════════════════════════════════════════════════════
     # EXPORTS

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_blf_detailsRahob.ui'
+## Form generated from reading UI file 'Interface_blf_detailrVKsyc.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.10.3
 ##
@@ -25,7 +25,7 @@ class Ui_Dialog(object):
     def setupUi(self, Dialog):
         if not Dialog.objectName():
             Dialog.setObjectName(u"Dialog")
-        Dialog.resize(419, 575)
+        Dialog.resize(565, 575)
         Dialog.setStyleSheet(u"QDialog { background-color: #f0f4f8; }\n"
 "\n"
 "QWidget {\n"
@@ -200,6 +200,22 @@ class Ui_Dialog(object):
 "QPushButton#btn_cancel_blf:hover { background-colo"
                         "r: #fef2f2; }\n"
 "\n"
+"QPushButton#btn_print_blf {\n"
+"    background-color: #ffffff;\n"
+"    color: #0077B6;\n"
+"    border: 1.5px solid #cbe7f5;\n"
+"    border-radius: 8px;\n"
+"    padding: 8px 16px;\n"
+"    font-size: 12px;\n"
+"    font-weight: 700;\n"
+"}\n"
+"QPushButton#btn_print_blf:hover { background-color: #f0f9ff; }\n"
+"QPushButton#btn_print_blf:disabled {\n"
+"    color: #94a3b8;\n"
+"    border-color: #e2e8f0;\n"
+"    background-color: #f8fafc;\n"
+"}\n"
+"\n"
 "QPushButton#btn_validate_blf {\n"
 "    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n"
 "        stop:0 #16A34A, stop:1 #22c55e);\n"
@@ -218,7 +234,8 @@ class Ui_Dialog(object):
 "QPushButton#btn_close {\n"
 "    background-color: #ffffff;\n"
 "    color: #475569;\n"
-"    border: 1.5px solid #dbe3ec;\n"
+"    border:"
+                        " 1.5px solid #dbe3ec;\n"
 "    border-radius: 8px;\n"
 "    padding: 8px 18px;\n"
 "    font-size: 12px;\n"
@@ -234,8 +251,7 @@ class Ui_Dialog(object):
 "QScrollBar::handle:vertical {\n"
 "    background: #cbd5e1; min-height: 24px; border-radius: 4px;\n"
 "}\n"
-"QScr"
-                        "ollBar::handle:vertical:hover { background: #94a3b8; }\n"
+"QScrollBar::handle:vertical:hover { background: #94a3b8; }\n"
 "QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }\n"
 "")
         self.root_layout = QVBoxLayout(Dialog)
@@ -518,12 +534,22 @@ class Ui_Dialog(object):
 
         self.footer_layout.addItem(self.footer_spacer)
 
+        self.btn_print_blf = QPushButton(self.footer_frame)
+        self.btn_print_blf.setObjectName(u"btn_print_blf")
+        self.btn_print_blf.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+        icon1 = QIcon()
+        icon1.addFile(u":/Icon/Icons/printer.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.btn_print_blf.setIcon(icon1)
+        self.btn_print_blf.setIconSize(QSize(14, 14))
+
+        self.footer_layout.addWidget(self.btn_print_blf)
+
         self.btn_validate_blf = QPushButton(self.footer_frame)
         self.btn_validate_blf.setObjectName(u"btn_validate_blf")
         self.btn_validate_blf.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
-        icon1 = QIcon()
-        icon1.addFile(u":/Icon/Icons/check-circle_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
-        self.btn_validate_blf.setIcon(icon1)
+        icon2 = QIcon()
+        icon2.addFile(u":/Icon/Icons/check-circle_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.btn_validate_blf.setIcon(icon2)
         self.btn_validate_blf.setIconSize(QSize(14, 14))
 
         self.footer_layout.addWidget(self.btn_validate_blf)
@@ -582,6 +608,7 @@ class Ui_Dialog(object):
         self.notes_text.setText(QCoreApplication.translate("Dialog", u"\u2014", None))
         self.motif_text.setText(QCoreApplication.translate("Dialog", u"\u2014", None))
         self.btn_cancel_blf.setText(QCoreApplication.translate("Dialog", u"Annuler le BLF", None))
+        self.btn_print_blf.setText(QCoreApplication.translate("Dialog", u"Imprimer", None))
         self.btn_validate_blf.setText(QCoreApplication.translate("Dialog", u"Valider le BLF", None))
         self.btn_close.setText(QCoreApplication.translate("Dialog", u"Fermer", None))
     # retranslateUi

@@ -6,13 +6,13 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>675</width>
+    <width>1523</width>
     <height>826</height>
    </rect>
   </property>
   <property name="styleSheet">
    <string notr="true">QWidget#PageRapports { background: #f0f4f8; }
-QWidget#PageRapports QLabel { background: transparent; }</string>
+        QWidget#PageRapports QLabel { background: transparent; }</string>
   </property>
   <layout class="QVBoxLayout" name="mainLayout">
    <property name="spacing">
@@ -34,7 +34,7 @@ QWidget#PageRapports QLabel { background: transparent; }</string>
     <widget class="QFrame" name="header">
      <property name="styleSheet">
       <string notr="true">QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }
-QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
+            QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
      </property>
      <layout class="QHBoxLayout" name="headerLayout">
       <property name="spacing">
@@ -125,7 +125,7 @@ QFrame#header QLabel { background: transparent; color: #ffffff; }</string>
         </property>
         <property name="styleSheet">
          <string notr="true">QPushButton { background: #16A34A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 7px 16px; }
-QPushButton:hover { background: #15803d; }</string>
+                    QPushButton:hover { background: #15803d; }</string>
         </property>
         <property name="text">
          <string>Générer</string>
@@ -186,7 +186,7 @@ QPushButton:hover { background: #15803d; }</string>
         </property>
         <property name="styleSheet">
          <string notr="true">QComboBox { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }
-QComboBox::drop-down { border: none; width: 22px; }
+QComboBox::drop-down { border: none;    width: 22px; }
 QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-background-color: #e0f2fe; selection-color: #0f172a; }</string>
         </property>
         <item>
@@ -367,6 +367,9 @@ QTabBar { background: #ffffff; }
 QTabBar::tab { background: #ffffff; color: #64748b; padding: 8px 14px; font-size: 11px; font-weight: 700; border: none; border-bottom: 3px solid transparent; }
 QTabBar::tab:selected { color: #023E8A; border-bottom: 3px solid #023E8A; }
 QTabBar::tab:hover:!selected { color: #0077B6; }</string>
+     </property>
+     <property name="currentIndex">
+      <number>0</number>
      </property>
      <widget class="QWidget" name="tab_ventes">
       <property name="styleSheet">
@@ -1186,8 +1189,8 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border
         <widget class="QTableWidget" name="table_top_marge">
          <property name="styleSheet">
           <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; min-height: 120px; }
-QTableWidget::item { padding: 5px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
+                    QTableWidget::item { padding: 5px; }
+                      QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
          </property>
          <property name="selectionBehavior">
           <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
@@ -1247,8 +1250,8 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border
         <widget class="QTableWidget" name="table_rupture">
          <property name="styleSheet">
           <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; min-height: 100px; }
-QTableWidget::item { padding: 5px; }
-QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
+                        QTableWidget::item { padding: 5px; }
+                        QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }</string>
          </property>
          <property name="selectionBehavior">
           <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
@@ -1300,6 +1303,220 @@ QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border
          <property name="wordWrap">
           <bool>true</bool>
          </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tab_evaluation_stock">
+      <property name="styleSheet">
+       <string notr="true">QWidget#tab_evaluation_stock { background: #f0f4f8; }</string>
+      </property>
+      <attribute name="title">
+       <string>Évaluation stock</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="tabEvalLayout">
+       <property name="spacing">
+        <number>10</number>
+       </property>
+       <property name="leftMargin">
+        <number>16</number>
+       </property>
+       <property name="topMargin">
+        <number>14</number>
+       </property>
+       <property name="rightMargin">
+        <number>16</number>
+       </property>
+       <property name="bottomMargin">
+        <number>14</number>
+       </property>
+       <item>
+        <layout class="QHBoxLayout" name="evalHeaderRow">
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="lbl_eval_titre">
+           <property name="styleSheet">
+            <string notr="true">color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent;</string>
+           </property>
+           <property name="text">
+            <string>ÉVALUATION DE STOCK</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="lbl_eval_periode">
+           <property name="styleSheet">
+            <string notr="true">color: #0077B6; font-size: 11px; font-weight: 700; background: transparent;</string>
+           </property>
+           <property name="text">
+            <string/>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="evalSpacer">
+           <property name="orientation">
+            <enum>Qt::Orientation::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>0</width>
+             <height>0</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btn_eval_pdf">
+           <property name="cursor">
+            <cursorShape>PointingHandCursor</cursorShape>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 6px 14px; }
+QPushButton:hover { background: #fee2e2; }</string>
+           </property>
+           <property name="text">
+            <string>Exporter PDF</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../Icon.qrc">
+             <normaloff>:/Icon/Icons/download.svg</normaloff>:/Icon/Icons/download.svg</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>12</width>
+             <height>12</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btn_eval_print">
+           <property name="cursor">
+            <cursorShape>PointingHandCursor</cursorShape>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 6px 14px; }
+QPushButton:hover { background: #dbeafe; }</string>
+           </property>
+           <property name="text">
+            <string>Imprimer</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../Icon.qrc">
+             <normaloff>:/Icon/Icons/printer.svg</normaloff>:/Icon/Icons/printer.svg</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>12</width>
+             <height>12</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="table_evaluation_stock">
+         <property name="styleSheet">
+          <string notr="true">QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }
+QTableWidget::item { padding: 5px; }
+QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px 4px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 9px; font-weight: 800; letter-spacing: 0.5px; }</string>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+         </property>
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+         </property>
+         <property name="showGrid">
+          <bool>false</bool>
+         </property>
+         <attribute name="verticalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <attribute name="verticalHeaderDefaultSectionSize">
+          <number>28</number>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>ARTICLE</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>ENTRÉE
+Date</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>ENTRÉE
+Qté</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>ENTRÉE
+P.U</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>ENTRÉE
+P.T</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>SORTIE
+Date</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>SORTIE
+Qté</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>SORTIE
+P.U</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>SORTIE
+P.T</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>RESTANT
+Date</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>RESTANT
+Qté</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>RESTANT
+P.U</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>RESTANT
+P.T</string>
+          </property>
+         </column>
         </widget>
        </item>
       </layout>

@@ -14,6 +14,9 @@ import subprocess
 import sys
 
 from PySide6 import QtCore
+from PySide6.QtGui import QPainter
+from PySide6.QtPdf import QPdfDocument, QPdfDocumentRenderOptions
+from PySide6.QtPrintSupport import QPrinterInfo, QPrinter
 
 logger = logging.getLogger(__name__)
 
@@ -28,45 +31,16 @@ KEY_REPORT = "printer/report"
 # Détection des imprimantes système
 # ══════════════════════════════════════════════════════════════════
 def list_printers() -> list[str]:
-    """Liste les imprimantes disponibles sur le système."""
-    system = platform.system()
-
+    """Liste les imprimantes disponibles via Qt (Windows, Linux, macOS)."""
     try:
-        if system == "Windows":
-            import win32print
-            printers = [
-                p[2] for p in win32print.EnumPrinters(
-                    win32print.PRINTER_ENUM_LOCAL
-                    | win32print.PRINTER_ENUM_CONNECTIONS)
-            ]
-            return sorted(printers)
+        from PySide6.QtPrintSupport import QPrinterInfo
 
-        elif system == "Linux":
-            result = subprocess.run(
-                ["lpstat", "-a"], capture_output=True,
-                text=True, timeout=5)
-            if result.returncode == 0:
-                printers = []
-                for line in result.stdout.strip().split("\n"):
-                    if line:
-                        name = line.split()[0]
-                        printers.append(name)
-                return sorted(printers)
-
-        elif system == "Darwin":  # macOS
-            result = subprocess.run(
-                ["lpstat", "-a"], capture_output=True,
-                text=True, timeout=5)
-            if result.returncode == 0:
-                return sorted(
-                    line.split()[0]
-                    for line in result.stdout.strip().split("\n")
-                    if line)
-
+        printers = [p.printerName()
+                    for p in QPrinterInfo.availablePrinters()]
+        return sorted(set(printers))
     except Exception:
         logger.exception("Erreur listing imprimantes")
-
-    return []
+        return []
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -149,22 +123,88 @@ def print_pdf_silent(path: str, printer: str = None,
 
 
 def _print_windows(path: str, printer: str) -> bool:
-    """Impression sur Windows."""
+    """Impression Windows via QPdfDocument + QPrinter (silencieux)."""
     try:
-        import win32api
+        if not os.path.isfile(path):
+            return False
+
+        # 1. Charger le PDF
+        doc = QPdfDocument()
+        if doc.load(path) != QPdfDocument.Error.None_:
+            logger.error("PDF illisible : %s", path)
+            return False
+
+        # 2. Créer et valider le QPrinter
+        qprinter = QPrinter(QPrinter.PrinterMode.HighResolution)
 
         if printer:
-            win32api.ShellExecute(
-                0, "printto", path,
-                f'"{printer}"', ".", 0)
-        else:
-            win32api.ShellExecute(0, "print", path, None, ".", 0)
+            available = [p.printerName() for p in QPrinterInfo.availablePrinters()]
+            if printer not in available:
+                logger.warning("Imprimante '%s' introuvable → défaut", printer)
+                printer = QPrinterInfo.defaultPrinterName()
+            qprinter.setPrinterName(printer)
 
-        logger.info("Impression Windows : %s → %s",
-                    path, printer or "défaut système")
+        if not qprinter.isValid():
+            logger.error("QPrinter invalide (aucune imprimante disponible ?)")
+            return False
+
+        # 3. Peindre chaque page
+        painter = QPainter()
+        if not painter.begin(qprinter):
+            logger.error("QPainter impossible sur l'imprimante")
+            return False
+
+        painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+        painter.setRenderHint(QPainter.RenderHint.TextAntialiasing)
+        painter.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
+
+        page_rect = qprinter.pageRect(QPrinter.Unit.DevicePixel)
+        dpi = qprinter.resolution()
+
+        for page_num in range(doc.pageCount()):
+            if page_num > 0:
+                qprinter.newPage()
+
+            # Taille de la page en points (1/72")
+            pdf_size = doc.pagePointSize(page_num)
+            if pdf_size.isEmpty():
+                continue
+
+            scale_x = page_rect.width() / pdf_size.width()
+            scale_y = page_rect.height() / pdf_size.height()
+            scale = min(scale_x, scale_y)
+
+            target_w = int(pdf_size.width() * scale)
+            target_h = int(pdf_size.height() * scale)
+
+            # Rendu du PDF vers QImage (évite l'appel direct doc.render(page, painter))
+            render_options = QPdfDocumentRenderOptions()
+            img_size = QtCore.QSize(
+                max(1, int(pdf_size.width() * dpi / 72.0)),
+                max(1, int(pdf_size.height() * dpi / 72.0)),
+            )
+            image = doc.render(page_num, img_size, render_options)
+            if image.isNull():
+                logger.warning("Rendu PDF vide pour la page %d", page_num)
+                continue
+
+            painter.save()
+            target_rect = QtCore.QRectF(
+                page_rect.x(),
+                page_rect.y(),
+                target_w,
+                target_h,
+            )
+            painter.drawImage(target_rect, image)
+            painter.restore()
+
+
+        painter.end()
+        logger.info("Impression Qt OK : %s → %s", path, qprinter.printerName())
         return True
+
     except Exception:
-        logger.exception("Erreur impression Windows")
+        logger.exception("Erreur impression Qt")
         return False
 
 

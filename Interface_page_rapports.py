@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_page_rapportsmZcUuO.ui'
+## Form generated from reading UI file 'Interface_page_rapportsWjMnMR.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.10.3
 ##
@@ -26,9 +26,9 @@ class Ui_PageRapports(object):
     def setupUi(self, PageRapports):
         if not PageRapports.objectName():
             PageRapports.setObjectName(u"PageRapports")
-        PageRapports.resize(675, 826)
+        PageRapports.resize(1523, 826)
         PageRapports.setStyleSheet(u"QWidget#PageRapports { background: #f0f4f8; }\n"
-"QWidget#PageRapports QLabel { background: transparent; }")
+"        QWidget#PageRapports QLabel { background: transparent; }")
         self.mainLayout = QVBoxLayout(PageRapports)
         self.mainLayout.setSpacing(0)
         self.mainLayout.setObjectName(u"mainLayout")
@@ -36,7 +36,7 @@ class Ui_PageRapports(object):
         self.header = QFrame(PageRapports)
         self.header.setObjectName(u"header")
         self.header.setStyleSheet(u"QFrame#header { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #023E8A, stop:1 #0077B6); border: none; }\n"
-"QFrame#header QLabel { background: transparent; color: #ffffff; }")
+"            QFrame#header QLabel { background: transparent; color: #ffffff; }")
         self.headerLayout = QHBoxLayout(self.header)
         self.headerLayout.setSpacing(12)
         self.headerLayout.setObjectName(u"headerLayout")
@@ -83,7 +83,7 @@ class Ui_PageRapports(object):
         self.btn_generer.setObjectName(u"btn_generer")
         self.btn_generer.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_generer.setStyleSheet(u"QPushButton { background: #16A34A; color: #ffffff; border: none; border-radius: 8px; font-size: 12px; font-weight: 800; padding: 7px 16px; }\n"
-"QPushButton:hover { background: #15803d; }")
+"                    QPushButton:hover { background: #15803d; }")
         icon1 = QIcon()
         icon1.addFile(u":/Icon/Icons/refresh_white.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_generer.setIcon(icon1)
@@ -118,7 +118,7 @@ class Ui_PageRapports(object):
         self.combo_periode.setObjectName(u"combo_periode")
         self.combo_periode.setMinimumSize(QSize(140, 0))
         self.combo_periode.setStyleSheet(u"QComboBox { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 5px 10px; font-size: 12px; color: #0f172a; }\n"
-"QComboBox::drop-down { border: none; width: 22px; }\n"
+"QComboBox::drop-down { border: none;    width: 22px; }\n"
 "QComboBox QAbstractItemView { background: #ffffff; color: #0f172a; selection-background-color: #e0f2fe; selection-color: #0f172a; }")
 
         self.configLayout.addWidget(self.combo_periode)
@@ -616,8 +616,8 @@ class Ui_PageRapports(object):
         self.table_top_marge.setHorizontalHeaderItem(5, __qtablewidgetitem21)
         self.table_top_marge.setObjectName(u"table_top_marge")
         self.table_top_marge.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; min-height: 120px; }\n"
-"QTableWidget::item { padding: 5px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+"                    QTableWidget::item { padding: 5px; }\n"
+"                      QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_top_marge.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.table_top_marge.setShowGrid(False)
         self.table_top_marge.verticalHeader().setVisible(False)
@@ -642,8 +642,8 @@ class Ui_PageRapports(object):
         self.table_rupture.setHorizontalHeaderItem(2, __qtablewidgetitem24)
         self.table_rupture.setObjectName(u"table_rupture")
         self.table_rupture.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; min-height: 100px; }\n"
-"QTableWidget::item { padding: 5px; }\n"
-"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
+"                        QTableWidget::item { padding: 5px; }\n"
+"                        QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }")
         self.table_rupture.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.table_rupture.setShowGrid(False)
         self.table_rupture.verticalHeader().setVisible(False)
@@ -665,6 +665,101 @@ class Ui_PageRapports(object):
         self.tabOperationsLayout.addWidget(self.lbl_ops_text)
 
         self.tabs.addTab(self.tab_operations, "")
+        self.tab_evaluation_stock = QWidget()
+        self.tab_evaluation_stock.setObjectName(u"tab_evaluation_stock")
+        self.tab_evaluation_stock.setStyleSheet(u"QWidget#tab_evaluation_stock { background: #f0f4f8; }")
+        self.tabEvalLayout = QVBoxLayout(self.tab_evaluation_stock)
+        self.tabEvalLayout.setSpacing(10)
+        self.tabEvalLayout.setObjectName(u"tabEvalLayout")
+        self.tabEvalLayout.setContentsMargins(16, 14, 16, 14)
+        self.evalHeaderRow = QHBoxLayout()
+        self.evalHeaderRow.setSpacing(8)
+        self.evalHeaderRow.setObjectName(u"evalHeaderRow")
+        self.lbl_eval_titre = QLabel(self.tab_evaluation_stock)
+        self.lbl_eval_titre.setObjectName(u"lbl_eval_titre")
+        self.lbl_eval_titre.setStyleSheet(u"color: #023E8A; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; background: transparent;")
+
+        self.evalHeaderRow.addWidget(self.lbl_eval_titre)
+
+        self.lbl_eval_periode = QLabel(self.tab_evaluation_stock)
+        self.lbl_eval_periode.setObjectName(u"lbl_eval_periode")
+        self.lbl_eval_periode.setStyleSheet(u"color: #0077B6; font-size: 11px; font-weight: 700; background: transparent;")
+
+        self.evalHeaderRow.addWidget(self.lbl_eval_periode)
+
+        self.evalSpacer = QSpacerItem(0, 0, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.evalHeaderRow.addItem(self.evalSpacer)
+
+        self.btn_eval_pdf = QPushButton(self.tab_evaluation_stock)
+        self.btn_eval_pdf.setObjectName(u"btn_eval_pdf")
+        self.btn_eval_pdf.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+        self.btn_eval_pdf.setStyleSheet(u"QPushButton { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 6px 14px; }\n"
+"QPushButton:hover { background: #fee2e2; }")
+        icon2 = QIcon()
+        icon2.addFile(u":/Icon/Icons/download.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.btn_eval_pdf.setIcon(icon2)
+        self.btn_eval_pdf.setIconSize(QSize(12, 12))
+
+        self.evalHeaderRow.addWidget(self.btn_eval_pdf)
+
+        self.btn_eval_print = QPushButton(self.tab_evaluation_stock)
+        self.btn_eval_print.setObjectName(u"btn_eval_print")
+        self.btn_eval_print.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+        self.btn_eval_print.setStyleSheet(u"QPushButton { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 6px 14px; }\n"
+"QPushButton:hover { background: #dbeafe; }")
+        icon3 = QIcon()
+        icon3.addFile(u":/Icon/Icons/printer.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.btn_eval_print.setIcon(icon3)
+        self.btn_eval_print.setIconSize(QSize(12, 12))
+
+        self.evalHeaderRow.addWidget(self.btn_eval_print)
+
+
+        self.tabEvalLayout.addLayout(self.evalHeaderRow)
+
+        self.table_evaluation_stock = QTableWidget(self.tab_evaluation_stock)
+        if (self.table_evaluation_stock.columnCount() < 13):
+            self.table_evaluation_stock.setColumnCount(13)
+        __qtablewidgetitem25 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(0, __qtablewidgetitem25)
+        __qtablewidgetitem26 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(1, __qtablewidgetitem26)
+        __qtablewidgetitem27 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(2, __qtablewidgetitem27)
+        __qtablewidgetitem28 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(3, __qtablewidgetitem28)
+        __qtablewidgetitem29 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(4, __qtablewidgetitem29)
+        __qtablewidgetitem30 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(5, __qtablewidgetitem30)
+        __qtablewidgetitem31 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(6, __qtablewidgetitem31)
+        __qtablewidgetitem32 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(7, __qtablewidgetitem32)
+        __qtablewidgetitem33 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(8, __qtablewidgetitem33)
+        __qtablewidgetitem34 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(9, __qtablewidgetitem34)
+        __qtablewidgetitem35 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(10, __qtablewidgetitem35)
+        __qtablewidgetitem36 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(11, __qtablewidgetitem36)
+        __qtablewidgetitem37 = QTableWidgetItem()
+        self.table_evaluation_stock.setHorizontalHeaderItem(12, __qtablewidgetitem37)
+        self.table_evaluation_stock.setObjectName(u"table_evaluation_stock")
+        self.table_evaluation_stock.setStyleSheet(u"QTableWidget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; gridline-color: transparent; color: #0f172a; }\n"
+"QTableWidget::item { padding: 5px; }\n"
+"QHeaderView::section { background: #f8fafc; color: #64748b; padding: 6px 4px; border: none; border-bottom: 1px solid #e2e8f0; font-size: 9px; font-weight: 800; letter-spacing: 0.5px; }")
+        self.table_evaluation_stock.setEditTriggers(QAbstractItemView.EditTrigger.NoEditTriggers)
+        self.table_evaluation_stock.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
+        self.table_evaluation_stock.setShowGrid(False)
+        self.table_evaluation_stock.verticalHeader().setVisible(False)
+        self.table_evaluation_stock.verticalHeader().setDefaultSectionSize(28)
+
+        self.tabEvalLayout.addWidget(self.table_evaluation_stock)
+
+        self.tabs.addTab(self.tab_evaluation_stock, "")
 
         self.mainLayout.addWidget(self.tabs)
 
@@ -690,8 +785,6 @@ class Ui_PageRapports(object):
         self.btn_export_csv.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
         self.btn_export_csv.setStyleSheet(u"QPushButton { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 11px; font-weight: 700; padding: 6px 14px; }\n"
 "QPushButton:hover { background: #e2e8f0; }")
-        icon2 = QIcon()
-        icon2.addFile(u":/Icon/Icons/download.svg", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
         self.btn_export_csv.setIcon(icon2)
         self.btn_export_csv.setIconSize(QSize(12, 12))
 
@@ -722,6 +815,9 @@ class Ui_PageRapports(object):
 
 
         self.retranslateUi(PageRapports)
+
+        self.tabs.setCurrentIndex(0)
+
 
         QMetaObject.connectSlotsByName(PageRapports)
     # setupUi
@@ -837,6 +933,49 @@ class Ui_PageRapports(object):
         self.lbl_ops_resume.setText(QCoreApplication.translate("PageRapports", u"ACTIVIT\u00c9 OP\u00c9RATIONNELLE", None))
         self.lbl_ops_text.setText(QCoreApplication.translate("PageRapports", u"\u2014", None))
         self.tabs.setTabText(self.tabs.indexOf(self.tab_operations), QCoreApplication.translate("PageRapports", u"Op\u00e9rations", None))
+        self.lbl_eval_titre.setText(QCoreApplication.translate("PageRapports", u"\u00c9VALUATION DE STOCK", None))
+        self.lbl_eval_periode.setText("")
+        self.btn_eval_pdf.setText(QCoreApplication.translate("PageRapports", u"Exporter PDF", None))
+        self.btn_eval_print.setText(QCoreApplication.translate("PageRapports", u"Imprimer", None))
+        ___qtablewidgetitem25 = self.table_evaluation_stock.horizontalHeaderItem(0)
+        ___qtablewidgetitem25.setText(QCoreApplication.translate("PageRapports", u"ARTICLE", None))
+        ___qtablewidgetitem26 = self.table_evaluation_stock.horizontalHeaderItem(1)
+        ___qtablewidgetitem26.setText(QCoreApplication.translate("PageRapports", u"ENTR\u00c9E\n"
+"Date", None))
+        ___qtablewidgetitem27 = self.table_evaluation_stock.horizontalHeaderItem(2)
+        ___qtablewidgetitem27.setText(QCoreApplication.translate("PageRapports", u"ENTR\u00c9E\n"
+"Qt\u00e9", None))
+        ___qtablewidgetitem28 = self.table_evaluation_stock.horizontalHeaderItem(3)
+        ___qtablewidgetitem28.setText(QCoreApplication.translate("PageRapports", u"ENTR\u00c9E\n"
+"P.U", None))
+        ___qtablewidgetitem29 = self.table_evaluation_stock.horizontalHeaderItem(4)
+        ___qtablewidgetitem29.setText(QCoreApplication.translate("PageRapports", u"ENTR\u00c9E\n"
+"P.T", None))
+        ___qtablewidgetitem30 = self.table_evaluation_stock.horizontalHeaderItem(5)
+        ___qtablewidgetitem30.setText(QCoreApplication.translate("PageRapports", u"SORTIE\n"
+"Date", None))
+        ___qtablewidgetitem31 = self.table_evaluation_stock.horizontalHeaderItem(6)
+        ___qtablewidgetitem31.setText(QCoreApplication.translate("PageRapports", u"SORTIE\n"
+"Qt\u00e9", None))
+        ___qtablewidgetitem32 = self.table_evaluation_stock.horizontalHeaderItem(7)
+        ___qtablewidgetitem32.setText(QCoreApplication.translate("PageRapports", u"SORTIE\n"
+"P.U", None))
+        ___qtablewidgetitem33 = self.table_evaluation_stock.horizontalHeaderItem(8)
+        ___qtablewidgetitem33.setText(QCoreApplication.translate("PageRapports", u"SORTIE\n"
+"P.T", None))
+        ___qtablewidgetitem34 = self.table_evaluation_stock.horizontalHeaderItem(9)
+        ___qtablewidgetitem34.setText(QCoreApplication.translate("PageRapports", u"RESTANT\n"
+"Date", None))
+        ___qtablewidgetitem35 = self.table_evaluation_stock.horizontalHeaderItem(10)
+        ___qtablewidgetitem35.setText(QCoreApplication.translate("PageRapports", u"RESTANT\n"
+"Qt\u00e9", None))
+        ___qtablewidgetitem36 = self.table_evaluation_stock.horizontalHeaderItem(11)
+        ___qtablewidgetitem36.setText(QCoreApplication.translate("PageRapports", u"RESTANT\n"
+"P.U", None))
+        ___qtablewidgetitem37 = self.table_evaluation_stock.horizontalHeaderItem(12)
+        ___qtablewidgetitem37.setText(QCoreApplication.translate("PageRapports", u"RESTANT\n"
+"P.T", None))
+        self.tabs.setTabText(self.tabs.indexOf(self.tab_evaluation_stock), QCoreApplication.translate("PageRapports", u"\u00c9valuation stock", None))
         self.lbl_status.setText(QCoreApplication.translate("PageRapports", u"Pr\u00eat", None))
         self.btn_export_csv.setText(QCoreApplication.translate("PageRapports", u"CSV", None))
         self.btn_export_excel.setText(QCoreApplication.translate("PageRapports", u"Excel", None))

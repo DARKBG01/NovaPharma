@@ -3315,6 +3315,7 @@ class Setting_main_window(QtWidgets.QMainWindow, Ui_MainWindow):
                 panier, client_id, num_client,
                 nom_client, is_anonymous, total_general,
                 paiement_info)
+            self.Refresh_all_data()
 
     def _open_paiement_dialog(self, total: float) -> dict | None:
         """
@@ -4163,6 +4164,7 @@ class Setting_main_window(QtWidgets.QMainWindow, Ui_MainWindow):
         self.View_all_products()
         self.View_historique_commande()
         self.Load_data_onglet_1()
+        self._setup_facturation_completer()
 
         if self.page_clients is not None:
             try:

@@ -8,6 +8,7 @@ Retourne un dict {devise, montant_recu, result} si Accepté.
 """
 
 import logging
+import sys
 
 from PySide6 import QtCore, QtGui, QtWidgets
 from PySide6.QtCore import Qt
@@ -306,3 +307,10 @@ class Setting_encaissement(QtWidgets.QDialog):
             "montant_recu": self._result["montant_recu"],
             "result": self._result,
         }
+
+
+if __name__ == "__main__":
+    app = QtWidgets.QApplication()
+    win = Setting_encaissement()
+    win.show()
+    app.exec()

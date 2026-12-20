@@ -485,3 +485,140 @@ def _fr_to_sql(fr_date):
         return f"{year}-{month}-{day} {rest}"
     except Exception:
         return fr_date
+
+
+# ══════════════════════════════════════════════════════════════════
+# Évaluation de stock (rapport façon Excel)
+# ══════════════════════════════════════════════════════════════════
+def evaluation_stock(debut=None, fin=None):
+    """
+    Évaluation de stock par produit sur une période [debut, fin] :
+      - Dernière ENTRÉE (BLF validée) dans la période
+      - Dernière SORTIE (vente) dans la période
+      - STOCK RESTANT (actuel, non filtré par période)
+
+    debut / fin : "DD/MM/YYYY HH:MM:SS" (format FR) ou None (tout)
+    """
+    try:
+        produits = db.query(
+            """SELECT Code_reference, Nom, Quantite, Prix_achat
+               FROM produits
+               WHERE COALESCE(actif, 1) = 1
+               ORDER BY Nom COLLATE NOCASE ASC""")
+
+        # ─── Pré-calcul des bornes (une seule fois) ───
+        has_period = bool(debut and fin)
+        if has_period:
+            debut_iso = _to_iso(debut)   # → "YYYY-MM-DD HH:MM:SS"
+            fin_iso = _to_iso(fin)
+            debut_iso_day = debut_iso[:10]
+            fin_iso_day = fin_iso[:10]
+        else:
+            debut_iso = fin_iso = debut_iso_day = fin_iso_day = None
+
+        date_vent_iso = _iso_expr("Date_vent")   # expr SQL pré-calculée
+
+        result = []
+        for p in produits:
+            code = p["Code_reference"]
+            nom = p["Nom"] or ""
+            stock_qte = int(p["Quantite"] or 0)
+            stock_pu = float(p["Prix_achat"] or 0)
+
+            # ─── Dernière ENTRÉE (BLF validée) dans la période ───
+            if has_period:
+                row_e = db.query_one(
+                    """SELECT b.validated_at AS date_e,
+                              l.quantite,
+                              l.prix_achat_unitaire AS pu
+                       FROM BonLivraison b
+                       JOIN LigneBonLivraison l ON l.blf_id = b.id
+                       WHERE b.statut = 'VALIDEE'
+                         AND l.produit_id = ?
+                         AND substr(b.validated_at, 1, 10) >= ?
+                         AND substr(b.validated_at, 1, 10) <= ?
+                       ORDER BY b.validated_at DESC
+                       LIMIT 1""",
+                    (code, debut_iso_day, fin_iso_day))
+            else:
+                row_e = db.query_one(
+                    """SELECT b.validated_at AS date_e,
+                              l.quantite,
+                              l.prix_achat_unitaire AS pu
+                       FROM BonLivraison b
+                       JOIN LigneBonLivraison l ON l.blf_id = b.id
+                       WHERE b.statut = 'VALIDEE' AND l.produit_id = ?
+                       ORDER BY b.validated_at DESC
+                       LIMIT 1""",
+                    (code,))
+
+            if row_e:
+                date_e_raw = row_e["date_e"] or ""
+                try:
+                    date_e = datetime.strptime(
+                        date_e_raw[:10], "%Y-%m-%d"
+                    ).strftime("%d/%m/%Y")
+                except Exception:
+                    date_e = date_e_raw[:10] or "—"
+                qte_e = int(row_e["quantite"] or 0)
+                pu_e = float(row_e["pu"] or 0)
+            else:
+                date_e, qte_e, pu_e = "—", 0, 0.0
+
+            # ─── Dernière SORTIE (vente) dans la période ───
+            if has_period:
+                row_s = db.query_one(
+                    f"""SELECT Date_vent, Quantite, Prix_uni
+                        FROM Historique
+                        WHERE Article = ?
+                          AND COALESCE(annule, 0) = 0
+                          AND {date_vent_iso} >= ?
+                          AND {date_vent_iso} <= ?
+                        ORDER BY {date_vent_iso} DESC
+                        LIMIT 1""",
+                    (nom, debut_iso, fin_iso))
+            else:
+                row_s = db.query_one(
+                    f"""SELECT Date_vent, Quantite, Prix_uni
+                        FROM Historique
+                        WHERE Article = ?
+                          AND COALESCE(annule, 0) = 0
+                        ORDER BY {date_vent_iso} DESC
+                        LIMIT 1""",
+                    (nom,))
+
+            if row_s:
+                date_s = (row_s["Date_vent"] or "").split(" ")[0] or "—"
+                qte_s = int(row_s["Quantite"] or 0)
+                pu_s = float(row_s["Prix_uni"] or 0)
+            else:
+                date_s, qte_s, pu_s = "—", 0, 0.0
+
+            # ─── Date du stock restant = date de la dernière sortie ───
+            date_r = date_s
+
+            result.append({
+                "nom": nom,
+                "entree_date": date_e,
+                "entree_qte": qte_e,
+                "entree_pu": pu_e,
+                "entree_pt": qte_e * pu_e,
+                "sortie_date": date_s,
+                "sortie_qte": qte_s,
+                "sortie_pu": pu_s,
+                "sortie_pt": qte_s * pu_s,
+                "restant_date": date_r,
+                "restant_qte": stock_qte,
+                "restant_pu": stock_pu,
+                "restant_pt": stock_qte * stock_pu,
+            })
+
+        logger.info(
+            "Évaluation stock : %d produits (%s)",
+            len(result),
+            f"{debut} → {fin}" if has_period else "toute période")
+        return result
+
+    except Exception:
+        logger.exception("Erreur evaluation_stock")
+        return []

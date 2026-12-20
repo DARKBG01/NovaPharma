@@ -239,3 +239,145 @@ def export_excel(path: str, sheets: dict) -> bool:
     except Exception:
         logger.exception("Erreur export Excel : %s", path)
         return False
+
+# ══════════════════════════════════════════════════════════════════
+# Export PDF — Évaluation de stock (en-tête 2 niveaux)
+# ══════════════════════════════════════════════════════════════════
+def export_evaluation_stock_pdf(path: str, data: list,
+                                 debut: str = "", fin: str = "",
+                                 devise: str = "FC",
+                                 nom_entreprise: str = "NOVA PHARMA") -> bool:
+    """
+    Génère un PDF d'évaluation de stock avec en-tête à 2 niveaux :
+       ARTICLE | DATE ENTREE (Date|Qté|P.U|P.T) | SORTIE (...) | STOCK RESTANT (...)
+    """
+    try:
+        from reportlab.lib.styles import ParagraphStyle
+        from reportlab.platypus import SimpleDocTemplate, Table, TableStyle, Paragraph, Spacer
+
+        doc = SimpleDocTemplate(
+            path, pagesize=A4,
+            leftMargin=0.9 * cm, rightMargin=0.9 * cm,
+            topMargin=1.2 * cm, bottomMargin=1.2 * cm,
+            title="Évaluation de stock", author=nom_entreprise)
+
+        elements = []
+
+        # ─── Titre ───
+        titre = "EVALUATION DE STOCK"
+        if debut and fin:
+            titre += f" DU {debut} AU {fin}"
+
+        titre_style = ParagraphStyle(
+            "tstock", fontSize=14, leading=18,
+            textColor=colors.black, fontName="Helvetica-Bold",
+            alignment=TA_CENTER, spaceAfter=10)
+        elements.append(Paragraph(titre, titre_style))
+        elements.append(Spacer(1, 6))
+
+        # ─── Formatage numérique (virgule, 3 décimales) ───
+        def fmt(v):
+            try:
+                return f"{float(v):.3f}".replace(".", ",")
+            except Exception:
+                return "—"
+
+        # ─── En-têtes ───
+        header_row1 = [
+            "",  # ARTICLE (spanned)
+            "DATE ENTREE", "", "", "",
+            "SORTIE", "", "", "",
+            "STOCK RESTANT", "", "", "",
+        ]
+        header_row2 = [
+            "ARTICLE",
+            "DATE", "Qté", "P.U", "P.T",
+            "DATE", "Qté", "P.U", "P.T",
+            "DATE", "Qté", "P.U", "P.T",
+        ]
+
+        rows = [header_row1, header_row2]
+
+        for item in data:
+            rows.append([
+                item["nom"] or "—",
+                item["entree_date"],
+                str(item["entree_qte"]) if item["entree_qte"] else "—",
+                fmt(item["entree_pu"]) if item["entree_pu"] else "—",
+                fmt(item["entree_pt"]) if item["entree_pt"] else "—",
+                item["sortie_date"],
+                str(item["sortie_qte"]) if item["sortie_qte"] else "—",
+                fmt(item["sortie_pu"]) if item["sortie_pu"] else "—",
+                fmt(item["sortie_pt"]) if item["sortie_pt"] else "—",
+                item["restant_date"],
+                str(item["restant_qte"]) if item["restant_qte"] else "—",
+                fmt(item["restant_pu"]) if item["restant_pu"] else "—",
+                fmt(item["restant_pt"]) if item["restant_pt"] else "—",
+            ])
+
+        # Largeurs (total ~19.2 cm)
+        col_widths = [
+            3.4 * cm,                                  # ARTICLE
+            1.5 * cm, 1.0 * cm, 1.4 * cm, 1.5 * cm,    # ENTRÉE
+            1.5 * cm, 1.0 * cm, 1.4 * cm, 1.5 * cm,    # SORTIE
+            1.5 * cm, 1.0 * cm, 1.4 * cm, 1.5 * cm,    # RESTANT
+        ]
+
+        tbl = Table(rows, colWidths=col_widths, repeatRows=2)
+
+        style_cmds = [
+            # Fusion des en-têtes
+            ("SPAN", (0, 0), (0, 1)),      # ARTICLE
+            ("SPAN", (1, 0), (4, 0)),      # DATE ENTREE
+            ("SPAN", (5, 0), (8, 0)),      # SORTIE
+            ("SPAN", (9, 0), (12, 0)),     # STOCK RESTANT
+
+            # Style des en-têtes
+            ("BACKGROUND", (0, 0), (-1, 1),
+             colors.HexColor("#d0d0d0")),
+            ("FONTNAME", (0, 0), (-1, 1), "Helvetica-Bold"),
+            ("FONTSIZE", (0, 0), (-1, 1), 7),
+            ("ALIGN", (0, 0), (-1, 1), "CENTER"),
+            ("VALIGN", (0, 0), (-1, 1), "MIDDLE"),
+
+            # Style des données
+            ("FONTSIZE", (0, 2), (-1, -1), 7),
+            ("ALIGN", (1, 2), (-1, -1), "CENTER"),
+            ("VALIGN", (0, 2), (-1, -1), "MIDDLE"),
+
+            # Grille
+            ("GRID", (0, 0), (-1, -1), 0.3,
+             colors.HexColor("#888888")),
+
+            # Padding
+            ("LEFTPADDING", (0, 0), (-1, -1), 2),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 2),
+            ("TOPPADDING", (0, 0), (-1, -1), 2),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+        ]
+
+        # Alternance des lignes
+        for i in range(2, len(rows)):
+            if i % 2 == 0:
+                style_cmds.append(
+                    ("BACKGROUND", (0, i), (-1, i),
+                     colors.HexColor("#f9f9f9")))
+
+        tbl.setStyle(TableStyle(style_cmds))
+        elements.append(tbl)
+
+        # ─── Pied ───
+        elements.append(Spacer(1, 10))
+        elements.append(Paragraph(
+            f"Document généré le "
+            f"{datetime.now().strftime('%d/%m/%Y à %H:%M')}",
+            ParagraphStyle("f", fontSize=8, textColor=GREY,
+                           alignment=TA_CENTER)))
+
+        doc.build(elements)
+        logger.info("PDF évaluation stock généré : %s", path)
+        return True
+
+    except Exception:
+        logger.exception("Erreur export PDF évaluation stock")
+        return False

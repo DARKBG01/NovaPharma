@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'Interface_clientEHdOkc.ui'
+## Form generated from reading UI file 'Interface_clientwNfihN.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.10.3
 ##
@@ -330,7 +330,7 @@ class Ui_PageClients(object):
         self.card_layout.setContentsMargins(0, 0, 0, 0)
         self.header_frame = QFrame(self.card)
         self.header_frame.setObjectName(u"header_frame")
-        self.header_frame.setStyleSheet(u"background-color: #ffffff; border-top-left-radius: 12px; border-top-right-radius: 12px;")
+        self.header_frame.setStyleSheet(u"QFrame#header_frame { background-color: #ffffff; border-top-left-radius: 12px; border-top-right-radius: 12px; }")
         self.header_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.header_layout = QVBoxLayout(self.header_frame)
         self.header_layout.setSpacing(4)
@@ -366,7 +366,7 @@ class Ui_PageClients(object):
 
         self.toolbar_frame = QFrame(self.card)
         self.toolbar_frame.setObjectName(u"toolbar_frame")
-        self.toolbar_frame.setStyleSheet(u"background-color: #ffffff; border-bottom: 1px solid #eef2f7;")
+        self.toolbar_frame.setStyleSheet(u"QFrame#toolbar_frame { background-color: #ffffff; border-bottom: 1px solid #eef2f7; }")
         self.toolbar_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.toolbar_layout = QHBoxLayout(self.toolbar_frame)
         self.toolbar_layout.setSpacing(10)
@@ -397,7 +397,7 @@ class Ui_PageClients(object):
         self.filter_combo.addItem("")
         self.filter_combo.addItem("")
         self.filter_combo.setObjectName(u"filter_combo")
-        self.filter_combo.setMinimumSize(QSize(154, 33))
+        self.filter_combo.setMinimumSize(QSize(154, 34))
 
         self.toolbar_layout.addWidget(self.filter_combo)
 
@@ -499,7 +499,7 @@ class Ui_PageClients(object):
 
         self.actions_frame = QFrame(self.card)
         self.actions_frame.setObjectName(u"actions_frame")
-        self.actions_frame.setStyleSheet(u"background-color: #ffffff; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;")
+        self.actions_frame.setStyleSheet(u"QFrame#actions_frame { background-color: #ffffff; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }")
         self.actions_frame.setFrameShape(QFrame.Shape.NoFrame)
         self.actions_layout = QHBoxLayout(self.actions_frame)
         self.actions_layout.setSpacing(8)
