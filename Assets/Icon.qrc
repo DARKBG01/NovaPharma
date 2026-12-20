@@ -30,6 +30,7 @@
         <file>Icons/bell_white.svg</file>
         <file>Icons/invoice-dollar-svgrepo-com2.svg</file>
         <file>Icons/plus-large-svgrepo-com(1).svg</file>
+        <file>Icons/cash.svg</file>
         <file>Icons/barcode_white.svg</file>
         <file>Icons/minus.svg</file>
         <file>Icons/arrow-right.svg</file>
@@ -51,6 +52,7 @@
         <file>Icons/log-in_white.svg</file>
         <file>Icons/alert-octagon.svg</file>
         <file>Icons/home-svgrepo-com3.svg</file>
+        <file>Icons/clipboard-list_white.svg</file>
         <file>Icons/shield-alert_white.svg</file>
         <file>Icons/user-plus.svg</file>
         <file>Icons/map-pin.svg</file>
@@ -124,6 +126,7 @@
         <file>Icons/user.svg</file>
         <file>Icons/medical-bag_white.svg</file>
         <file>Icons/mail.svg</file>
+        <file>Icons/banknote.svg</file>
         <file>Icons/dollar.svg</file>
         <file>Icons/activity.svg</file>
         <file>Icons/user-plus-alt-1-svgrepo-com_white.svg</file>
@@ -131,11 +134,13 @@
         <file>Icons/truck.svg</file>
         <file>Icons/navigation_white.svg</file>
         <file>Icons/blood-drop.svg</file>
+        <file>Icons/clipboard-list.svg</file>
         <file>Icons/search_white.svg</file>
         <file>Icons/qr-code.svg</file>
         <file>Icons/Novapharma.ico</file>
         <file>Icons/user-check_white.svg</file>
         <file>Icons/eye-off.svg</file>
+        <file>Icons/chart-bar.svg</file>
         <file>Icons/pharmacy_white.svg</file>
         <file>Icons/chevron-up.svg</file>
         <file>Icons/copy.svg</file>
@@ -201,10 +206,12 @@
         <file>Icons/history.svg</file>
         <file>Icons/wallet.svg</file>
         <file>Icons/blood-drop_white.svg</file>
+        <file>Icons/more-horizontal_white.svg</file>
         <file>Icons/printer_white.svg</file>
         <file>Icons/share_white.svg</file>
         <file>Icons/pharmacy-icon-svgrepo-com2_white.svg</file>
         <file>Icons/mask_white.svg</file>
+        <file>Icons/lightbulb_white.svg</file>
         <file>Icons/report-svgrepo-com2.svg</file>
         <file>Icons/medical-medicine-health-11-svgrepo-com2.svg</file>
         <file>Icons/message_white.svg</file>
@@ -240,6 +247,7 @@
         <file>Icons/capsule.svg</file>
         <file>Icons/currency-dollar-circle-svgrepo-com.svg</file>
         <file>Icons/search-alt-2-svgrepo-com_white.svg</file>
+        <file>Icons/x.svg</file>
         <file>Icons/history-svgrepo-com_white.svg</file>
         <file>Icons/shield-check_white.svg</file>
         <file>Icons/more-horizontal.svg</file>
@@ -247,6 +255,7 @@
         <file>Icons/bacteria_white.svg</file>
         <file>Icons/external-link.svg</file>
         <file>Icons/monitor_white.svg</file>
+        <file>Icons/x_white.svg</file>
         <file>Icons/edit-svgrepo-com(2).svg</file>
         <file>Icons/capsule_white.svg</file>
         <file>Icons/receipt.svg</file>
@@ -270,6 +279,7 @@
         <file>Icons/invoice-dollar-svgrepo-com (Copie)_white.svg</file>
         <file>Icons/wheelchair.svg</file>
         <file>Icons/thumbs-up_white.svg</file>
+        <file>Icons/chart-bar_white.svg</file>
         <file>Icons/shield.svg</file>
         <file>Icons/arrow-up.svg</file>
         <file>Icons/clock.svg</file>
@@ -304,6 +314,7 @@
         <file>Icons/wallet_white.svg</file>
         <file>Icons/x-circle.svg</file>
         <file>Icons/calendar_white.svg</file>
+        <file>Icons/coins_white.svg</file>
         <file>Icons/dna.svg</file>
         <file>Icons/book.svg</file>
         <file>Icons/check_white.svg</file>
@@ -321,6 +332,7 @@
         <file>Icons/wrench.svg</file>
         <file>Icons/route.svg</file>
         <file>Icons/ambulance.svg</file>
+        <file>Icons/cash_white.svg</file>
         <file>Icons/server.svg</file>
         <file>Icons/history-svgrepo-com.svg</file>
         <file>Icons/external-link_white.svg</file>
@@ -344,6 +356,7 @@
         <file>Icons/printer.svg</file>
         <file>Icons/users.svg</file>
         <file>Icons/heart.svg</file>
+        <file>Icons/banknote_white.svg</file>
         <file>Icons/upload_white.svg</file>
         <file>Icons/credit-card_white.svg</file>
         <file>Icons/wifi.svg</file>
@@ -352,6 +365,8 @@
         <file>Icons/eye-off_white.svg</file>
         <file>Icons/fingerprint.svg</file>
         <file>Icons/help-circle_white.svg</file>
+        <file>Icons/box.svg</file>
+        <file>Icons/box_white.svg</file>
         <file>Icons/shopping-cart-free-5-svgrepo-com.svg</file>
         <file>Icons/printer-svgrepo-com.svg</file>
         <file>Icons/cpu.svg</file>
@@ -364,11 +379,13 @@
         <file>Icons/chevron-right.svg</file>
         <file>Icons/database_white.svg</file>
         <file>Icons/calculator.svg</file>
+        <file>Icons/coins.svg</file>
         <file>Icons/video.svg</file>
         <file>Icons/key-svgrepo-com.svg</file>
         <file>Icons/save.svg</file>
         <file>Icons/currency-dollar-circle-svgrepo-com_white.svg</file>
         <file>Icons/image.svg</file>
+        <file>Icons/more-vertical_white.svg</file>
         <file>Icons/delete-svgrepo-com copy.svg</file>
         <file>Icons/report-svgrepo-com.svg</file>
         <file>Icons/award_white.svg</file>
